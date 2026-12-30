@@ -102,13 +102,42 @@ function telaComentarios() {
     el('h1', {}, 'Comentários'),
     el('p', {}, 'Achou um erro, ficou com dúvida ou tem uma ideia? Escreva aqui. Para falar de uma questão, use “Comentar esta questão” depois de responder.'),
     comentar(null, listar),
-    el('p.suave', {}, 'Quem mantém o app lê os comentários. Eles vão sem o seu nome; se quiser resposta, diga quem é.'),
+    el('p.suave', {}, 'Quem mantém o app lê os comentários. Eles vão sem o seu nome. A resposta chega no envelope, no topo da tela, neste mesmo aparelho.'),
     lista,
   );
 }
 
-function enviarComentarios() {
+function contarMensagens() {
+  const novas = c.naoLidas(armazenamento);
+  const selo = document.getElementById('novas');
+  selo.textContent = novas;
+  selo.hidden = !novas;
+  document.getElementById('correio').setAttribute('aria-label', novas ? `Mensagens, ${plural(novas, 'nova', 'novas')}` : 'Mensagens');
+}
+
+function telaMensagens() {
+  const meus = c.ler(armazenamento);
+  const lista = c.respostas(armazenamento).reverse();
+  mostrar(
+    el('h1', {}, 'Mensagens'),
+    lista.length ? el('ul.lista', {}, lista.map((r) => {
+      const m = meus.find((x) => x.id === r.comentario);
+      const q = questoes.find((x) => x.id === m?.questao);
+      return el('li.comentario', {},
+        el('p.suave', {}, [r.dia?.split('-').reverse().join('/'), q && `${curto(q.lei)}, art. ${q.artigo}`, !r.lida && 'Nova'].filter(Boolean).join(' · ')),
+        m && el('blockquote', {}, el('cite', {}, 'Você escreveu'), m.texto),
+        el('p', {}, r.texto));
+    })) : el('p', {}, 'Nenhuma mensagem por enquanto. As respostas aos seus comentários aparecem aqui.'),
+  );
+  c.marcarLidas(armazenamento);
+  contarMensagens();
+}
+
+async function sincronizar() {
   c.enviarPendentes(armazenamento, COMENTARIOS);
+  await c.buscarRespostas(armazenamento);
+  if (location.hash === '#/mensagens' && c.naoLidas(armazenamento)) telaMensagens();
+  else contarMensagens();
 }
 
 // Enunciado em blocos: uma linha por assertiva
@@ -167,6 +196,7 @@ function inicio() {
     progresso.simulado
       ? link('Continuar simulado', '#/simulado', !continuar && !revisoes.length)
       : botao(`Fazer simulado de ${Math.min(concurso.questoesSimulado, questoes.length)} questões`, novoSimulado, !continuar && !revisoes.length),
+    linkErradas(),
     !revisoes.length && proxima && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`),
     el('h2', {}, 'Estudar por lei'),
     el('ul.lista', {}, leis.map((l) => {
@@ -374,6 +404,41 @@ function telaResultado() {
   );
 }
 
+const listaErradas = () => n.erradas(progresso, questoes);
+
+function linkErradas() {
+  const total = listaErradas().reduce((s, l) => s + l.questoes.length, 0);
+  return total > 0 && link(total === 1 ? 'Ver a questão que errei' : `Ver as ${total} questões que errei`, '#/erradas');
+}
+
+function telaErradas() {
+  const leis = listaErradas();
+  const todas = leis.flatMap((l) => l.questoes);
+  const refazer = (qs, principal) => {
+    const quantas = Math.min(BLOCO, qs.length);
+    const texto = quantas < qs.length ? `Refazer ${quantas} das ${qs.length}` : quantas === 1 ? 'Refazer esta questão' : `Refazer estas ${quantas} questões`;
+    return botao(texto, () => comecar('Questões que errei', n.bloco(qs, progresso, BLOCO, Math.random)), principal);
+  };
+  const item = (q) => el('section.item', {},
+    el('p.suave', {}, q.nivel), alternativas(q, progresso.respostas[q.id].letra, true),
+    el('p', {}, q.explicacao), trechoDaLei(q), comentarQuestao(q));
+  // As questões só são montadas ao abrir o assunto: a lista pode ser longa
+  const assunto = (g) => {
+    const caixa = el('details.assunto', {
+      ontoggle: () => { if (caixa.open && caixa.children.length === 1) caixa.append(refazer(g.questoes), ...g.questoes.map(item)); },
+    }, el('summary', {}, el('span', {}, g.chave), el('span.numero', {}, plural(g.questoes.length, 'errada', 'erradas'))));
+    return caixa;
+  };
+  mostrar(
+    el('h1', {}, 'Questões que errei'),
+    todas.length
+      ? [el('p', {}, `${plural(todas.length, 'questão', 'questões')}. Onde você mais errou vem primeiro. Ao acertar, a questão sai desta lista.`),
+        refazer(todas, true),
+        leis.map((l) => [el('h2', {}, `${curto(l.chave)} · ${plural(l.questoes.length, 'errada', 'erradas')}`), l.assuntos.map(assunto)])]
+      : [el('p', {}, 'Nenhuma questão errada no momento. As que você errar aparecem aqui.'), link('Voltar ao início', '#/', true)],
+  );
+}
+
 function telaProgresso(secao) {
   const linha = (g, nome) => el('li.linha', {}, nome, el('span.numero', {}, `${g.certas}/${g.respondidas} · ${percentual(g)}`));
   const respondidos = (campo, lista = questoes) => n.desempenho(progresso, lista, campo).filter((g) => g.respondidas);
@@ -404,6 +469,7 @@ function telaProgresso(secao) {
   });
   mostrar(
     el('h1', {}, 'Meu progresso'),
+    linkErradas(),
     leis.length
       ? [el('h2', {}, 'Por lei'), el('ul.lista', {}, leis.map((g) => linha(g, curto(g.chave)))),
         el('h2', {}, 'Assuntos mais fracos'), el('p.suave', {}, 'Toque em um assunto para treinar.'),
@@ -444,7 +510,7 @@ document.addEventListener('keydown', (e) => {
 
 function rota() {
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, progresso: () => telaProgresso(id), comentarios: telaComentarios }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.topo a')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -463,8 +529,9 @@ try {
   avisar(aviso);
   window.addEventListener('hashchange', rota);
   rota();
-  window.addEventListener('online', enviarComentarios);
-  enviarComentarios();
+  window.addEventListener('online', sincronizar);
+  contarMensagens();
+  sincronizar();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* sem uso offline */ });
   navigator.storage?.persist?.().catch(() => {});
 } catch (e) {

@@ -26,13 +26,13 @@
   "enunciado": "Segundo o Estatuto dos Servidores de Santa Luzia (Lei nº 1.474/1991), a prestação de serviços gratuitos ao Município é",
   "alternativas": [
    "proibida em qualquer hipótese.",
-   "permitida, desde que autorizada pelo Prefeito.",
+   "permitida, como regra, bastando a autorização do Prefeito.",
    "permitida por até trinta dias.",
    "permitida apenas a servidores estáveis.",
    "proibida, salvo os casos previstos em lei."
   ],
   "correta": "E",
-  "explicacao": "O art. 7º proíbe a prestação gratuita, mas admite as exceções previstas em lei. Não basta autorização do Prefeito.",
+  "explicacao": "O art. 7º proíbe a prestação gratuita e só admite as exceções previstas em lei. A alternativa que fala em autorização do Prefeito inverte a regra: trata o serviço gratuito como permitido e troca a exigência de lei por um ato do Prefeito.",
   "trecho": "proibida a prestação de serviços gratuitos, salvo os casos previstos em lei."
  },
  {

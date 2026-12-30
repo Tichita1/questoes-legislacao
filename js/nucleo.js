@@ -84,6 +84,17 @@ export function sortearSimulado(questoes, n, aleatorio) {
 
 export const notaSimulado = (certas, total, maxima) => (total ? Math.round((certas / total) * maxima * 10) / 10 : 0);
 
+// Questões cuja última resposta foi errada, por lei e assunto, do que mais errou ao que menos errou
+export function erradas(progresso, questoes) {
+  const agrupar = (lista, campo) => {
+    const grupos = new Map();
+    for (const q of lista) grupos.set(q[campo], [...(grupos.get(q[campo]) ?? []), q]);
+    return [...grupos].map(([chave, qs]) => ({ chave, questoes: qs })).sort((a, b) => b.questoes.length - a.questoes.length);
+  };
+  const lista = questoes.filter((q) => progresso.respostas[q.id]?.certa === false);
+  return agrupar(lista, 'lei').map((l) => ({ ...l, assuntos: agrupar(l.questoes, 'assunto') }));
+}
+
 export function desempenho(progresso, questoes, campo) {
   const grupos = new Map();
   for (const q of questoes) {

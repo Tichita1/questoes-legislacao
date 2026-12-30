@@ -59,3 +59,38 @@ export function enviarPendentes(armazenamento, config, buscar = fetch) {
   })().finally(() => { emAndamento = null; });
   return emAndamento;
 }
+
+// Respostas: vêm de dados/respostas.json, [{ id, comentario, dia, texto }]. O aparelho só guarda as dos seus comentários.
+export const CHAVE_RESPOSTAS = 'questoes-respostas';
+
+export function respostas(armazenamento) {
+  try {
+    const lista = JSON.parse(armazenamento.getItem(CHAVE_RESPOSTAS));
+    return Array.isArray(lista) ? lista.filter((r) => r && typeof r.id === 'string' && typeof r.texto === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+const gravarRespostas = (armazenamento, lista) => {
+  try { armazenamento.setItem(CHAVE_RESPOSTAS, JSON.stringify(lista)); } catch { /* tenta de novo na próxima abertura */ }
+};
+
+export const naoLidas = (armazenamento) => respostas(armazenamento).filter((r) => !r.lida).length;
+
+export function marcarLidas(armazenamento) {
+  if (naoLidas(armazenamento)) gravarRespostas(armazenamento, respostas(armazenamento).map((r) => ({ ...r, lida: true })));
+}
+
+export async function buscarRespostas(armazenamento, buscar = fetch) {
+  const meus = new Set(ler(armazenamento).map((c) => c.id));
+  if (!meus.size) return;
+  try {
+    const r = await buscar('dados/respostas.json', { cache: 'no-store', signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return;
+    const todas = await r.json();
+    if (!Array.isArray(todas)) return;
+    const lidas = new Set(respostas(armazenamento).filter((x) => x.lida).map((x) => x.id));
+    gravarRespostas(armazenamento, todas.filter((x) => meus.has(x?.comentario)).map((x) => ({ ...x, lida: lidas.has(x.id) })));
+  } catch { /* sem internet: fica o que já chegou */ }
+}
