@@ -1,5 +1,6 @@
-// Rede primeiro, para receber questões corrigidas; cópia local quando não há internet.
-const CACHE = 'questoes-v8';
+// Cópia local primeiro, para abrir rápido e sem internet.
+// Toda mudança em app/ exige subir o número do CACHE: é ele que faz os aparelhos baixarem a versão nova.
+const CACHE = 'questoes-v9';
 const BASE = ['./', 'index.html', 'estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'js/nucleo.js', 'js/telas.js', 'js/comentarios.js', 'js/config.js', 'dados/catalogo.json'];
 
 self.addEventListener('install', (e) => {
@@ -22,14 +23,6 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE);
-    try {
-      const resposta = await fetch(e.request, { cache: 'no-cache', signal: AbortSignal.timeout(4000) });
-      if (resposta.ok) await cache.put(e.request, resposta.clone());
-      return resposta;
-    } catch (erro) {
-      const salva = await cache.match(e.request, { ignoreSearch: true });
-      if (salva) return salva;
-      throw erro;
-    }
+    return (await cache.match(e.request, { ignoreSearch: true })) ?? fetch(e.request);
   })());
 });

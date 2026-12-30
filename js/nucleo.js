@@ -15,7 +15,7 @@ const emUTC = (dia) => {
 export const somarDias = (dia, n) => new Date(emUTC(dia) + n * 864e5).toISOString().slice(0, 10);
 export const diasAte = (dia, alvo) => Math.round((emUTC(alvo) - emUTC(dia)) / 864e5);
 
-export const novoProgresso = () => ({ versao: 1, respostas: {}, simulado: null, ultimaCopia: null });
+export const novoProgresso = () => ({ versao: 1, respostas: {}, lista: null, simulado: null, resultado: null, simulados: [], ultimaCopia: null });
 
 export function responder(progresso, questao, letra, hoje) {
   const certa = letra === questao.correta;
@@ -45,6 +45,18 @@ export const revisoesDoDia = (progresso, questoes, hoje) =>
     const volta = progresso.respostas[q.id]?.volta;
     return volta && volta <= hoje;
   });
+
+// Próximo dia com revisão marcada e quantas voltam nele
+export function proximaRevisao(progresso, questoes, hoje) {
+  const dias = questoes.map((q) => progresso.respostas[q.id]?.volta).filter((d) => d && d > hoje).sort();
+  return dias.length ? { dia: dias[0], quantas: dias.filter((d) => d === dias[0]).length } : null;
+}
+
+// Bloco de estudo: primeiro as novas, depois as erradas, por fim as certas
+export function bloco(questoes, progresso, tamanho, aleatorio) {
+  const ordem = (q) => { const r = progresso.respostas[q.id]; return !r ? 0 : r.certa ? 2 : 1; };
+  return embaralhar(questoes, aleatorio).sort((a, b) => ordem(a) - ordem(b)).slice(0, tamanho);
+}
 
 export function embaralhar(lista, aleatorio) {
   const r = [...lista];

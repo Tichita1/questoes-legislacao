@@ -5,13 +5,13 @@ import { COMENTARIOS } from './config.js';
 const tela = document.getElementById('tela');
 const LETRAS = 'ABCDE';
 const DIAS_ENTRE_COPIAS = 7;
+const BLOCO = 10;
 let armazenamento = null;
 try { armazenamento = window.localStorage; } catch { /* bloqueado: carregar() avisa */ }
 let { progresso, aviso } = n.carregar(armazenamento);
 let catalogo;
 let questoes = [];
 let nivel = 'Todos';
-let sessao = null; // { titulo, fila, pos }
 
 const hoje = () => n.diaLocal(new Date());
 const curto = (id) => catalogo.leis.find((l) => l.id === id)?.curto ?? id;
@@ -28,12 +28,14 @@ function el(nome, atributos = {}, ...filhos) {
     else if (v === true) e.setAttribute(k, '');
     else if (v !== false && v != null) e.setAttribute(k, v);
   }
-  e.append(...filhos.flat().filter((f) => f != null && f !== false));
+  e.append(...filhos.flat(Infinity).filter((f) => f != null && f !== false));
   return e;
 }
 
 function mostrar(...filhos) {
-  tela.replaceChildren(...filhos.flat().filter(Boolean));
+  tela.replaceChildren(...filhos.flat(Infinity).filter(Boolean));
+  const titulo = tela.querySelector('h1')?.textContent;
+  document.title = titulo ? `${titulo} | Questões de Legislação` : 'Questões de Legislação';
   window.scrollTo(0, 0);
   tela.focus({ preventScroll: true });
 }
@@ -82,7 +84,7 @@ function comentar(q, aoGuardar) {
   texto, enviar, estado);
 }
 
-const comentarQuestao = (q) => el('details.comentar', {}, el('summary', {}, 'Comentar esta questão'), comentar(q));
+const comentarQuestao = (q) => el('details', {}, el('summary', {}, 'Comentar esta questão'), comentar(q));
 
 function telaComentarios() {
   const lista = el('div', { id: 'meus-comentarios' });
@@ -109,27 +111,50 @@ function enviarComentarios() {
   c.enviarPendentes(armazenamento, COMENTARIOS);
 }
 
+// Enunciado em blocos: uma linha por assertiva
+function enunciado(q) {
+  return q.enunciado.split('\n').flatMap((linha, i) => [i > 0 && '\n',
+    el(/^[IVX]+\s*[-–.)]/.test(linha) ? 'span.linha-enunciado.assertiva' : 'span.linha-enunciado', {}, linha)]);
+}
+
+function opcao(q, letra, { marcada = false, certa = false, errada = false, selo = null, campo = null } = {}) {
+  return el(`${campo ? 'label' : 'div'}.opcao${certa ? '.certa' : ''}${errada ? '.errada' : ''}`, {},
+    campo && el('input', { type: 'radio', name: `r-${q.id}`, value: letra, checked: marcada, onchange: () => campo.aoMarcar?.(letra) }),
+    el('span', {}, selo && el('span.selo', {}, selo), el('strong', {}, `${letra}) `), q.alternativas[LETRAS.indexOf(letra)]));
+}
+
 // Alternativas; com `corrigir`, mostra a certa e a marcada
 function alternativas(q, marcada, corrigir, aoMarcar) {
   return el('fieldset', { disabled: corrigir },
-    el('legend', {}, q.enunciado),
-    q.alternativas.map((texto, i) => {
-      const letra = LETRAS[i];
+    el('legend', {}, enunciado(q)),
+    [...LETRAS].map((letra) => {
       const certa = corrigir && letra === q.correta;
       const errada = corrigir && letra === marcada && !certa;
-      return el(`label.opcao${certa ? '.certa' : ''}${errada ? '.errada' : ''}`, {},
-        el('input', { type: 'radio', name: `r-${q.id}`, value: letra, checked: letra === marcada, onchange: () => aoMarcar?.(letra) }),
-        el('span', {},
-          certa && el('span.selo', {}, 'Resposta certa'),
-          errada && el('span.selo', {}, 'Sua resposta'),
-          el('strong', {}, `${letra}) `), texto));
+      return opcao(q, letra, { marcada: letra === marcada, certa, errada, selo: certa ? 'Resposta certa' : errada && 'Sua resposta', campo: { aoMarcar } });
     }));
 }
+
+const posicao = (texto) => el('h1.posicao', {}, texto);
+const barra = (...filhos) => el('div.barra', {}, ...filhos);
+const quando = (dia) => (dia === n.somarDias(hoje(), 1) ? 'amanhã' : `em ${dia.split('-').reverse().slice(0, 2).join('/')}`);
+const naLei = (id) => questoes.filter((q) => q.lei === id);
+
+// Lista em andamento, só com questões que ainda existem no banco
+function listaAtual() {
+  const l = progresso.lista;
+  if (!Array.isArray(l?.ids)) return null;
+  const fila = l.ids.map((id) => questoes.find((q) => q.id === id)).filter(Boolean);
+  return fila.length ? { ...l, fila, erradas: l.erradas ?? [], feitas: l.feitas ?? 0, certas: l.certas ?? 0 } : null;
+}
+const emAndamento = (l) => l && !l.fim && l.pos < l.fila.length;
 
 function inicio() {
   const { concurso, leis } = catalogo;
   const dias = n.diasAte(hoje(), concurso.dataProva);
   const revisoes = n.revisoesDoDia(progresso, questoes, hoje());
+  const proxima = n.proximaRevisao(progresso, questoes, hoje());
+  const lista = listaAtual();
+  const continuar = emAndamento(lista);
   const respondidas = Object.keys(progresso.respostas).length;
   const referencia = progresso.ultimaCopia ?? Object.values(progresso.respostas).map((r) => r.dia).sort()[0];
   const lembrar = respondidas > 0 && n.diasAte(referencia, hoje()) >= DIAS_ENTRE_COPIAS;
@@ -137,31 +162,42 @@ function inicio() {
   mostrar(
     el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : 'Legislação Municipal'),
     el('p.suave', {}, concurso.nome),
-    revisoes.length > 0 && botao(`Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, () => comecar('Revisão', revisoes), true),
+    continuar && link(`Continuar ${lista.titulo} · ${lista.pos + 1} de ${lista.fila.length}`, '#/questao', true),
+    revisoes.length > 0 && botao(`Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, () => comecar('Revisão', revisoes), !continuar),
     progresso.simulado
-      ? link('Continuar simulado', '#/simulado', !revisoes.length)
-      : botao(`Fazer simulado de ${Math.min(concurso.questoesSimulado, questoes.length)} questões`, novoSimulado, !revisoes.length),
+      ? link('Continuar simulado', '#/simulado', !continuar && !revisoes.length)
+      : botao(`Fazer simulado de ${Math.min(concurso.questoesSimulado, questoes.length)} questões`, novoSimulado, !continuar && !revisoes.length),
+    !revisoes.length && proxima && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`),
     el('h2', {}, 'Estudar por lei'),
     el('ul.lista', {}, leis.map((l) => {
-      const [g] = n.desempenho(progresso, questoes.filter((q) => q.lei === l.id), 'lei');
-      return el('li', {}, el('a', { href: `#/lei/${l.id}` }, l.curto, el('span.numero', {}, g ? percentual(g) : 'sem questões')));
+      const [g] = n.desempenho(progresso, naLei(l.id), 'lei');
+      return el('li', {}, el('a', { href: `#/lei/${l.id}` }, l.curto, el('span.numero', {},
+        !g ? 'sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas · ${percentual(g)}` : `${g.total} questões`)));
     })),
-    lembrar && el('p', {}, 'Faz uma semana ou mais sem cópia do progresso. ', el('a', { href: '#/progresso' }, 'Salvar uma cópia')),
+    lembrar && el('p', {}, 'Faz uma semana ou mais sem cópia do progresso. ', el('a', { href: '#/progresso/copia' }, 'Salvar uma cópia')),
     !instalado && el('p.suave', {}, 'Para não perder o progresso, instale o app: no menu do navegador, escolha “Adicionar à tela de início”. Faça isso antes de começar a estudar.'),
   );
 }
 
+// filtro: { titulo, lei, assunto, nivel, tipo } com tipo novas, refazer ou todas
+function escolher({ lei, assunto, nivel: x, tipo }) {
+  return n.doNivel(naLei(lei), x).filter((q) => (!assunto || q.assunto === assunto)
+    && (tipo === 'novas' ? !progresso.respostas[q.id] : tipo === 'refazer' ? progresso.respostas[q.id] : true));
+}
+
+const treinar = (filtro) => comecar(filtro.titulo, n.bloco(escolher(filtro), progresso, BLOCO, Math.random), filtro);
+
 function telaLei(id) {
   const lei = catalogo.leis.find((l) => l.id === id);
   if (!lei) return inicio();
-  const todas = questoes.filter((q) => q.lei === id);
+  const todas = naLei(id);
   const daLei = n.doNivel(todas, nivel);
-  const novas = daLei.filter((q) => !progresso.respostas[q.id]);
-  const estudar = (titulo, lista) => comecar(titulo, n.embaralhar(lista, Math.random));
-  const grupos = new Map(n.desempenho(progresso, daLei, 'assunto').map((g) => [g.chave, g]));
+  const base = { titulo: lei.curto, lei: id, nivel };
+  const novas = escolher({ ...base, tipo: 'novas' });
+  const feitas = daLei.length - novas.length;
   mostrar(
     el('h1', {}, lei.nome),
-    el('p.suave', {}, `Texto conferido em ${lei.conferidoEm.split('-').reverse().join('/')}. ${daLei.length - novas.length} de ${daLei.length} questões respondidas.`),
+    el('p.suave', {}, `Texto conferido em ${lei.conferidoEm.split('-').reverse().join('/')}. ${feitas} de ${daLei.length} questões respondidas.`),
     el('div.niveis', { role: 'group', 'aria-label': 'Nível das questões' }, ['Todos', ...n.NIVEIS].map((x) => el('button', {
       type: 'button',
       'aria-pressed': String(x === nivel),
@@ -171,48 +207,73 @@ function telaLei(id) {
         tela.querySelector('.niveis [aria-pressed=true]').focus();
       },
     }, x, el('span.numero', {}, String(n.doNivel(todas, x).length))))),
-    novas.length > 0 && botao(`Responder ${plural(novas.length, 'questão nova', 'questões novas')}`, () => estudar(lei.curto, novas), true),
-    botao('Praticar todas', () => estudar(lei.curto, daLei), !novas.length),
+    novas.length > 0 && botao(`Responder ${plural(Math.min(BLOCO, novas.length), 'questão nova', 'questões novas')}`, () => treinar({ ...base, tipo: 'novas' }), true),
+    feitas > 0 && botao(`Refazer ${plural(Math.min(BLOCO, feitas), 'questão', 'questões')}, erradas primeiro`, () => treinar({ ...base, tipo: 'refazer' }), !novas.length),
     el('h2', {}, 'Por assunto'),
-    el('ul.lista', {}, [...new Set(daLei.map((q) => q.assunto))].map((a) => el('li', {}, el('a', {
-      href: `#/lei/${id}`,
-      onclick: (e) => { e.preventDefault(); estudar(a, daLei.filter((q) => q.assunto === a)); },
-    }, a, el('span.numero', {}, percentual(grupos.get(a))))))),
+    el('ul.lista', {}, [...new Set(daLei.map((q) => q.assunto))].map((a) => {
+      const total = daLei.filter((q) => q.assunto === a).length;
+      const falta = novas.filter((q) => q.assunto === a).length;
+      return el('li', {}, el('button.linha', { type: 'button', onclick: () => treinar({ ...base, titulo: a, assunto: a, tipo: 'todas' }) },
+        a, el('span.numero', {}, falta ? `${plural(falta, 'nova', 'novas')} de ${total}` : `${total} feitas`)));
+    })),
   );
 }
 
-function comecar(titulo, fila) {
-  sessao = { titulo, fila, pos: 0, certas: 0 };
+function comecar(titulo, fila, filtro = null) {
+  guardar({ ...progresso, lista: { titulo, ids: fila.map((q) => q.id), pos: 0, feitas: 0, certas: 0, erradas: [], corrigida: null, fim: false, filtro } });
   if (location.hash === '#/questao') telaQuestao();
   else location.hash = '#/questao';
 }
 
 function telaQuestao() {
-  if (!sessao) { location.replace('#/'); return; }
-  const { fila, pos, titulo } = sessao;
-  if (pos >= fila.length) {
-    const { certas } = sessao;
-    sessao = null;
-    mostrar(el('h1', {}, 'Fim desta lista'), el('p', {}, `Você acertou ${certas} de ${fila.length}.`), link('Voltar ao início', '#/', true));
-    return;
-  }
-  const q = fila[pos];
-  const cabeca = el('p.suave', {}, `${titulo} · ${q.assunto} · ${q.nivel} · ${pos + 1} de ${fila.length}`);
+  const l = listaAtual();
+  if (!l) { location.replace('#/'); return; }
+  if (!emAndamento(l)) { telaFim(l); return; }
+  const mudar = (campos) => { guardar({ ...progresso, lista: { ...progresso.lista, ...campos } }); telaQuestao(); };
+  const q = l.fila[l.pos];
+  const cabeca = posicao(`${l.titulo === 'Revisão' ? 'Revisão · ' : ''}${curto(q.lei)} · Questão ${l.pos + 1} de ${l.fila.length}`);
+  if (l.corrigida?.id === q.id) { telaCorrecao(l, q, cabeca, mudar); return; }
   let marcada = null;
   const responder = botao('Responder', () => {
     if (!marcada) return;
     const certa = marcada === q.correta;
-    sessao.certas += certa ? 1 : 0;
-    sessao.pos++; // recarregar ou voltar não repete a questão já corrigida
     guardar(n.responder(progresso, q, marcada, hoje()));
-    mostrar(cabeca,
-      el(`p.resultado.${certa ? 'sim' : 'nao'}`, { role: 'status' }, certa ? 'Você acertou' : `Você errou. A resposta certa é ${q.correta}.`),
-      el('p', {}, q.explicacao), trechoDaLei(q),
-      botao(sessao.pos < fila.length ? 'Próxima questão' : 'Ver resultado', telaQuestao, true),
-      alternativas(q, marcada, true), comentarQuestao(q));
+    mudar({ feitas: l.feitas + 1, certas: l.certas + (certa ? 1 : 0), erradas: certa ? l.erradas : [...l.erradas, q.id], corrigida: { id: q.id, letra: marcada } });
+    tela.querySelector('.resultado').focus({ preventScroll: true });
   }, true);
   responder.disabled = true;
-  mostrar(cabeca, alternativas(q, null, false, (letra) => { marcada = letra; responder.disabled = false; }), responder);
+  mostrar(cabeca, alternativas(q, null, false, (letra) => { marcada = letra; responder.disabled = false; }),
+    el('p.suave.teclado', {}, 'Teclado: A a E para marcar, Enter para seguir.'), barra(responder));
+}
+
+function telaCorrecao(l, q, cabeca, mudar) {
+  const { letra } = l.corrigida;
+  const certa = letra === q.correta;
+  const volta = progresso.respostas[q.id]?.volta;
+  const ultima = l.pos + 1 >= l.fila.length;
+  mostrar(cabeca,
+    el(`p.resultado.${certa ? 'sim' : 'nao'}`, { tabindex: '-1' }, certa ? 'Você acertou' : 'Você errou'),
+    !certa && opcao(q, letra, { errada: true, selo: 'Sua resposta' }),
+    opcao(q, q.correta, { certa: true, selo: 'Resposta certa' }),
+    el('p', {}, q.explicacao), trechoDaLei(q),
+    el('p.suave', {}, `${q.assunto} · ${q.nivel}.${volta ? ` Esta questão volta na revisão ${quando(volta)}.` : ''}`),
+    el('details', {}, el('summary', {}, 'Ver a questão completa'), alternativas(q, letra, true)),
+    comentarQuestao(q),
+    !ultima && el('button.discreto', { type: 'button', onclick: () => mudar({ fim: true }) }, 'Encerrar e ver resultado'),
+    barra(botao(ultima ? 'Ver resultado' : 'Próxima questão', () => mudar({ pos: l.pos + 1, corrigida: null }), true)));
+}
+
+function telaFim(l) {
+  const erradas = l.fila.filter((q) => l.erradas.includes(q.id));
+  const mais = l.filtro && l.filtro.tipo !== 'refazer' ? escolher({ ...l.filtro, tipo: 'novas' }).length : 0;
+  mostrar(
+    el('h1', {}, `Você acertou ${l.certas} de ${l.feitas}`),
+    el('p', {}, erradas.length ? `${erradas.length === 1 ? 'A que você errou volta' : 'As que você errou voltam'} amanhã na revisão.` : 'Nenhum erro nesta lista.'),
+    mais > 0 && botao(`Mais ${plural(Math.min(BLOCO, mais), 'questão nova', 'questões novas')} de ${l.filtro.titulo}`, () => treinar({ ...l.filtro, tipo: 'novas' }), true),
+    erradas.length > 0 && botao(erradas.length === 1 ? 'Refazer a que errei' : `Refazer as ${erradas.length} que errei`, () => comecar(l.titulo, erradas), !mais),
+    l.filtro && link(`Voltar para ${curto(l.filtro.lei)}`, `#/lei/${l.filtro.lei}`),
+    link('Voltar ao início', '#/', !mais && !erradas.length),
+  );
 }
 
 function novoSimulado() {
@@ -232,20 +293,35 @@ function telaSimulado() {
   const pos = Math.min(s.pos, fila.length - 1);
   const q = fila[pos];
   const ir = (p) => { guardar({ ...progresso, simulado: { ...progresso.simulado, pos: p } }); telaSimulado(); };
-  const faltam = () => fila.filter((x) => !progresso.simulado.letras[x.id]).length;
-  const ultima = pos === fila.length - 1;
+  const feita = (x) => Boolean(progresso.simulado.letras[x.id]);
+  const nomear = (b, i) => {
+    b.classList.toggle('feita', feita(fila[i]));
+    b.setAttribute('aria-label', `Questão ${i + 1}, ${feita(fila[i]) ? 'respondida' : 'em branco'}`);
+  };
+  const numeros = fila.map((_, i) => {
+    const b = el('button', { type: 'button', 'aria-current': i === pos && 'true', onclick: () => ir(i) }, String(i + 1));
+    nomear(b, i);
+    return b;
+  });
+  const aviso = el('div', { role: 'status' });
+  const terminar = () => {
+    const brancas = fila.map((x, i) => (feita(x) ? null : i)).filter((i) => i !== null);
+    if (!brancas.length) { corrigir(fila); return; }
+    aviso.replaceChildren(
+      el('p', {}, `Sem resposta: ${plural(brancas.length, 'questão', 'questões')} (${brancas.map((i) => i + 1).join(', ')}). Em branco conta como erro.`),
+      botao(`Ir para a questão ${brancas[0] + 1}`, () => ir(brancas[0])),
+      botao('Terminar mesmo assim', () => corrigir(fila)));
+    aviso.scrollIntoView({ block: 'center' });
+  };
   mostrar(
-    el('p.suave', {}, `Simulado · ${curto(q.lei)} · ${pos + 1} de ${fila.length}`),
-    alternativas(q, s.letras[q.id], false, (letra) => guardar({
-      ...progresso, simulado: { ...progresso.simulado, letras: { ...progresso.simulado.letras, [q.id]: letra } },
-    })),
-    ultima
-      ? botao('Terminar e corrigir', () => {
-        const f = faltam();
-        if (!f || window.confirm(`${plural(f, 'questão ficou', 'questões ficaram')} sem resposta e ${f === 1 ? 'contará' : 'contarão'} como erro. Terminar mesmo assim?`)) corrigir(fila);
-      }, true)
-      : botao('Próxima', () => ir(pos + 1), true),
-    pos > 0 && botao('Anterior', () => ir(pos - 1)),
+    posicao(`Simulado · ${curto(q.lei)} · Questão ${pos + 1} de ${fila.length}`),
+    el('nav.numeros', { 'aria-label': 'Questões do simulado' }, numeros),
+    alternativas(q, s.letras[q.id], false, (letra) => {
+      guardar({ ...progresso, simulado: { ...progresso.simulado, letras: { ...progresso.simulado.letras, [q.id]: letra } } });
+      nomear(numeros[pos], pos);
+      aviso.replaceChildren();
+    }),
+    aviso,
     el('button.discreto', {
       type: 'button',
       onclick: () => {
@@ -254,32 +330,60 @@ function telaSimulado() {
         location.hash = '#/';
       },
     }, 'Descartar simulado'),
+    barra(pos > 0 && botao('Anterior', () => ir(pos - 1)),
+      pos === fila.length - 1 ? botao('Terminar e corrigir', terminar, true) : botao('Próxima', () => ir(pos + 1), true)),
   );
 }
 
 function corrigir(fila) {
   const { letras } = progresso.simulado;
-  let novo = { ...progresso, simulado: null };
-  for (const q of fila) novo = n.responder(novo, q, letras[q.id] ?? '', hoje());
-  guardar(novo);
+  const dia = hoje();
+  let novo = progresso;
+  for (const q of fila) novo = n.responder(novo, q, letras[q.id] ?? '', dia);
   const certas = fila.filter((q) => letras[q.id] === q.correta).length;
-  const { notaMaxima } = catalogo.concurso;
-  const nota = n.notaSimulado(certas, fila.length, notaMaxima).toLocaleString('pt-BR');
+  guardar({
+    ...novo, simulado: null, resultado: { ids: fila.map((q) => q.id), letras, dia },
+    simulados: [...(novo.simulados ?? []), { dia, certas, total: fila.length }],
+  });
+  location.hash = '#/resultado';
+}
+
+const notaDe = (certas, total) => n.notaSimulado(certas, total, catalogo.concurso.notaMaxima).toLocaleString('pt-BR');
+
+function telaResultado() {
+  const r = progresso.resultado;
+  const fila = r?.ids?.map((id) => questoes.find((q) => q.id === id)).filter(Boolean) ?? [];
+  if (!fila.length) { location.replace('#/'); return; }
+  const certas = fila.filter((q) => r.letras[q.id] === q.correta);
+  const erradas = fila.filter((q) => r.letras[q.id] !== q.correta);
+  const item = (q) => {
+    const letra = r.letras[q.id];
+    const certa = letra === q.correta;
+    return el('section.item', {},
+      el(`h3.resultado.${certa ? 'sim' : 'nao'}`, {}, `${fila.indexOf(q) + 1}. ${certa ? 'Certa' : letra ? 'Errada' : 'Sem resposta'}`),
+      el('p.suave', {}, `${curto(q.lei)} · ${q.assunto} · ${q.nivel}`),
+      alternativas(q, letra, true), el('p', {}, q.explicacao), trechoDaLei(q), comentarQuestao(q));
+  };
   mostrar(
     el('h1', {}, 'Resultado do simulado'),
-    el('p.nota', {}, `${nota} de ${notaMaxima}`),
-    el('p', {}, `Você acertou ${certas} de ${fila.length}. As que errou voltam amanhã na revisão.`),
+    el('p.nota', {}, `${notaDe(certas.length, fila.length)} de ${catalogo.concurso.notaMaxima} pontos`),
+    el('p', {}, `${certas.length} de ${fila.length} questões certas. ${erradas.length ? 'As que faltaram voltam na revisão a partir do dia seguinte.' : 'Nada para revisar.'}`),
+    erradas.length > 0 && [el('h2', {}, 'Para rever'), erradas.map(item)],
+    certas.length > 0 && el('details', {}, el('summary', {}, `Ver ${plural(certas.length, 'questão certa', 'questões certas')}`), certas.map(item)),
     link('Voltar ao início', '#/', true),
-    fila.map((q, i) => el('section.item', {},
-      el(`p.resultado.${letras[q.id] === q.correta ? 'sim' : 'nao'}`, {}, `${i + 1}. ${letras[q.id] === q.correta ? 'Certa' : letras[q.id] ? 'Errada' : 'Sem resposta'}`),
-      alternativas(q, letras[q.id], true), el('p', {}, q.explicacao), trechoDaLei(q), comentarQuestao(q))),
   );
 }
 
-function telaProgresso() {
-  const grupo = (g, nome) => el('li.linha', {}, nome, el('span.numero', {}, `${g.certas}/${g.respondidas} · ${percentual(g)}`));
-  const respondidos = (campo) => n.desempenho(progresso, questoes, campo).filter((g) => g.respondidas);
+function telaProgresso(secao) {
+  const linha = (g, nome) => el('li.linha', {}, nome, el('span.numero', {}, `${g.certas}/${g.respondidas} · ${percentual(g)}`));
+  const respondidos = (campo, lista = questoes) => n.desempenho(progresso, lista, campo).filter((g) => g.respondidas);
   const leis = respondidos('lei');
+  const assuntos = leis.flatMap((l) => respondidos('assunto', naLei(l.chave)).map((g) => ({ ...g, lei: l.chave })))
+    .sort((a, b) => a.percentual - b.percentual || b.respondidas - a.respondidas);
+  const treino = (g) => el('li', {}, el('button.linha', {
+    type: 'button', onclick: () => treinar({ titulo: g.chave, lei: g.lei, assunto: g.chave, nivel: 'Todos', tipo: 'todas' }),
+  }, el('span', {}, g.chave, el('span.origem', {}, curto(g.lei))), el('span.numero', {}, `${g.certas}/${g.respondidas} · ${percentual(g)}`)));
+  const simulados = (progresso.simulados ?? []).slice(-5).reverse();
   const estado = el('p', { role: 'status' });
   const arquivo = el('input', {
     type: 'file', accept: '.json,application/json', hidden: true,
@@ -301,12 +405,16 @@ function telaProgresso() {
   mostrar(
     el('h1', {}, 'Meu progresso'),
     leis.length
-      ? [el('p.suave', {}, 'Do mais fraco ao mais forte, pela última resposta de cada questão.'),
-        el('h2', {}, 'Por assunto'), el('ul.lista', {}, respondidos('assunto').map((g) => grupo(g, g.chave))),
-        el('h2', {}, 'Por nível'), el('ul.lista', {}, respondidos('nivel').map((g) => grupo(g, g.chave))),
-        el('h2', {}, 'Por lei'), el('ul.lista', {}, leis.map((g) => grupo(g, curto(g.chave))))]
+      ? [el('h2', {}, 'Por lei'), el('ul.lista', {}, leis.map((g) => linha(g, curto(g.chave)))),
+        el('h2', {}, 'Assuntos mais fracos'), el('p.suave', {}, 'Toque em um assunto para treinar.'),
+        el('ul.lista', {}, assuntos.slice(0, 5).map(treino)),
+        assuntos.length > 5 && el('details', {}, el('summary', {}, `Ver os outros ${assuntos.length - 5}`), el('ul.lista', {}, assuntos.slice(5).map(treino))),
+        el('h2', {}, 'Por nível'), el('ul.lista', {}, respondidos('nivel').map((g) => linha(g, g.chave)))]
       : el('p', {}, 'Nenhuma questão respondida ainda. Seus acertos por assunto aparecem aqui.'),
-    el('h2', {}, 'Cópia do progresso'),
+    simulados.length > 0 && [el('h2', {}, 'Simulados'),
+      el('ul.lista', {}, simulados.map((x) => el('li.linha', {}, x.dia.split('-').reverse().join('/'), el('span.numero', {}, `${notaDe(x.certas, x.total)} pontos · ${x.certas} de ${x.total} certas`)))),
+      progresso.resultado && link('Ver a correção do último', '#/resultado')],
+    el('h2', { id: 'copia' }, 'Cópia do progresso'),
     el('p.suave', {}, 'O progresso fica só neste aparelho. Salve uma cópia para não perder ou para levar a outro aparelho.'),
     botao('Salvar cópia', () => {
       guardar({ ...progresso, ultimaCopia: hoje() });
@@ -320,11 +428,23 @@ function telaProgresso() {
     }),
     botao('Restaurar cópia', () => arquivo.click()), arquivo, estado,
   );
+  if (secao === 'copia') document.getElementById('copia').scrollIntoView();
 }
+
+// Teclado: letra marca a alternativa, Enter aciona o botão principal da questão
+document.addEventListener('keydown', (e) => {
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || e.target.closest('textarea, a, button, summary')) return;
+  const alvo = e.key === 'Enter' ? tela.querySelector('.barra .principal:enabled')
+    : /^[a-e]$/i.test(e.key) ? tela.querySelector(`fieldset:enabled input[value=${e.key.toUpperCase()}]`) : null;
+  if (!alvo) return;
+  e.preventDefault();
+  alvo.click();
+  if (alvo.type === 'radio') alvo.focus();
+});
 
 function rota() {
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, progresso: telaProgresso, comentarios: telaComentarios }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, progresso: () => telaProgresso(id), comentarios: telaComentarios }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.topo a')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
