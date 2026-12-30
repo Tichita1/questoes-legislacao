@@ -17,7 +17,7 @@ export const diasAte = (dia, alvo) => Math.round((emUTC(alvo) - emUTC(dia)) / 86
 
 export const novoProgresso = () => ({ versao: 1, respostas: {}, lista: null, simulado: null, resultado: null, simulados: [], ultimaCopia: null });
 
-export function responder(progresso, questao, letra, hoje) {
+export function responder(progresso, questao, letra, hoje, hora = Date.now()) {
   const certa = letra === questao.correta;
   const antes = progresso.respostas[questao.id];
   let nivel = null;
@@ -33,7 +33,7 @@ export function responder(progresso, questao, letra, hoje) {
   }
   return {
     ...progresso,
-    respostas: { ...progresso.respostas, [questao.id]: { letra, certa, dia: hoje, nivel, volta } },
+    respostas: { ...progresso.respostas, [questao.id]: { letra, certa, dia: hoje, hora, nivel, volta } },
   };
 }
 
@@ -118,6 +118,30 @@ function conferir(p) {
       && dia(r.dia) && dia(r.volta) && (r.nivel === null || Number.isInteger(r.nivel)));
   if (!ok) throw new Error('Este arquivo não é uma cópia do progresso.');
   return { ...novoProgresso(), ...p };
+}
+
+const ordenado = (x) => (Array.isArray(x) ? x.map(ordenado)
+  : x && typeof x === 'object' ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, ordenado(x[k])])) : x);
+export const iguais = (a, b) => JSON.stringify(ordenado(a)) === JSON.stringify(ordenado(b));
+
+// Junta o progresso de dois aparelhos: vale a resposta mais recente de cada questão. No empate, vale `a`.
+export function juntar(a, b) {
+  const respostas = { ...a.respostas };
+  for (const [id, r] of Object.entries(b.respostas)) {
+    const x = respostas[id];
+    if (!x || r.dia > x.dia || (r.dia === x.dia && (r.hora ?? 0) > (x.hora ?? 0))) respostas[id] = r;
+  }
+  // Mesmo simulado nas duas cópias conta uma vez; dois iguais na mesma cópia contam dois
+  const simulados = [...(a.simulados ?? [])];
+  const sobra = simulados.map((s) => JSON.stringify(ordenado(s)));
+  for (const s of b.simulados ?? []) {
+    const i = sobra.indexOf(JSON.stringify(ordenado(s)));
+    if (i < 0) simulados.push(s); else sobra.splice(i, 1);
+  }
+  simulados.sort((x, y) => (x.dia < y.dia ? -1 : x.dia > y.dia ? 1 : (x.hora ?? 0) - (y.hora ?? 0)));
+  const novo = (b.alterado ?? 0) > (a.alterado ?? 0) ? b : a; // o que está em andamento vem do último aparelho usado
+  const copias = [a.ultimaCopia, b.ultimaCopia].filter(Boolean).sort();
+  return { ...novo, respostas, simulados, ultimaCopia: copias.at(-1) ?? null };
 }
 
 export const exportar = (progresso) => JSON.stringify(progresso);

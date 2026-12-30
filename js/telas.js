@@ -1,5 +1,6 @@
 import * as n from './nucleo.js';
 import * as c from './comentarios.js';
+import * as conta from './conta.js';
 import { COMENTARIOS } from './config.js';
 
 const tela = document.getElementById('tela');
@@ -47,6 +48,11 @@ function avisar(texto) {
 }
 
 function guardar(novo) {
+  gravarAqui({ ...novo, alterado: Date.now() });
+  if (conta.sessao(armazenamento)) agendarConta(3000);
+}
+
+function gravarAqui(novo) {
   progresso = novo;
   if (!n.salvar(armazenamento, progresso)) avisar('Não foi possível salvar o progresso neste aparelho. Ele será perdido ao fechar a página.');
 }
@@ -133,7 +139,145 @@ function telaMensagens() {
   contarMensagens();
 }
 
+// Conta: o aparelho continua valendo sozinho; a conta é a cópia que não se perde
+const ERROS_CONTA = {
+  rede: 'Sem internet. O progresso está neste aparelho e será enviado depois.',
+  espera: 'Muitas tentativas seguidas. Espere alguns minutos.',
+  servidor: 'A conta não respondeu. O progresso está neste aparelho e será enviado depois.',
+  sair: 'Sua sessão terminou. Entre de novo para voltar a guardar na conta.',
+};
+let relogioConta;
+let ocupada = null;
+let estadoConta = '';
+
+function agendarConta(ms) {
+  clearTimeout(relogioConta);
+  relogioConta = setTimeout(sincronizarConta, ms);
+}
+
+function dizerConta(texto) {
+  estadoConta = texto;
+  const e = document.getElementById('estado-conta');
+  if (e) e.textContent = texto;
+}
+
+async function sincronizarConta() {
+  if (!conta.sessao(armazenamento)) return;
+  if (ocupada) { await ocupada; agendarConta(500); return; }
+  clearTimeout(relogioConta);
+  ocupada = (async () => {
+    try {
+      const antes = progresso;
+      const respondendo = /^#\/(questao|simulado)/.test(location.hash);
+      const junto = await conta.sincronizar(armazenamento, COMENTARIOS, () => progresso);
+      const mudou = !n.iguais(junto, progresso);
+      if (mudou) {
+        const novo = n.juntar(progresso, junto);
+        // No meio de uma questão, não troca a lista que está na tela
+        if (respondendo) Object.assign(novo, { lista: progresso.lista, simulado: progresso.simulado, alterado: progresso.alterado });
+        gravarAqui(novo);
+        if (progresso !== antes && /^(#\/?|#\/progresso|#\/erradas)?$/.test(location.hash)) rota();
+      }
+      dizerConta(`Progresso guardado na conta às ${new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}.`);
+    } catch (e) {
+      dizerConta(ERROS_CONTA[e.tipo] ?? ERROS_CONTA.servidor);
+      if (e.tipo === 'sair') { avisar(ERROS_CONTA.sair); if (location.hash === '#/conta') telaConta(); } else if (!e.tipo) console.error(e);
+    }
+  })();
+  await ocupada;
+  ocupada = null;
+}
+
+function campo(id, rotulo, atributos) {
+  const entrada = el('input.campo', { id, required: true, ...atributos });
+  return [entrada, el('p', {}, el('label', { for: id }, rotulo), entrada)];
+}
+
+function telaConta() {
+  const s = conta.sessao(armazenamento);
+  if (!s) { telaEntrar(); return; }
+  const [senha, linha] = campo('senha-nova', 'Senha nova (8 letras ou números, no mínimo)', { type: 'password', autocomplete: 'new-password', minlength: 8 });
+  const estado = el('p', { role: 'status' });
+  const trocar = el('button.botao', { type: 'submit' }, 'Trocar senha');
+  mostrar(
+    el('h1', {}, 'Minha conta'),
+    el('p', {}, `Você entrou como ${s.email}. O progresso é guardado sozinho a cada resposta. Em outro aparelho, entre com o mesmo e-mail e senha para continuar.`),
+    el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta),
+    botao('Guardar agora', () => { dizerConta('Guardando…'); sincronizarConta(); }),
+    el('details', {}, el('summary', {}, 'Trocar senha'), el('form', {
+      onsubmit: async (e) => {
+        e.preventDefault();
+        trocar.disabled = true;
+        try {
+          await conta.trocarSenha(armazenamento, COMENTARIOS, senha.value);
+          senha.value = '';
+          estado.textContent = 'Senha trocada.';
+        } catch (x) {
+          estado.textContent = x.tipo === 'recusado' ? 'A senha não foi aceita. Use uma diferente da atual ou saia, entre de novo e repita.' : x.tipo === 'rede' ? 'Sem internet. Tente de novo.' : ERROS_CONTA[x.tipo] ?? 'Não foi possível trocar a senha.';
+        }
+        trocar.disabled = false;
+      },
+    }, linha, trocar, estado)),
+    botao('Sair da conta', async () => {
+      await conta.sair(armazenamento, COMENTARIOS);
+      estadoConta = '';
+      telaConta();
+    }),
+    el('p.suave', {}, 'Ao sair, o progresso continua neste aparelho, mas deixa de ser guardado na conta.'),
+  );
+}
+
+const ERROS_ENTRAR = {
+  rede: 'Sem internet. Tente de novo.',
+  espera: ERROS_CONTA.espera,
+  existe: 'Já existe uma conta com este e-mail. Use “Já tenho conta”.',
+  fraca: 'Senha fraca. Use uma mais longa, com letras e números.',
+  email: 'Confira o e-mail digitado.',
+  fechado: 'A criação de contas está fechada. Fale com quem mantém o app.',
+  confirmar: 'Não foi possível concluir a conta. Fale com quem mantém o app.',
+};
+
+function telaEntrar(criar = false) {
+  const [email, linhaEmail] = campo('email', 'E-mail', { type: 'email', autocomplete: 'username', inputmode: 'email' });
+  const [senha, linhaSenha] = campo('senha', criar ? 'Crie uma senha (8 letras ou números, no mínimo)' : 'Senha', { type: 'password', autocomplete: criar ? 'new-password' : 'current-password', minlength: criar && 8 });
+  const estado = el('p', { role: 'status' });
+  const enviar = el('button.botao.principal', { type: 'submit' }, criar ? 'Criar conta' : 'Entrar');
+  mostrar(
+    el('h1', {}, criar ? 'Criar conta' : 'Entrar na conta'),
+    el('p', {}, 'Com a conta, o progresso não se perde se você trocar de aparelho ou limpar o navegador. O que já respondeu aqui é levado junto.'),
+    el('form', {
+      onsubmit: async (e) => {
+        e.preventDefault();
+        enviar.disabled = true;
+        estado.textContent = criar ? 'Criando a conta…' : 'Entrando…';
+        try {
+          const s = await conta[criar ? 'criar' : 'entrar'](armazenamento, COMENTARIOS, email.value, senha.value);
+          if (conta.outroDono(armazenamento, s.id)) {
+            if (!window.confirm('O progresso deste aparelho é de outra conta e será trocado pelo desta. Continuar?')) {
+              await conta.sair(armazenamento, COMENTARIOS);
+              telaEntrar();
+              return;
+            }
+            gravarAqui(n.novoProgresso());
+          }
+          conta.marcarDono(armazenamento, s.id);
+          avisar(null);
+          estadoConta = 'Guardando…';
+          telaConta();
+          sincronizarConta();
+        } catch (x) {
+          estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' && !criar ? 'E-mail ou senha incorretos.' : 'Não foi possível entrar agora. Tente de novo mais tarde.');
+          enviar.disabled = false;
+        }
+      },
+    }, linhaEmail, linhaSenha, enviar, estado),
+    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar(!criar)),
+    el('p.suave', {}, criar ? 'Confira o e-mail e anote a senha: o app não envia e-mail para recuperar.' : 'Esqueceu a senha? Fale com quem mantém o app.'),
+  );
+}
+
 async function sincronizar() {
+  sincronizarConta();
   c.enviarPendentes(armazenamento, COMENTARIOS);
   await c.buscarRespostas(armazenamento);
   if (location.hash === '#/mensagens' && c.naoLidas(armazenamento)) telaMensagens();
@@ -186,7 +330,8 @@ function inicio() {
   const continuar = emAndamento(lista);
   const respondidas = Object.keys(progresso.respostas).length;
   const referencia = progresso.ultimaCopia ?? Object.values(progresso.respostas).map((r) => r.dia).sort()[0];
-  const lembrar = respondidas > 0 && n.diasAte(referencia, hoje()) >= DIAS_ENTRE_COPIAS;
+  const naConta = conta.sessao(armazenamento);
+  const lembrar = !naConta && respondidas > 0 && n.diasAte(referencia, hoje()) >= DIAS_ENTRE_COPIAS;
   const instalado = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   mostrar(
     el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : 'Legislação Municipal'),
@@ -205,7 +350,8 @@ function inicio() {
         !g ? 'sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas · ${percentual(g)}` : `${g.total} questões`)));
     })),
     lembrar && el('p', {}, 'Faz uma semana ou mais sem cópia do progresso. ', el('a', { href: '#/progresso/copia' }, 'Salvar uma cópia')),
-    !instalado && el('p.suave', {}, 'Para não perder o progresso, instale o app: no menu do navegador, escolha “Adicionar à tela de início”. Faça isso antes de começar a estudar.'),
+    !naConta && el('p', {}, el('a', { href: '#/conta' }, 'Entrar com e-mail'), ' para guardar o progresso e usar em outro aparelho.'),
+    !instalado && !naConta && el('p.suave', {}, 'Para não perder o progresso, instale o app: no menu do navegador, escolha “Adicionar à tela de início”. Faça isso antes de começar a estudar.'),
   );
 }
 
@@ -373,7 +519,7 @@ function corrigir(fila) {
   const certas = fila.filter((q) => letras[q.id] === q.correta).length;
   guardar({
     ...novo, simulado: null, resultado: { ids: fila.map((q) => q.id), letras, dia },
-    simulados: [...(novo.simulados ?? []), { dia, certas, total: fila.length }],
+    simulados: [...(novo.simulados ?? []), { dia, hora: Date.now(), certas, total: fila.length }],
   });
   location.hash = '#/resultado';
 }
@@ -458,7 +604,7 @@ function telaProgresso(secao) {
       if (!f) return;
       try {
         const novo = n.importar(await f.text());
-        if (!window.confirm('A cópia vai substituir o progresso deste aparelho. Continuar?')) return;
+        if (!window.confirm(conta.sessao(armazenamento) ? 'A cópia vai ser juntada ao progresso da sua conta. Continuar?' : 'A cópia vai substituir o progresso deste aparelho. Continuar?')) return;
         guardar(novo);
         telaProgresso();
         avisar(null);
@@ -480,8 +626,12 @@ function telaProgresso(secao) {
     simulados.length > 0 && [el('h2', {}, 'Simulados'),
       el('ul.lista', {}, simulados.map((x) => el('li.linha', {}, x.dia.split('-').reverse().join('/'), el('span.numero', {}, `${notaDe(x.certas, x.total)} pontos · ${x.certas} de ${x.total} certas`)))),
       progresso.resultado && link('Ver a correção do último', '#/resultado')],
+    el('h2', {}, 'Conta'),
+    conta.sessao(armazenamento)
+      ? [el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta), link('Minha conta', '#/conta')]
+      : [el('p.suave', {}, 'O progresso está só neste aparelho. Entre com seu e-mail para não perder.'), link('Entrar com e-mail', '#/conta')],
     el('h2', { id: 'copia' }, 'Cópia do progresso'),
-    el('p.suave', {}, 'O progresso fica só neste aparelho. Salve uma cópia para não perder ou para levar a outro aparelho.'),
+    el('p.suave', {}, 'Um arquivo com suas respostas, para guardar onde quiser.'),
     botao('Salvar cópia', () => {
       guardar({ ...progresso, ultimaCopia: hoje() });
       const url = URL.createObjectURL(new Blob([n.exportar(progresso)], { type: 'application/json' }));
@@ -510,7 +660,7 @@ document.addEventListener('keydown', (e) => {
 
 function rota() {
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.topo a')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -530,6 +680,7 @@ try {
   window.addEventListener('hashchange', rota);
   rota();
   window.addEventListener('online', sincronizar);
+  document.addEventListener('visibilitychange', () => agendarConta(0));
   contarMensagens();
   sincronizar();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* sem uso offline */ });
