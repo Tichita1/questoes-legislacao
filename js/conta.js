@@ -3,6 +3,7 @@ import { importar, juntar, iguais } from './nucleo.js';
 
 const SESSAO = 'questoes-conta';
 const DONO = 'questoes-conta-dono';
+const ADMIN = 'questoes-conta-admin';
 
 const lerJson = (arm, chave) => { try { return JSON.parse(arm.getItem(chave)); } catch { return null; } };
 export const sessao = (arm) => lerJson(arm, SESSAO);
@@ -73,12 +74,26 @@ async function comToken(arm, config, buscar, caminho, opcoes) {
 export async function sair(arm, config, buscar = fetch) {
   const s = sessao(arm);
   arm.removeItem(SESSAO);
+  arm.removeItem(ADMIN);
   if (s) await pedir(buscar, config, '/auth/v1/logout?scope=local', { method: 'POST', token: s.acesso }).catch(() => {});
 }
 
 export async function trocarSenha(arm, config, senha, buscar = fetch) {
   const r = await comToken(arm, config, buscar, () => '/auth/v1/user', { method: 'PUT', body: JSON.stringify({ password: senha }) });
   if (!r.ok) throw falha(r);
+}
+
+// Só mostra o botão do painel. Quem decide o acesso é o banco (ver supabase/painel.sql).
+export const ehAdmin = (arm) => Boolean(sessao(arm)) && lerJson(arm, ADMIN) === sessao(arm).id;
+
+// Devolve null para quem não é administrador
+export async function painel(arm, config, buscar = fetch) {
+  const r = await comToken(arm, config, buscar, () => '/rest/v1/rpc/painel', { method: 'POST', body: '{}' });
+  if (!r.ok && r.status !== 404) throw falha(r);
+  const dados = r.ok ? r.corpo : null;
+  const s = sessao(arm);
+  if (dados && s) arm.setItem(ADMIN, JSON.stringify(s.id)); else arm.removeItem(ADMIN);
+  return dados;
 }
 
 // Lê a cópia da conta, junta com o progresso daqui e grava o resultado.

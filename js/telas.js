@@ -188,6 +188,70 @@ async function sincronizarConta() {
   ocupada = null;
 }
 
+const AVISO_VISIVEL = 'Quem mantém o app consegue ver o e-mail da conta e o progresso guardado nela, mas não a senha.';
+
+// Descobre se esta conta tem painel; sem internet, vale o que já se sabia
+async function conferirAdmin() {
+  const antes = conta.ehAdmin(armazenamento);
+  try { await conta.painel(armazenamento, COMENTARIOS); } catch { return; }
+  if (conta.ehAdmin(armazenamento) !== antes && /^(#\/?|#\/conta)?$/.test(location.hash) && !tela.querySelector('details[open]')) rota();
+}
+
+const dataHora = (iso) => new Date(iso).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(', ', ' às ');
+
+function pessoaNoPainel(pessoa) {
+  let p = null;
+  try { p = pessoa.dados && n.importar(JSON.stringify(pessoa.dados)); } catch { /* mostrado abaixo */ }
+  const feitas = p ? questoes.filter((q) => p.respostas[q.id]) : [];
+  const certas = feitas.filter((q) => p.respostas[q.id].certa).length;
+  const resumo = !pessoa.dados ? 'nada guardado ainda' : !p ? 'progresso ilegível'
+    : feitas.length ? `${feitas.length} de ${questoes.length} feitas · ${Math.round((certas / feitas.length) * 100)}% de acerto` : 'nenhuma questão respondida';
+  const linha = (g, nome) => el('li.linha', {}, nome, el('span.numero', {}, `${g.certas}/${g.respondidas} · ${percentual(g)}`));
+  const montar = () => {
+    if (!feitas.length) return [];
+    const leis = n.desempenho(p, questoes, 'lei').filter((g) => g.respondidas);
+    const erradas = n.erradas(p, questoes);
+    const simulados = (p.simulados ?? []).slice(-10).reverse();
+    return [
+      el('h3', {}, 'Por lei'), el('ul.lista', {}, leis.map((g) => linha(g, curto(g.chave)))),
+      simulados.length > 0 && [el('h3', {}, 'Últimos simulados'), el('ul.lista', {}, simulados.map((x) => el('li.linha', {}, x.dia.split('-').reverse().join('/'), el('span.numero', {}, `${notaDe(x.certas, x.total)} pontos · ${x.certas} de ${x.total} certas`))))],
+      erradas.map((l) => [el('h3', {}, `Errou em ${curto(l.chave)}`), l.assuntos.map((g) => assuntoErrado(g, p))]),
+    ].flat(Infinity).filter(Boolean);
+  };
+  const caixa = el('details.assunto', {
+    ontoggle: (e) => { if (e.target === caixa && caixa.open && caixa.children.length === 1) caixa.append(el('p.suave', {}, `${pessoa.atualizado ? `Guardou por último em ${dataHora(pessoa.atualizado)}. ` : ''}Conta criada em ${dataHora(pessoa.criada)}.`), ...montar()); },
+  }, el('summary', {}, el('span', {}, pessoa.email), el('span.numero', {}, resumo)));
+  return caixa;
+}
+
+async function telaPainel() {
+  mostrar(el('h1', {}, 'Painel'), el('p', { role: 'status' }, 'Carregando…'));
+  let dados;
+  try {
+    dados = await conta.painel(armazenamento, COMENTARIOS);
+  } catch (e) {
+    if (location.hash !== '#/painel') return;
+    if (e.tipo === 'sair') { avisar(null); telaEntrar(); return; }
+    mostrar(el('h1', {}, 'Painel'), el('p', {}, e.tipo === 'rede' ? 'Sem internet. O painel precisa de conexão.' : 'Não foi possível carregar o painel.'), botao('Tentar de novo', telaPainel, true));
+    return;
+  }
+  if (location.hash !== '#/painel') return;
+  if (!dados) { mostrar(el('h1', {}, 'Painel'), el('p', {}, 'Esta conta não tem acesso ao painel.'), link('Voltar ao início', '#/', true)); return; }
+  mostrar(
+    el('h1', {}, 'Painel'),
+    botao('Atualizar', telaPainel),
+    el('h2', {}, `Pessoas (${dados.pessoas.length})`),
+    el('p.suave', {}, 'Toque em uma pessoa para ver os detalhes.'),
+    dados.pessoas.map(pessoaNoPainel),
+    el('h2', {}, `Comentários (${dados.comentarios.length})`),
+    dados.comentarios.length ? dados.comentarios.map((x) => {
+      const q = questoes.find((y) => y.id === x.questao);
+      return el('section.item', {}, el('p.suave', {}, `${dataHora(x.quando)}${x.questao ? ` · ${x.questao}` : ' · Sobre o app'}`), el('p.texto-livre', {}, x.texto),
+        q && el('details', {}, el('summary', {}, 'Ver a questão'), alternativas(q, null, true)));
+    }) : el('p', {}, 'Nenhum comentário ainda.'),
+  );
+}
+
 function campo(id, rotulo, atributos) {
   const entrada = el('input.campo', { id, required: true, ...atributos });
   return [entrada, el('p', {}, el('label', { for: id }, rotulo), entrada)];
@@ -201,8 +265,10 @@ function telaConta() {
   const trocar = el('button.botao', { type: 'submit' }, 'Trocar senha');
   mostrar(
     el('h1', {}, 'Minha conta'),
+    conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel', true),
     el('p', {}, `Você entrou como ${s.email}. O progresso é guardado sozinho a cada resposta. Em outro aparelho, entre com o mesmo e-mail e senha para continuar.`),
     el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta),
+    el('p.suave', {}, AVISO_VISIVEL),
     botao('Guardar agora', () => { dizerConta('Guardando…'); sincronizarConta(); }),
     el('details', {}, el('summary', {}, 'Trocar senha'), el('form', {
       onsubmit: async (e) => {
@@ -221,6 +287,8 @@ function telaConta() {
     botao('Sair da conta', async () => {
       await conta.sair(armazenamento, COMENTARIOS);
       estadoConta = '';
+      semConta = false;
+      try { sessionStorage.removeItem(SEM_CONTA); } catch { /* sem sessão */ }
       telaConta();
     }),
     el('p.suave', {}, 'Ao sair, o progresso continua neste aparelho, mas deixa de ser guardado na conta.'),
@@ -237,7 +305,19 @@ const ERROS_ENTRAR = {
   confirmar: 'Não foi possível concluir a conta. Fale com quem mantém o app.',
 };
 
-function telaEntrar(criar = false) {
+// Tela de entrada: aparece ao abrir, até a pessoa entrar ou escolher seguir sem conta
+const SEM_CONTA = 'questoes-sem-conta';
+let semConta = !armazenamento;
+try { semConta ||= Boolean(sessionStorage.getItem(SEM_CONTA)); } catch { /* vale só até recarregar */ }
+const pedirEntrada = () => !semConta && !conta.sessao(armazenamento);
+
+function seguirSemConta() {
+  semConta = true;
+  try { sessionStorage.setItem(SEM_CONTA, '1'); } catch { /* vale só até recarregar */ }
+  rota();
+}
+
+function telaEntrar(criar = false, entrada = false) {
   const [email, linhaEmail] = campo('email', 'E-mail', { type: 'email', autocomplete: 'username', inputmode: 'email' });
   const [senha, linhaSenha] = campo('senha', criar ? 'Crie uma senha (8 letras ou números, no mínimo)' : 'Senha', { type: 'password', autocomplete: criar ? 'new-password' : 'current-password', minlength: criar && 8 });
   const estado = el('p', { role: 'status' });
@@ -255,7 +335,7 @@ function telaEntrar(criar = false) {
           if (conta.outroDono(armazenamento, s.id)) {
             if (!window.confirm('O progresso deste aparelho é de outra conta e será trocado pelo desta. Continuar?')) {
               await conta.sair(armazenamento, COMENTARIOS);
-              telaEntrar();
+              telaEntrar(false, entrada);
               return;
             }
             gravarAqui(n.novoProgresso());
@@ -263,15 +343,17 @@ function telaEntrar(criar = false) {
           conta.marcarDono(armazenamento, s.id);
           avisar(null);
           estadoConta = 'Guardando…';
-          telaConta();
-          sincronizarConta();
+          if (entrada) rota(); else telaConta();
+          await Promise.all([sincronizarConta(), conferirAdmin()]);
         } catch (x) {
           estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' && !criar ? 'E-mail ou senha incorretos.' : 'Não foi possível entrar agora. Tente de novo mais tarde.');
           enviar.disabled = false;
         }
       },
     }, linhaEmail, linhaSenha, enviar, estado),
-    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar(!criar)),
+    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar(!criar, entrada)),
+    entrada && botao('Continuar sem conta', seguirSemConta),
+    criar && el('p.suave', {}, AVISO_VISIVEL),
     el('p.suave', {}, criar ? 'Confira o e-mail e anote a senha: o app não envia e-mail para recuperar.' : 'Esqueceu a senha? Fale com quem mantém o app.'),
   );
 }
@@ -336,6 +418,7 @@ function inicio() {
   mostrar(
     el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : 'Legislação Municipal'),
     el('p.suave', {}, concurso.nome),
+    conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel'),
     continuar && link(`Continuar ${lista.titulo} · ${lista.pos + 1} de ${lista.fila.length}`, '#/questao', true),
     revisoes.length > 0 && botao(`Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, () => comecar('Revisão', revisoes), !continuar),
     progresso.simulado
@@ -557,6 +640,17 @@ function linkErradas() {
   return total > 0 && link(total === 1 ? 'Ver a questão que errei' : `Ver as ${total} questões que errei`, '#/erradas');
 }
 
+// As questões só são montadas ao abrir o assunto: a lista pode ser longa
+function assuntoErrado(g, p, refazer) {
+  const item = (q) => el('section.item', {},
+    el('p.suave', {}, q.nivel), alternativas(q, p.respostas[q.id].letra, true),
+    el('p', {}, q.explicacao), trechoDaLei(q), refazer && comentarQuestao(q));
+  const caixa = el('details.assunto', {
+    ontoggle: () => { if (caixa.open && caixa.children.length === 1) caixa.append(...[refazer?.(g.questoes), ...g.questoes.map(item)].filter(Boolean)); },
+  }, el('summary', {}, el('span', {}, g.chave), el('span.numero', {}, plural(g.questoes.length, 'errada', 'erradas'))));
+  return caixa;
+}
+
 function telaErradas() {
   const leis = listaErradas();
   const todas = leis.flatMap((l) => l.questoes);
@@ -565,22 +659,12 @@ function telaErradas() {
     const texto = quantas < qs.length ? `Refazer ${quantas} das ${qs.length}` : quantas === 1 ? 'Refazer esta questão' : `Refazer estas ${quantas} questões`;
     return botao(texto, () => comecar('Questões que errei', n.bloco(qs, progresso, BLOCO, Math.random)), principal);
   };
-  const item = (q) => el('section.item', {},
-    el('p.suave', {}, q.nivel), alternativas(q, progresso.respostas[q.id].letra, true),
-    el('p', {}, q.explicacao), trechoDaLei(q), comentarQuestao(q));
-  // As questões só são montadas ao abrir o assunto: a lista pode ser longa
-  const assunto = (g) => {
-    const caixa = el('details.assunto', {
-      ontoggle: () => { if (caixa.open && caixa.children.length === 1) caixa.append(refazer(g.questoes), ...g.questoes.map(item)); },
-    }, el('summary', {}, el('span', {}, g.chave), el('span.numero', {}, plural(g.questoes.length, 'errada', 'erradas'))));
-    return caixa;
-  };
   mostrar(
     el('h1', {}, 'Questões que errei'),
     todas.length
       ? [el('p', {}, `${plural(todas.length, 'questão', 'questões')}. Onde você mais errou vem primeiro. Ao acertar, a questão sai desta lista.`),
         refazer(todas, true),
-        leis.map((l) => [el('h2', {}, `${curto(l.chave)} · ${plural(l.questoes.length, 'errada', 'erradas')}`), l.assuntos.map(assunto)])]
+        leis.map((l) => [el('h2', {}, `${curto(l.chave)} · ${plural(l.questoes.length, 'errada', 'erradas')}`), l.assuntos.map((g) => assuntoErrado(g, progresso, refazer))])]
       : [el('p', {}, 'Nenhuma questão errada no momento. As que você errar aparecem aqui.'), link('Voltar ao início', '#/', true)],
   );
 }
@@ -659,8 +743,9 @@ document.addEventListener('keydown', (e) => {
 });
 
 function rota() {
+  if (/^(#\/?)?$/.test(location.hash) && pedirEntrada()) { telaEntrar(false, true); return; }
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, painel: telaPainel, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.topo a')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -683,6 +768,7 @@ try {
   document.addEventListener('visibilitychange', () => agendarConta(0));
   contarMensagens();
   sincronizar();
+  if (conta.sessao(armazenamento)) conferirAdmin();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* sem uso offline */ });
   navigator.storage?.persist?.().catch(() => {});
 } catch (e) {
