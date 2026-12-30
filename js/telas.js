@@ -1,4 +1,6 @@
 import * as n from './nucleo.js';
+import * as c from './comentarios.js';
+import { COMENTARIOS } from './config.js';
 
 const tela = document.getElementById('tela');
 const LETRAS = 'ABCDE';
@@ -54,20 +56,57 @@ function trechoDaLei(q) {
   return [q, ...(q.apoio ?? [])].map((f) => el('blockquote', {}, el('cite', {}, `${curto(q.lei)}, art. ${f.artigo}`), f.trecho));
 }
 
-function reportar(q) {
-  const estado = el('span', { role: 'status' });
-  return el('div', {}, el('button.discreto', {
-    type: 'button',
-    onclick: async () => {
-      const texto = `Problema na questão ${q.id} (${curto(q.lei)}, art. ${q.artigo}): "${q.enunciado}"\nO que está errado: `;
-      try {
-        await navigator.clipboard.writeText(texto);
-        estado.textContent = ' Texto copiado. Cole na mensagem para quem mantém o app.';
-      } catch {
-        window.prompt('Copie este texto e envie para quem mantém o app:', texto);
-      }
+// Formulário de comentário; com `q`, vai ligado à questão
+function comentar(q, aoGuardar) {
+  const campo = `comentario-${q?.id ?? 'geral'}`;
+  const estado = el('p', { role: 'status' });
+  const texto = el('textarea', { id: campo, rows: 4, maxlength: c.LIMITE, required: true });
+  const enviar = el('button.botao', { type: 'submit' }, 'Enviar comentário');
+  return el('form', {
+    onsubmit: async (e) => {
+      e.preventDefault();
+      if (!texto.value.trim()) { estado.textContent = 'Escreva o comentário antes de enviar.'; texto.focus(); return; }
+      const novo = c.acrescentar(armazenamento, { id: crypto.randomUUID(), texto: texto.value, questao: q?.id, dia: hoje() });
+      if (!novo) { estado.textContent = 'Não foi possível guardar o comentário neste aparelho. Copie o texto e tente de novo.'; return; }
+      texto.value = '';
+      enviar.disabled = true;
+      estado.textContent = 'Enviando…';
+      await c.enviarPendentes(armazenamento, COMENTARIOS);
+      const chegou = c.ler(armazenamento).find((x) => x.id === novo.id)?.enviado;
+      estado.textContent = chegou ? 'Comentário enviado. Obrigado!' : 'Comentário guardado neste aparelho. Ele será enviado quando houver internet.';
+      enviar.disabled = false;
+      aoGuardar?.();
     },
-  }, 'Reportar erro nesta questão'), estado);
+  },
+  el('label', { for: campo }, q ? `O que você quer dizer sobre esta questão (${curto(q.lei)}, art. ${q.artigo})?` : 'Seu comentário'),
+  texto, enviar, estado);
+}
+
+const comentarQuestao = (q) => el('details.comentar', {}, el('summary', {}, 'Comentar esta questão'), comentar(q));
+
+function telaComentarios() {
+  const lista = el('div', { id: 'meus-comentarios' });
+  const listar = () => {
+    const meus = c.ler(armazenamento).reverse();
+    lista.replaceChildren(...(meus.length ? [el('h2', {}, 'Seus comentários'), el('ul.lista', {}, meus.map((m) => {
+      const q = questoes.find((x) => x.id === m.questao);
+      return el('li.comentario', {},
+        el('p.suave', {}, [m.dia?.split('-').reverse().join('/'), q && `${curto(q.lei)}, art. ${q.artigo}`, m.enviado ? 'Enviado' : 'Aguardando internet'].filter(Boolean).join(' · ')),
+        el('p', {}, m.texto));
+    }))] : []));
+  };
+  listar();
+  mostrar(
+    el('h1', {}, 'Comentários'),
+    el('p', {}, 'Achou um erro, ficou com dúvida ou tem uma ideia? Escreva aqui. Para falar de uma questão, use “Comentar esta questão” depois de responder.'),
+    comentar(null, listar),
+    el('p.suave', {}, 'Quem mantém o app lê os comentários. Eles vão sem o seu nome; se quiser resposta, diga quem é.'),
+    lista,
+  );
+}
+
+function enviarComentarios() {
+  c.enviarPendentes(armazenamento, COMENTARIOS);
 }
 
 // Alternativas; com `corrigir`, mostra a certa e a marcada
@@ -170,7 +209,7 @@ function telaQuestao() {
       el(`p.resultado.${certa ? 'sim' : 'nao'}`, { role: 'status' }, certa ? 'Você acertou' : `Você errou. A resposta certa é ${q.correta}.`),
       el('p', {}, q.explicacao), trechoDaLei(q),
       botao(sessao.pos < fila.length ? 'Próxima questão' : 'Ver resultado', telaQuestao, true),
-      alternativas(q, marcada, true), reportar(q));
+      alternativas(q, marcada, true), comentarQuestao(q));
   }, true);
   responder.disabled = true;
   mostrar(cabeca, alternativas(q, null, false, (letra) => { marcada = letra; responder.disabled = false; }), responder);
@@ -233,7 +272,7 @@ function corrigir(fila) {
     link('Voltar ao início', '#/', true),
     fila.map((q, i) => el('section.item', {},
       el(`p.resultado.${letras[q.id] === q.correta ? 'sim' : 'nao'}`, {}, `${i + 1}. ${letras[q.id] === q.correta ? 'Certa' : letras[q.id] ? 'Errada' : 'Sem resposta'}`),
-      alternativas(q, letras[q.id], true), el('p', {}, q.explicacao), trechoDaLei(q), reportar(q))),
+      alternativas(q, letras[q.id], true), el('p', {}, q.explicacao), trechoDaLei(q), comentarQuestao(q))),
   );
 }
 
@@ -285,7 +324,11 @@ function telaProgresso() {
 
 function rota() {
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, progresso: telaProgresso }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, progresso: telaProgresso, comentarios: telaComentarios }[nome] ?? inicio)();
+  for (const a of document.querySelectorAll('.topo a')) {
+    if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  }
 }
 
 const ler = async (caminho) => {
@@ -300,6 +343,8 @@ try {
   avisar(aviso);
   window.addEventListener('hashchange', rota);
   rota();
+  window.addEventListener('online', enviarComentarios);
+  enviarComentarios();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => { /* sem uso offline */ });
   navigator.storage?.persist?.().catch(() => {});
 } catch (e) {

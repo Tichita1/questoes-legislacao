@@ -1,6 +1,6 @@
 // Rede primeiro, para receber questões corrigidas; cópia local quando não há internet.
-const CACHE = 'questoes-v7';
-const BASE = ['./', 'index.html', 'estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'js/nucleo.js', 'js/telas.js', 'dados/catalogo.json'];
+const CACHE = 'questoes-v8';
+const BASE = ['./', 'index.html', 'estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'js/nucleo.js', 'js/telas.js', 'js/comentarios.js', 'js/config.js', 'dados/catalogo.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
