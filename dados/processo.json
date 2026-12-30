@@ -1,0 +1,2154 @@
+[
+ {
+  "id": "processo-001",
+  "lei": "processo",
+  "artigo": "1",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, suas normas gerais sobre processo administrativo aplicam-se",
+  "alternativas": [
+   "somente à Administração direta do Município.",
+   "somente às autarquias e fundações municipais.",
+   "à Administração direta e, quanto à indireta, somente às autarquias.",
+   "somente aos processos disciplinares do Município.",
+   "à Administração direta e indireta do Município."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 1º alcança a Administração direta e a indireta. O art. 76 estende os preceitos, no que couber, à Câmara Municipal em função administrativa.",
+  "trecho": "no âmbito da Administração direta e indireta do Município de Santa Luzia"
+ },
+ {
+  "id": "processo-002",
+  "lei": "processo",
+  "artigo": "2",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, assinale a alternativa que apresenta apenas princípios expressos no art. 2º.",
+  "alternativas": [
+   "Finalidade, oralidade e transparência.",
+   "Finalidade, economicidade e transparência.",
+   "Economicidade, gratuidade e hierarquia.",
+   "Motivação, vitaliciedade e publicidade.",
+   "Razoabilidade, anterioridade e eficiência."
+  ],
+  "correta": "B",
+  "explicacao": "Finalidade, economicidade e transparência estão na lista do art. 2º. Oralidade, gratuidade, hierarquia, vitaliciedade e anterioridade não estão.",
+  "trecho": "finalidade, motivação, razoabilidade, eficiência, economicidade, ampla defesa, do contraditório e da transparência."
+ },
+ {
+  "id": "processo-003",
+  "lei": "processo",
+  "artigo": "4",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, condicionar o exercício de direito, impor dever, prever infração ou prescrever sanção é matéria reservada",
+  "alternativas": [
+   "ao decreto do Prefeito.",
+   "à portaria da autoridade competente.",
+   "à resolução da Câmara Municipal.",
+   "ao regimento de cada órgão.",
+   "à lei."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 4º é expresso: somente a lei pode fazê-lo. Decreto, portaria, resolução e regimento não podem, por si, criar dever, infração ou sanção.",
+  "trecho": "Somente a lei poderá condicionar o exercício de direito, impor dever, prever infração ou prescrever sanção."
+ },
+ {
+  "id": "processo-004",
+  "lei": "processo",
+  "artigo": "5",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a cobrança de despesas processuais no processo administrativo é",
+  "alternativas": [
+   "proibida, sem qualquer ressalva.",
+   "permitida, conforme tabela fixada pela autoridade do processo.",
+   "proibida, ressalvadas as exigidas em lei.",
+   "permitida apenas na fase de recurso.",
+   "permitida apenas para pessoas jurídicas."
+  ],
+  "correta": "C",
+  "explicacao": "O critério está no art. 5º, IX. A regra é a proibição, com exceção do que a lei exigir.",
+  "trecho": "proibição de cobrança de despesas processuais, ressalvadas as exigidas em lei;"
+ },
+ {
+  "id": "processo-005",
+  "lei": "processo",
+  "artigo": "6",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, “autoridade” é o agente público",
+  "alternativas": [
+   "ocupante de cargo efetivo.",
+   "nomeado diretamente pelo Prefeito.",
+   "responsável pela guarda dos autos.",
+   "dotado de poder de decisão.",
+   "com mais de três anos de exercício."
+  ],
+  "correta": "D",
+  "explicacao": "É a definição do art. 6º, I. O que importa é o poder de decidir, não o tipo de vínculo.",
+  "trecho": "autoridade - o agente público dotado de poder de decisão;"
+ },
+ {
+  "id": "processo-006",
+  "lei": "processo",
+  "artigo": "6",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, documentos ainda não autuados que exijam decisão",
+  "alternativas": [
+   "são considerados processo administrativo.",
+   "só se tornam processo administrativo após a autuação.",
+   "só se tornam processo administrativo após parecer jurídico.",
+   "devem ser devolvidos ao interessado.",
+   "são considerados simples expediente, sem dever de decisão."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 6º, II, dispensa a autuação: basta o conjunto de documentos que exija decisão.",
+  "trecho": "todo conjunto de documentos, ainda que não autuados, que exijam decisão."
+ },
+ {
+  "id": "processo-007",
+  "lei": "processo",
+  "artigo": "76",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, seus preceitos aplicam-se à Câmara Municipal",
+  "alternativas": [
+   "em todas as suas funções, inclusive a legislativa.",
+   "no que couber, quando no desempenho de função administrativa.",
+   "somente se houver resolução da própria Câmara.",
+   "somente nos processos que envolvam o Prefeito.",
+   "em nenhuma hipótese, em razão da separação dos Poderes."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 76 limita a aplicação à função administrativa da Câmara, no que couber.",
+  "trecho": "também se aplicam, no que couber, à Câmara Municipal de Santa Luzia quando no desempenho de função administrativa."
+ },
+ {
+  "id": "processo-008",
+  "lei": "processo",
+  "artigo": "77",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o Código de Processo Civil aplica-se ao processo administrativo municipal",
+  "alternativas": [
+   "de forma prioritária, afastando a lei municipal em caso de conflito.",
+   "somente nos processos disciplinares.",
+   "de forma supletiva e subsidiária, no que não contrariar a lei municipal.",
+   "somente quando as partes concordarem.",
+   "em nenhuma hipótese."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 77 admite aplicação supletiva e subsidiária do CPC. Havendo contrariedade, prevalece a lei municipal.",
+  "trecho": "de forma supletiva e subsidiária, no que não forem contrárias às disposições desta Lei."
+ },
+ {
+  "id": "processo-009",
+  "lei": "processo",
+  "artigo": "7",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Fácil",
+  "enunciado": "Uma pessoa não iniciou o processo administrativo, mas tem direito que pode ser afetado pela decisão. Segundo a Lei nº 4.055/2019, de Santa Luzia, ela",
+  "alternativas": [
+   "só pode atuar após a decisão final.",
+   "só pode atuar como testemunha.",
+   "é considerada interessada no processo.",
+   "só pode atuar se for representada por entidade de classe.",
+   "não pode atuar, por não ter iniciado o processo."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 7º, II, inclui entre os interessados quem não deu início ao processo, mas pode ser afetado pela decisão.",
+  "trecho": "aquele que, sem ter dado início ao processo, tenha direito ou interesse que possa ser afetado pela decisão adotada;"
+ },
+ {
+  "id": "processo-010",
+  "lei": "processo",
+  "artigo": "7",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a intervenção de terceiro no processo",
+  "alternativas": [
+   "será admitida por decisão de autoridade, quando comprovado seu interesse.",
+   "é automática, bastando a apresentação de petição antes da decisão final do processo.",
+   "é vedada em qualquer hipótese.",
+   "depende da concordância de todos os interessados.",
+   "depende de autorização judicial."
+  ],
+  "correta": "A",
+  "explicacao": "É a regra do art. 7º, parágrafo único: decisão da autoridade e interesse comprovado.",
+  "trecho": "Será admitida a intervenção de terceiro no processo, por decisão de autoridade, quando comprovado seu interesse."
+ },
+ {
+  "id": "processo-011",
+  "lei": "processo",
+  "artigo": "8",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, salvo disposição legal em contrário, é capaz, para fins de processo administrativo, o maior de",
+  "alternativas": [
+   "quatorze anos.",
+   "dezoito anos.",
+   "dezesseis anos.",
+   "vinte e um anos.",
+   "vinte e cinco anos."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 8º fixa dezoito anos, com ressalva de disposição legal em contrário.",
+  "trecho": "É capaz, para fins de processo administrativo, o maior de dezoito anos"
+ },
+ {
+  "id": "processo-012",
+  "lei": "processo",
+  "artigo": "9",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a assistência por advogado no processo administrativo é",
+  "alternativas": [
+   "obrigatória em qualquer processo.",
+   "obrigatória apenas na fase de instrução.",
+   "vedada nos processos comuns.",
+   "facultativa até a decisão, mas obrigatória para interpor recurso à autoridade superior.",
+   "facultativa, salvo quando a representação for obrigatória por força da lei."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 9º, V, garante a assistência facultativa e ressalva os casos de representação obrigatória.",
+  "trecho": "fazer-se assistir, facultativamente, por advogado, salvo quando obrigatória a representação, por força da lei."
+ },
+ {
+  "id": "processo-013",
+  "lei": "processo",
+  "artigo": "10",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, assinale a alternativa que apresenta um dever do postulante no processo.",
+  "alternativas": [
+   "Não agir de modo temerário.",
+   "Constituir advogado para apresentar o pedido.",
+   "Prestar caução ao apresentar o requerimento.",
+   "Reconhecer firma em todos os documentos.",
+   "Autenticar em cartório as cópias que juntar."
+  ],
+  "correta": "A",
+  "explicacao": "O dever está no art. 10, III. Advogado (art. 9º, V), caução (exigida no recurso só por previsão legal, art. 54, § 2º) e firma reconhecida (art. 20) não são exigidos como regra. A cópia pode ser autenticada por funcionário do próprio órgão (art. 21).",
+  "trecho": "não agir de modo temerário;"
+ },
+ {
+  "id": "processo-014",
+  "lei": "processo",
+  "artigo": "11",
+  "assunto": "Início e forma do processo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o processo administrativo pode ser iniciado",
+  "alternativas": [
+   "somente pela autoridade competente, de ofício.",
+   "somente a pedido de interessado.",
+   "pela autoridade competente, desde que autorizada pelo Prefeito.",
+   "pela autoridade competente ou a pedido de interessado.",
+   "a pedido de interessado ou, nos processos especiais, também de ofício."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 11 prevê as duas formas: de ofício, pela autoridade competente, e a pedido de interessado. A lei não exige autorização do Prefeito nem limita o início de ofício aos processos especiais.",
+  "trecho": "O processo administrativo pode ser iniciado pela autoridade competente ou a pedido de interessado"
+ },
+ {
+  "id": "processo-015",
+  "lei": "processo",
+  "artigo": "13",
+  "assunto": "Início e forma do processo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, NÃO está entre as matérias que a lei cita como processo especial:",
+  "alternativas": [
+   "licitação.",
+   "tombamento.",
+   "tomada de contas.",
+   "licença de servidor.",
+   "licenciamento ambiental."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 13, parágrafo único, cita licenciamento (ambiental, edilício, sanitário e urbanístico), licitação, disciplinar, administrativo-tributário, tomada de contas e tombamento. Licença de servidor não se confunde com licenciamento: não está na lista e segue o processo comum (art. 14).",
+  "trecho": "Enquadram-se, dentre outros, na categoria de especiais, os processos referentes às seguintes matérias:"
+ },
+ {
+  "id": "processo-016",
+  "lei": "processo",
+  "artigo": "13",
+  "assunto": "Início e forma do processo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, os processos especiais são disciplinados por normas próprias, e os demais preceitos dessa lei aplicam-se a eles",
+  "alternativas": [
+   "integralmente, afastando as normas próprias.",
+   "subsidiariamente.",
+   "somente na fase de recurso.",
+   "somente se o interessado pedir.",
+   "em nenhuma hipótese."
+  ],
+  "correta": "B",
+  "explicacao": "Os processos especiais têm normas próprias, e a Lei 4.055 os complementa de forma subsidiária (art. 13).",
+  "trecho": "aplicando-se-lhes subsidiariamente os demais preceitos desta Lei."
+ },
+ {
+  "id": "processo-017",
+  "lei": "processo",
+  "artigo": "15",
+  "assunto": "Início e forma do processo",
+  "nivel": "Médio",
+  "enunciado": "Ao receber um requerimento com falha, o servidor do protocolo da Prefeitura de Santa Luzia recusou-o sem explicar o motivo. Segundo a Lei nº 4.055/2019, a conduta foi",
+  "alternativas": [
+   "regular, pois requerimento com falha deve ser recusado de imediato.",
+   "regular, desde que o interessado possa apresentar novo pedido.",
+   "irregular, pois a falha torna o processo nulo e deveria ser comunicada ao Prefeito.",
+   "irregular, pois só a Procuradoria-Geral pode receber requerimentos.",
+   "irregular, pois é vedada a recusa imotivada e o servidor deve orientar a correção da falha."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 15, parágrafo único, veda a recusa imotivada e impõe ao servidor o dever de orientar.",
+  "trecho": "É vedada a recusa imotivada de requerimento ou documento e é dever do servidor orientar o interessado para a correção de falha."
+ },
+ {
+  "id": "processo-018",
+  "lei": "processo",
+  "artigo": "17",
+  "assunto": "Início e forma do processo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, pretensões de mais de um interessado, com conteúdo e fundamentos idênticos,",
+  "alternativas": [
+   "devem ser formuladas em requerimentos separados, ainda que depois sejam decididas em conjunto.",
+   "só podem ser reunidas por entidade de classe.",
+   "só podem ser reunidas após a instrução.",
+   "podem ser formuladas em um único requerimento, salvo disposição legal em contrário.",
+   "só podem ser reunidas por decisão da autoridade competente."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 17 permite o requerimento único quando conteúdo e fundamentos são idênticos.",
+  "trecho": "pode ser formulada em um único requerimento, salvo disposição legal em contrário."
+ },
+ {
+  "id": "processo-019",
+  "lei": "processo",
+  "artigo": "18",
+  "assunto": "Início e forma do processo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, os atos do processo administrativo",
+  "alternativas": [
+   "dependem sempre de forma determinada em decreto, sob pena de nulidade de todo o processo administrativo.",
+   "podem ser praticados oralmente, sem registro.",
+   "não dependem de forma determinada, sem exceções.",
+   "não dependem de forma determinada, exceto por exigência legal ou padronização da Administração.",
+   "devem seguir a forma escolhida pelo interessado."
+  ],
+  "correta": "D",
+  "explicacao": "É a regra do art. 18. Isso não dispensa o registro: os atos são escritos, em vernáculo, com data, local e assinatura (art. 19).",
+  "trecho": "não dependem de forma determinada, exceto quando a lei o exigir ou quando houver padronização estabelecida por órgão da Administração."
+ },
+ {
+  "id": "processo-020",
+  "lei": "processo",
+  "artigo": "20",
+  "assunto": "Início e forma do processo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o reconhecimento de firma só será exigido",
+  "alternativas": [
+   "por imposição legal ou em caso de dúvida sobre a autenticidade do documento.",
+   "em todos os requerimentos de pessoas jurídicas.",
+   "por escolha do servidor que receber o documento, independentemente de justificativa.",
+   "nos recursos dirigidos à autoridade superior.",
+   "nos documentos apresentados por procurador."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 20 traz só essas duas hipóteses.",
+  "trecho": "Só será exigido reconhecimento de firma por imposição legal ou em caso de dúvida sobre a autenticidade do documento."
+ },
+ {
+  "id": "processo-021",
+  "lei": "processo",
+  "artigo": "23",
+  "assunto": "Início e forma do processo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, se um ato já iniciado não terminar no horário normal da repartição e o adiamento puder causar dano ao interessado, o ato",
+  "alternativas": [
+   "será anulado e refeito em outra data.",
+   "será adiado para o primeiro dia útil seguinte.",
+   "será concluído depois do horário normal.",
+   "só continuará com autorização do Prefeito.",
+   "será considerado concluído no ponto em que parou."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 23, parágrafo único, manda concluir o ato quando o adiamento prejudicar o procedimento ou causar dano ao interessado ou à Administração.",
+  "trecho": "Serão concluídos depois do horário normal os atos já iniciados cujo adiamento acarrete prejuízo ao procedimento ou cause dano ao interessado ou à Administração."
+ },
+ {
+  "id": "processo-022",
+  "lei": "processo",
+  "artigo": "25",
+  "assunto": "Prazos",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, inexistindo disposição específica, os atos do órgão ou da autoridade responsável pelo processo e dos administrados que dele participem serão praticados no prazo de",
+  "alternativas": [
+   "três dias.",
+   "dez dias.",
+   "cinco dias.",
+   "quinze dias.",
+   "trinta dias."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 25 fixa dez dias. Atenção: na lei federal (Lei 9.784/1999, art. 24), o prazo geral é de cinco dias.",
+  "trecho": "serão praticados no prazo de dez dias."
+ },
+ {
+  "id": "processo-023",
+  "lei": "processo",
+  "artigo": "27",
+  "assunto": "Instrução",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a prova considerada ilícita, impertinente, desnecessária ou protelatória será",
+  "alternativas": [
+   "recusada, sem necessidade de fundamentação.",
+   "recusada, em decisão fundamentada.",
+   "aceita e avaliada apenas na decisão final.",
+   "recusada somente com a concordância do interessado.",
+   "encaminhada ao Poder Judiciário."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 27, parágrafo único, impõe a recusa e exige decisão fundamentada.",
+  "trecho": "Será recusada, em decisão fundamentada, a prova considerada ilícita, impertinente, desnecessária ou protelatória."
+ },
+ {
+  "id": "processo-024",
+  "lei": "processo",
+  "artigo": "29",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "Em processo administrativo, o interessado declara que certo dado está registrado em documento guardado em repartição da própria Prefeitura de Santa Luzia. Segundo a Lei nº 4.055/2019, a Administração deve",
+  "alternativas": [
+   "arquivar o processo até que o interessado traga o documento.",
+   "exigir que o interessado apresente a cópia em três dias.",
+   "considerar o fato verdadeiro, sem outra verificação.",
+   "diligenciar, de ofício, para obter o documento ou sua cópia.",
+   "cobrar do interessado o custo da busca."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 29 passa à Administração a tarefa de buscar o documento que já está com ela.",
+  "trecho": "deve esta, de ofício, diligenciar para a obtenção do documento ou de sua cópia."
+ },
+ {
+  "id": "processo-025",
+  "lei": "processo",
+  "artigo": "34",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o comparecimento de terceiro à consulta pública",
+  "alternativas": [
+   "confere-lhe a condição de parte no processo.",
+   "não lhe confere a condição de parte, mas garante o direito a resposta fundamentada da Administração.",
+   "não lhe confere a condição de parte nem o direito a resposta, pois a consulta tem caráter apenas informativo.",
+   "garante-lhe o direito de recorrer com efeito suspensivo.",
+   "obriga a Administração a acolher sua manifestação."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 34, § 2º, nega ao terceiro a condição de parte, mas garante resposta fundamentada. Ter direito a resposta não significa ter a manifestação acolhida.",
+  "trecho": "não confere ao terceiro a condição de parte no processo, mas lhe garante o direito de obter da Administração resposta fundamentada."
+ },
+ {
+  "id": "processo-026",
+  "lei": "processo",
+  "artigo": "35",
+  "assunto": "Instrução",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, quando for obrigatório ouvir órgão consultivo, o parecer será emitido, salvo norma especial ou comprovada necessidade de maior prazo, em até",
+  "alternativas": [
+   "cinco dias úteis.",
+   "quinze dias úteis.",
+   "dez dias corridos.",
+   "quinze dias corridos.",
+   "trinta dias úteis."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 35 fala em quinze dias úteis. É um dos poucos prazos da lei em dias úteis, pois a regra é a contagem contínua (art. 62, § 3º).",
+  "trecho": "o parecer será emitido no prazo máximo de quinze dias úteis"
+ },
+ {
+  "id": "processo-027",
+  "lei": "processo",
+  "artigo": "35",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, se um parecer obrigatório e vinculante não for emitido no prazo, o processo",
+  "alternativas": [
+   "prosseguirá e será decidido com a dispensa do parecer.",
+   "será extinto sem decisão.",
+   "será decidido a favor do interessado.",
+   "será decidido com base em parecer de outro órgão.",
+   "só terá prosseguimento com a apresentação do parecer."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 35, § 1º, trava o processo e responsabiliza quem causou o atraso. O parecer obrigatório e não vinculante, ao contrário, pode ser dispensado (§ 2º). Recorrer a outro órgão é a solução do art. 37 para o laudo técnico, e não para o parecer.",
+  "trecho": "o processo só terá prosseguimento com a sua apresentação, responsabilizando-se quem der causa ao atraso."
+ },
+ {
+  "id": "processo-028",
+  "lei": "processo",
+  "artigo": "35",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "Em processo que tramita na Prefeitura de Santa Luzia, um parecer obrigatório, mas não vinculante, deixou de ser emitido no prazo. Segundo a Lei nº 4.055/2019, o processo",
+  "alternativas": [
+   "ficará parado até a apresentação do parecer, com responsabilização de quem tiver dado causa ao atraso.",
+   "prosseguirá com a dispensa do parecer, sem responsabilização de quem se omitiu.",
+   "prosseguirá e será decidido com a dispensa do parecer, sem prejuízo da responsabilização de quem se omitiu.",
+   "será arquivado, podendo o interessado fazer novo pedido.",
+   "será anulado desde o início."
+  ],
+  "correta": "C",
+  "explicacao": "É a regra do art. 35, § 2º. O processo só fica parado quando o parecer é vinculante (§ 1º).",
+  "trecho": "o processo terá prosseguimento e será decidido com sua dispensa, sem prejuízo da responsabilização de quem se omitiu no atendimento."
+ },
+ {
+  "id": "processo-029",
+  "lei": "processo",
+  "artigo": "39",
+  "assunto": "Prazos",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, salvo disposição legal em contrário, encerrada a instrução, o interessado terá o direito de se manifestar no prazo de",
+  "alternativas": [
+   "três dias úteis.",
+   "cinco dias corridos.",
+   "dez dias corridos.",
+   "quinze dias úteis.",
+   "dez dias úteis."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 39 fala em dez dias úteis, salvo disposição legal diferente. Não confunda com o prazo geral (art. 25) e o de recurso (art. 58), que são de dez dias contínuos.",
+  "trecho": "o interessado terá o direito de manifestar-se no prazo de dez dias úteis"
+ },
+ {
+  "id": "processo-030",
+  "lei": "processo",
+  "artigo": "40",
+  "assunto": "Intimação",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o prazo para o interessado atender à intimação, contado da ciência, é de",
+  "alternativas": [
+   "vinte e quatro horas.",
+   "três dias corridos.",
+   "três dias úteis.",
+   "cinco dias úteis.",
+   "dez dias corridos."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 40, § 2º, fixa três dias úteis contados da ciência. Não confunda com a intimação para apresentar alegação depois de interposto o recurso, cujo prazo é de cinco dias (art. 61).",
+  "trecho": "O interessado terá o prazo de três dias úteis contados da ciência da intimação para atendê-la."
+ },
+ {
+  "id": "processo-031",
+  "lei": "processo",
+  "artigo": "40",
+  "assunto": "Intimação",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a intimação de interessado desconhecido, incerto ou que se encontre em lugar ignorado será feita por",
+  "alternativas": [
+   "carta com aviso de recebimento.",
+   "mensagem eletrônica.",
+   "publicação oficial.",
+   "oficial de justiça.",
+   "telefone, com registro nos autos."
+  ],
+  "correta": "C",
+  "explicacao": "É o que determina o art. 40, § 4º, que inclui também o lugar inacessível.",
+  "trecho": "a intimação será feita por meio de publicação oficial."
+ },
+ {
+  "id": "processo-032",
+  "lei": "processo",
+  "artigo": "40",
+  "assunto": "Intimação",
+  "nivel": "Médio",
+  "enunciado": "A intimação de um interessado foi feita sem observar as prescrições legais, mas ele compareceu ao ato. Segundo a Lei nº 4.055/2019, de Santa Luzia,",
+  "alternativas": [
+   "a intimação permanece nula e o ato deve ser refeito.",
+   "o comparecimento supre a irregularidade.",
+   "todo o processo é nulo.",
+   "o processo deve ser extinto.",
+   "o prazo do interessado é contado em dobro."
+  ],
+  "correta": "B",
+  "explicacao": "A intimação irregular é nula, mas o comparecimento corrige o defeito (art. 40, § 5º).",
+  "trecho": "mas o comparecimento do interessado supre a irregularidade."
+ },
+ {
+  "id": "processo-033",
+  "lei": "processo",
+  "artigo": "42",
+  "assunto": "Intimação",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o desatendimento da intimação pelo interessado",
+  "alternativas": [
+   "importa confissão dos fatos alegados.",
+   "importa renúncia ao direito discutido, salvo justificativa apresentada em três dias.",
+   "impede sua defesa nas fases seguintes.",
+   "gera multa em favor do Município.",
+   "não importa reconhecimento da verdade dos fatos nem renúncia de direito."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 42 afasta a confissão e a renúncia. Se o interessado comparecer, terá amplo direito de defesa.",
+  "trecho": "O desatendimento da intimação não importa reconhecimento da verdade dos fatos nem a renúncia de direito."
+ },
+ {
+  "id": "processo-034",
+  "lei": "processo",
+  "artigo": "47",
+  "assunto": "Competência e delegação",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, NÃO pode ser objeto de delegação",
+  "alternativas": [
+   "a instrução de processo comum.",
+   "a realização de diligência.",
+   "a decisão de recurso.",
+   "a expedição de intimação.",
+   "a presidência de audiência pública."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 47 proíbe delegar três coisas: ato normativo, decisão de recurso e matéria de competência exclusiva da autoridade delegante.",
+  "trecho": "a decisão de recurso;"
+ },
+ {
+  "id": "processo-035",
+  "lei": "processo",
+  "artigo": "45",
+  "assunto": "Competência e delegação",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o ato de delegação",
+  "alternativas": [
+   "terá prazo indeterminado e só pode ser revogado por decisão judicial.",
+   "indicará prazo para seu exercício e não pode ser revogado antes do fim desse prazo, salvo por decisão judicial.",
+   "indicará prazo para seu exercício, mas pode ser revogado a qualquer tempo pela autoridade delegante.",
+   "dispensa publicação oficial.",
+   "não pode conter ressalva quanto ao exercício da atribuição delegada."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 45, § 1º. O ato é publicado oficialmente, assim como sua revogação, e pode conter ressalvas (§ 2º).",
+  "trecho": "ato de delegação indicará prazo para seu exercício, mas pode ser revogado a qualquer tempo pela autoridade delegante."
+ },
+ {
+  "id": "processo-036",
+  "lei": "processo",
+  "artigo": "48",
+  "assunto": "Competência e delegação",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a avocação de competência atribuída a órgão hierarquicamente inferior é",
+  "alternativas": [
+   "vedada em qualquer hipótese.",
+   "permitida em caráter definitivo, desde que publicada no Diário Oficial do Município.",
+   "permitida a qualquer tempo, sem necessidade de justificativa.",
+   "permitida, em caráter excepcional e temporário, por motivos devidamente justificados.",
+   "permitida apenas quando o órgão inferior a solicitar."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 48 exige os três elementos: excepcionalidade, justificativa e caráter temporário.",
+  "trecho": "Será permitida, em caráter excepcional e por motivos devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior."
+ },
+ {
+  "id": "processo-037",
+  "lei": "processo",
+  "artigo": "72",
+  "assunto": "Competência e delegação",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, inexistindo competência legal específica, o processo administrativo será iniciado perante a autoridade",
+  "alternativas": [
+   "de maior grau hierárquico do órgão competente.",
+   "de menor grau hierárquico que possa decidir.",
+   "escolhida pelo interessado.",
+   "mais antiga na carreira.",
+   "indicada pela Procuradoria-Geral."
+  ],
+  "correta": "B",
+  "explicacao": "É a regra do art. 72, que preserva as instâncias superiores para eventual recurso.",
+  "trecho": "o processo administrativo será iniciado perante a autoridade de menor grau hierárquico que possa decidir."
+ },
+ {
+  "id": "processo-038",
+  "lei": "processo",
+  "artigo": "50",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, concluída a instrução, o processo será decidido no prazo de até",
+  "alternativas": [
+   "trinta dias, prorrogável uma vez, por igual período, mediante motivação expressa.",
+   "sessenta dias, sem possibilidade de prorrogação.",
+   "noventa dias, prorrogável por mais trinta dias.",
+   "sessenta dias, prorrogável uma vez, por igual período, mediante motivação expressa.",
+   "quinze dias, prorrogável quantas vezes for necessário."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 50 fixa sessenta dias. Atenção: na lei federal (Lei 9.784/1999, art. 49), o prazo é de até trinta dias.",
+  "trecho": "O processo será decidido no prazo de até sessenta dias contados da conclusão da sua instrução."
+ },
+ {
+  "id": "processo-039",
+  "lei": "processo",
+  "artigo": "51",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, se o prazo para decidir, já prorrogado, terminar sem decisão, a unidade responsável pelo julgamento",
+  "alternativas": [
+   "fica impedida de concluir os demais processos em tramitação até que emita a decisão.",
+   "perde a competência para o caso, que passa a ser decidido pela autoridade imediatamente superior.",
+   "deve considerar o pedido tacitamente deferido.",
+   "deve considerar o pedido tacitamente indeferido.",
+   "deve arquivar o processo."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 51 trava a unidade até que decida. A lei não prevê deferimento nem indeferimento tácito, nem passa o caso à autoridade superior. Se o impedimento causar ônus ao erário, o responsável ressarce o Município (parágrafo único).",
+  "trecho": "impedida de concluir os demais processos em tramitação, até que seja emitida a decisão."
+ },
+ {
+  "id": "processo-040",
+  "lei": "processo",
+  "artigo": "49",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, em decisões reiteradas sobre a mesma matéria, a Administração",
+  "alternativas": [
+   "fica dispensada de motivar as decisões seguintes, bastando indicar o número do primeiro processo decidido.",
+   "poderá reproduzir os fundamentos de uma decisão, desde que não prejudique direito ou garantia do interessado.",
+   "deve redigir fundamentos inéditos em cada decisão.",
+   "poderá reproduzir os fundamentos de uma decisão somente com a concordância do interessado.",
+   "deve submeter cada decisão ao Prefeito."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 49, § 2º, permite reaproveitar a fundamentação, mas o dever de motivar continua (caput).",
+  "trecho": "poderão ser reproduzidos os fundamentos de uma decisão, desde que não se prejudique direito ou garantia do interessado."
+ },
+ {
+  "id": "processo-041",
+  "lei": "processo",
+  "artigo": "52",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Três interessados formularam pedido conjunto à Prefeitura de Santa Luzia, e um deles desistiu por escrito. Segundo a Lei nº 4.055/2019, a desistência",
+  "alternativas": [
+   "atinge todos os interessados.",
+   "é inválida sem a concordância dos demais.",
+   "obriga a extinção do processo.",
+   "atinge somente quem a formulou.",
+   "só produz efeito após decisão judicial."
+  ],
+  "correta": "D",
+  "explicacao": "É a regra do art. 52, § 1º. O processo ainda pode prosseguir até para quem desistiu, se o interesse público exigir (§ 2º).",
+  "trecho": "Havendo vários interessados, a desistência ou renúncia atinge somente quem a tenha formulado."
+ },
+ {
+  "id": "processo-042",
+  "lei": "processo",
+  "artigo": "53",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, se o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente, a Administração",
+  "alternativas": [
+   "deve decidir o mérito do pedido no prazo legal.",
+   "deve suspender o processo até novo pedido do interessado.",
+   "pode declarar extinto o processo.",
+   "só pode extinguir o processo se o interessado desistir.",
+   "deve converter o processo em pedido de revisão."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 53 prevê a extinção nesse caso e também quando a finalidade do processo estiver exaurida. A extinção não depende de desistência do interessado, que é tratada em outro artigo (art. 52).",
+  "trecho": "pode declarar extinto o processo quando exaurida sua finalidade ou quando o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente."
+ },
+ {
+  "id": "processo-043",
+  "lei": "processo",
+  "artigo": "54",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, o recurso será dirigido à autoridade",
+  "alternativas": [
+   "que proferiu a decisão, a qual, se não a reconsiderar em cinco dias, o encaminhará à autoridade imediatamente superior.",
+   "imediatamente superior, que ouvirá em cinco dias quem proferiu a decisão.",
+   "que proferiu a decisão, a qual, se não a reconsiderar em dez dias, o encaminhará ao Prefeito, qualquer que seja o órgão.",
+   "máxima do Município, em qualquer caso.",
+   "que proferiu a decisão, a quem cabe julgá-lo de forma definitiva."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 54, § 1º: primeiro há chance de reconsideração, em cinco dias; depois o recurso sobe.",
+  "trecho": "O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não reconsiderar a decisão no prazo de cinco dias, encaminhá-lo-á à autoridade imediatamente superior."
+ },
+ {
+  "id": "processo-044",
+  "lei": "processo",
+  "artigo": "54",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Uma autoridade municipal de Santa Luzia proferiu decisão desfavorável ao Município em processo administrativo. Segundo a Lei nº 4.055/2019, ela",
+  "alternativas": [
+   "deverá aguardar recurso do interessado.",
+   "poderá recorrer, se achar conveniente, à autoridade que lhe for superior.",
+   "deverá anular a própria decisão.",
+   "deverá submeter a decisão à homologação da Procuradoria-Geral.",
+   "recorrerá de ofício à autoridade que lhe for imediatamente superior."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 54, § 3º, torna obrigatório o recurso de ofício nessa hipótese.",
+  "trecho": "Quando a decisão for desfavorável ao Município, seu prolator recorrerá de ofício para a autoridade que lhe for imediatamente superior."
+ },
+ {
+  "id": "processo-045",
+  "lei": "processo",
+  "artigo": "55",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Um interessado apresentou recurso, no prazo, a órgão incompetente da Prefeitura de Santa Luzia. Segundo a Lei nº 4.055/2019, o recurso",
+  "alternativas": [
+   "não será conhecido, mas a autoridade competente será indicada e o prazo será devolvido.",
+   "não será conhecido, e o prazo estará perdido.",
+   "será conhecido e julgado pelo órgão que o recebeu, em respeito à boa-fé do interessado.",
+   "será julgado diretamente pelo Prefeito.",
+   "será convertido em pedido de revisão."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 55, II, impede o conhecimento, mas o § 1º protege o recorrente com a indicação da autoridade e a devolução do prazo.",
+  "trecho": "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para o recurso."
+ },
+ {
+  "id": "processo-046",
+  "lei": "processo",
+  "artigo": "58",
+  "assunto": "Prazos",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, salvo disposição legal específica, o prazo para interpor recurso administrativo é de",
+  "alternativas": [
+   "cinco dias, contado da ciência pelo interessado ou da divulgação oficial da decisão.",
+   "quinze dias úteis, contado da juntada da intimação aos autos.",
+   "trinta dias, contado da data de assinatura da decisão.",
+   "dez dias, contado da ciência pelo interessado ou da divulgação oficial da decisão.",
+   "dez dias úteis, contado da juntada da intimação aos autos."
+  ],
+  "correta": "D",
+  "explicacao": "É o prazo do art. 58. Ele é contado de modo contínuo, pois a lei não fala em dias úteis (art. 62, § 3º).",
+  "trecho": "é de dez dias o prazo para interposição de recurso, contado da ciência pelo interessado ou da divulgação oficial da decisão."
+ },
+ {
+  "id": "processo-047",
+  "lei": "processo",
+  "artigo": "59",
+  "assunto": "Prazos",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, quando a lei não fixar prazo diferente, o recurso será decidido em",
+  "alternativas": [
+   "trinta dias contados do recebimento do processo pela autoridade competente, prorrogáveis uma vez, por igual período.",
+   "trinta dias contados da interposição, sem prorrogação.",
+   "sessenta dias contados do recebimento do processo pela autoridade competente, prorrogáveis uma vez, por igual período.",
+   "quinze dias contados do recebimento do processo pela autoridade competente, sem prorrogação.",
+   "dez dias contados da interposição, prorrogáveis uma vez, por igual período."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 59 fixa trinta dias, com uma prorrogação justificada. Não confunda com a decisão do processo, que tem prazo de sessenta dias (art. 50).",
+  "trecho": "o recurso será decidido no prazo de trinta dias contados do recebimento do processo pela autoridade competente."
+ },
+ {
+  "id": "processo-048",
+  "lei": "processo",
+  "artigo": "60",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, salvo disposição legal em contrário, o efeito suspensivo do recurso",
+  "alternativas": [
+   "existe como regra e só pode ser afastado por decisão judicial, a pedido da Procuradoria-Geral do Município.",
+   "não existe como regra e não pode ser atribuído.",
+   "não existe como regra, mas pode ser atribuído a pedido do interessado, nunca de ofício, se houver justo receio de prejuízo.",
+   "existe como regra nos recursos contra sanções.",
+   "não existe como regra, mas pode ser atribuído de ofício ou a pedido, em decisão fundamentada, se houver justo receio de prejuízo."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 60 nega o efeito suspensivo como regra. O parágrafo único permite que a autoridade recorrida ou a imediatamente superior o conceda.",
+  "trecho": "poderá, de ofício ou a pedido do interessado, em decisão fundamentada, atribuir efeito suspensivo ao recurso."
+ },
+ {
+  "id": "processo-049",
+  "lei": "processo",
+  "artigo": "71",
+  "assunto": "Recurso e revisão",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a revisão do processo de que resultar sanção ou indeferimento pode ocorrer no prazo de",
+  "alternativas": [
+   "cinco anos contados da decisão definitiva.",
+   "dois anos contados da decisão definitiva.",
+   "três anos contados da abertura do processo.",
+   "dez anos contados da decisão definitiva.",
+   "cinco anos contados da abertura do processo."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 71, § 1º, limita a revisão a cinco anos. Atenção: na lei federal (Lei 9.784/1999, art. 65), a revisão de sanção pode ocorrer a qualquer tempo.",
+  "trecho": "O prazo para revisão é de cinco anos contados da decisão definitiva."
+ },
+ {
+  "id": "processo-050",
+  "lei": "processo",
+  "artigo": "71",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, da revisão do processo pode decorrer agravamento da punição?",
+  "alternativas": [
+   "Não, em nenhuma hipótese.",
+   "Sim, sempre que a autoridade superior considerar a punição branda e fundamentar essa conclusão.",
+   "Sim, desde que a revisão tenha sido pedida pelo interessado.",
+   "Não, salvo se o interessado for servidor público.",
+   "Não, salvo se verificada omissão injustificada do agente público quanto à aplicação de norma sancionadora."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 71, § 2º, proíbe o agravamento, mas abre essa única exceção.",
+  "trecho": "Da revisão não pode decorrer agravamento de punição, salvo em caso de verificação de omissão injustificada do agente público quanto à aplicação de norma sancionadora."
+ },
+ {
+  "id": "processo-051",
+  "lei": "processo",
+  "artigo": "62",
+  "assunto": "Prazos",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, na contagem dos prazos,",
+  "alternativas": [
+   "inclui-se o dia do início e exclui-se o do vencimento.",
+   "incluem-se o dia do início e o do vencimento.",
+   "excluem-se o dia do início e o do vencimento.",
+   "exclui-se o dia do início e inclui-se o do vencimento.",
+   "contam-se os prazos em dias somente nos dias úteis, como regra."
+  ],
+  "correta": "D",
+  "explicacao": "É a regra do art. 62. Os prazos em dias são contínuos (§ 3º), salvo quando a própria lei fala em dias úteis.",
+  "trecho": "excluindo-se da contagem o dia do início e incluindo-se o do vencimento."
+ },
+ {
+  "id": "processo-052",
+  "lei": "processo",
+  "artigo": "62",
+  "assunto": "Prazos",
+  "nivel": "Médio",
+  "enunciado": "Um prazo de um mês, previsto em processo administrativo de Santa Luzia, começou em 31 de março. Segundo a Lei nº 4.055/2019, considerando que haverá expediente normal no dia do vencimento, o termo do prazo será",
+  "alternativas": [
+   "o primeiro dia de maio.",
+   "o dia 31 de maio.",
+   "o último dia de abril.",
+   "o dia 28 de abril.",
+   "o trigésimo dia útil após o início."
+  ],
+  "correta": "C",
+  "explicacao": "Prazos em meses contam-se de data a data. Como abril não tem dia 31, equivalente ao do início, o termo é o último dia do mês do vencimento (art. 62, § 2º), e não o primeiro dia de maio.",
+  "trecho": "se no mês do vencimento não houver o dia equivalente àquele do início do prazo, tem-se como termo o último dia do mês."
+ },
+ {
+  "id": "processo-053",
+  "lei": "processo",
+  "artigo": "64",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Médio",
+  "enunciado": "O servidor designado para atuar em um processo administrativo em Santa Luzia está em litígio judicial com a esposa do interessado. Segundo a Lei nº 4.055/2019, ele está",
+  "alternativas": [
+   "apto a atuar, pois o litígio não é com o interessado.",
+   "apto a atuar, se o interessado concordar.",
+   "impedido de atuar.",
+   "suspeito, podendo atuar se ninguém arguir a suspeição.",
+   "impedido apenas de proferir a decisão, mas não de instruir."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 64, III, inclui o litígio com o interessado, seu cônjuge ou companheiro. É caso de impedimento, não de suspeição.",
+  "trecho": "esteja em litígio judicial ou administrativo com o interessado, seu cônjuge ou companheiro;"
+ },
+ {
+  "id": "processo-054",
+  "lei": "processo",
+  "artigo": "65",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a falta de comunicação do impedimento pelo servidor constitui",
+  "alternativas": [
+   "falta leve, punida com advertência escrita.",
+   "mera irregularidade, sanada pela comunicação posterior.",
+   "falta média, punida com suspensão de até quinze dias.",
+   "motivo de suspeição, se o interessado a arguir.",
+   "falta grave para efeitos disciplinares."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 65, parágrafo único. O impedido deve comunicar o fato e abster-se de atuar. A suspeição é outra figura, ligada à amizade íntima ou à inimizade notória (art. 66).",
+  "trecho": "A falta de comunicação do impedimento constitui falta grave para efeitos disciplinares."
+ },
+ {
+  "id": "processo-055",
+  "lei": "processo",
+  "artigo": "66",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a amizade íntima ou a inimizade notória do servidor com o interessado é causa de",
+  "alternativas": [
+   "impedimento, e a recusa da alegação não admite recurso.",
+   "suspeição, e a recusa da alegação pode ser objeto de recurso com efeito suspensivo.",
+   "impedimento, e a atuação do servidor gera demissão.",
+   "suspeição, e a recusa da alegação pode ser objeto de recurso sem efeito suspensivo.",
+   "suspeição, e a recusa da alegação não admite recurso."
+  ],
+  "correta": "D",
+  "explicacao": "Amizade íntima e inimizade notória são casos de suspeição, e não de impedimento (art. 66). A recusa da suspeição alegada admite recurso, mas sem efeito suspensivo (parágrafo único). A regra vale também quanto ao cônjuge, companheiro, parente ou afim até o terceiro grau do interessado.",
+  "trecho": "A recusa da suspeição alegada é objeto de recurso, sem efeito suspensivo."
+ },
+ {
+  "id": "processo-056",
+  "lei": "processo",
+  "artigo": "67",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a Administração",
+  "alternativas": [
+   "deve anular seus atos ilegais e pode revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos.",
+   "pode anular seus atos ilegais e deve revogar os inconvenientes.",
+   "deve revogar seus atos ilegais e pode anular os inoportunos.",
+   "só pode anular seus atos por ordem judicial.",
+   "deve anular seus atos ilegais, mas não pode revogar os inconvenientes ou inoportunos, ainda que não haja direito adquirido."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 67 distingue: vício de legalidade leva à anulação, que é dever; conveniência ou oportunidade permite a revogação, que é faculdade.",
+  "trecho": "A Administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."
+ },
+ {
+  "id": "processo-057",
+  "lei": "processo",
+  "artigo": "68",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, salvo comprovada má-fé e ressalvado o caso de efeitos patrimoniais contínuos, o dever de anular ato que gere efeito favorável ao destinatário decai em",
+  "alternativas": [
+   "dois anos contados da data em que o ato foi praticado.",
+   "cinco anos contados da data em que o ato foi praticado.",
+   "três anos contados da ciência do vício.",
+   "cinco anos contados da ciência do vício.",
+   "dez anos contados da data em que o ato foi praticado."
+  ],
+  "correta": "B",
+  "explicacao": "É a regra do art. 68. Nos efeitos patrimoniais contínuos, o prazo conta da percepção do primeiro pagamento (§ 2º).",
+  "trecho": "decai em cinco anos contados da data em que foi praticado, salvo comprovada má-fé."
+ },
+ {
+  "id": "processo-058",
+  "lei": "processo",
+  "artigo": "69",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, os atos com defeito sanável, quando não houver lesão ao interesse público nem prejuízo a terceiros,",
+  "alternativas": [
+   "serão convalidados pela Administração.",
+   "serão anulados pela Administração.",
+   "serão revogados pela Administração.",
+   "poderão ser convalidados, a critério da Administração.",
+   "serão convalidados somente a pedido do interessado."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 69 usa “serão convalidados”: presentes os requisitos, a lei municipal não deixa a escolha à Administração nem exige pedido. Na lei federal (Lei 9.784/1999, art. 55), o verbo é “poderão ser”, e daí vem a confusão.",
+  "trecho": "os atos que apresentarem defeito sanável serão convalidados pela Administração."
+ },
+ {
+  "id": "processo-059",
+  "lei": "processo",
+  "artigo": "70",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei nº 4.055/2019, de Santa Luzia, a suspensão aplicável à autoridade ou ao servidor que descumprir a lei e for reincidente em falta já punida é de até",
+  "alternativas": [
+   "quinze dias.",
+   "cinco dias.",
+   "dez dias.",
+   "trinta dias.",
+   "noventa dias."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 70, IV, sempre com direito de defesa assegurado (caput).",
+  "trecho": "suspensão por até quinze dias, quando for reincidente em falta já punida."
+ },
+ {
+  "id": "processo-060",
+  "lei": "processo",
+  "artigo": "5",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre os critérios a observar no processo administrativo, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- É vedada a renúncia total ou parcial de poder ou competência, ainda que haja autorização em lei.\nII- Devem ser indicados os pressupostos de fato e de direito que embasem a decisão.\nIII- A divulgação oficial alcança todos os atos administrativos, sem ressalva de sigilo.\nIV- O processo é impulsionado de ofício, sem prejuízo da atuação do interessado.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "II e IV, apenas.",
+   "I e III, apenas.",
+   "I e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "A",
+  "explicacao": "A assertiva I erra porque a renúncia é possível com autorização em lei (art. 5º, II). A III erra porque a divulgação ressalva as hipóteses de sigilo (art. 5º, IV).",
+  "trecho": "vedada a renúncia total ou parcial de poder ou competência, salvo com autorização em lei;",
+  "apoio": [
+   {
+    "artigo": "5",
+    "trecho": "divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo previstas na Constituição e em legislação específica;"
+   },
+   {
+    "artigo": "5",
+    "trecho": "impulsão de ofício do processo, sem prejuízo da atuação do interessado."
+   }
+  ]
+ },
+ {
+  "id": "processo-061",
+  "lei": "processo",
+  "artigo": "3",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Médio",
+  "enunciado": "Sobre as disposições preliminares da Lei nº 4.055/2019, de Santa Luzia, assinale a alternativa CORRETA.",
+  "alternativas": [
+   "O decreto pode prever infração e prescrever sanção, desde que a lei seja omissa sobre a matéria e haja interesse público.",
+   "As normas gerais da lei alcançam a Administração direta, mas não as entidades da Administração indireta.",
+   "O conjunto de documentos que exija decisão só é considerado processo administrativo depois de autuado.",
+   "A norma administrativa será interpretada da forma que melhor garanta o atendimento do fim público a que se dirige.",
+   "Considera-se autoridade todo agente público que atue no processo, ainda que não tenha poder de decisão."
+  ],
+  "correta": "D",
+  "explicacao": "É o texto do art. 3º. As demais contrariam os arts. 1º (alcança a indireta), 4º (só a lei prevê infração e sanção) e 6º (autoridade tem poder de decisão, e a autuação é dispensável).",
+  "trecho": "A norma administrativa será interpretada da forma que melhor garanta o atendimento do fim público a que se dirige.",
+  "apoio": [
+   {
+    "artigo": "4",
+    "trecho": "Somente a lei poderá condicionar o exercício de direito, impor dever, prever infração ou prescrever sanção."
+   },
+   {
+    "artigo": "6",
+    "trecho": "todo conjunto de documentos, ainda que não autuados, que exijam decisão."
+   }
+  ]
+ },
+ {
+  "id": "processo-062",
+  "lei": "processo",
+  "artigo": "56",
+  "assunto": "Recurso e revisão",
+  "nivel": "Médio",
+  "enunciado": "Uma associação de moradores não participou do processo em que o Município de Santa Luzia decidiu sobre o uso de uma praça, mas quer recorrer da decisão em defesa de interesse difuso da comunidade. De acordo com a Lei nº 4.055/2019, a associação",
+  "alternativas": [
+   "não tem legitimidade para recorrer, pois o recurso é reservado a quem foi parte no processo.",
+   "tem legitimidade para recorrer, no que se refere a direitos e interesses coletivos e difusos.",
+   "não tem legitimidade para recorrer, pois os interesses difusos cabem às entidades de classe.",
+   "tem legitimidade para recorrer, desde que ao menos um dos moradores já tenha recorrido.",
+   "tem legitimidade para recorrer, desde que obtenha autorização prévia da autoridade superior."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 56, III, legitima cidadão, organização e associação quanto a direitos coletivos e difusos. A condição de parte só é exigida do titular de direito atingido, no inciso I.",
+  "trecho": "o cidadão, organização e a associação, no que se refere a direitos e interesses coletivos e difusos.",
+  "apoio": [
+   {
+    "artigo": "56",
+    "trecho": "o titular de direito atingido pela decisão, que for parte no processo;"
+   }
+  ]
+ },
+ {
+  "id": "processo-063",
+  "lei": "processo",
+  "artigo": "9",
+  "assunto": "Interessados, direitos e deveres",
+  "nivel": "Médio",
+  "enunciado": "De acordo com a Lei nº 4.055/2019, de Santa Luzia, são direitos do postulante e do destinatário do processo perante a Administração, EXCETO:",
+  "alternativas": [
+   "obter cópia de documento contido em processo de seu interesse.",
+   "formular alegação e apresentar documento antes da decisão.",
+   "ter vista do processo em que sejam parte ou interessados.",
+   "expor os fatos com clareza e em conformidade com a verdade.",
+   "receber tratamento respeitoso das autoridades e dos servidores."
+  ],
+  "correta": "D",
+  "explicacao": "Expor os fatos com clareza e verdade é dever do postulante (art. 10, I), e não direito. As demais alternativas estão entre os direitos do art. 9º.",
+  "trecho": "formular alegação e apresentar documento antes da decisão, os quais serão objeto de consideração pela autoridade competente;",
+  "apoio": [
+   {
+    "artigo": "10",
+    "trecho": "expor os fatos com clareza e em conformidade com a verdade;"
+   }
+  ]
+ },
+ {
+  "id": "processo-064",
+  "lei": "processo",
+  "artigo": "9",
+  "assunto": "Instrução",
+  "nivel": "Difícil",
+  "enunciado": "No quinto dia útil após o encerramento da instrução, e antes da decisão, Paulo manifestou-se no processo de que é parte, com nova alegação e um documento. A autoridade negou-se a examiná-los, por entender que a oportunidade havia terminado com a instrução. De acordo com a Lei nº 4.055/2019, de Santa Luzia, a recusa foi",
+  "alternativas": [
+   "regular, pois o direito de apresentar alegações e documentos termina com o fim da instrução.",
+   "irregular, pois a alegação e o documento apresentados antes da decisão devem ser considerados.",
+   "regular, pois a manifestação posterior à instrução depende de convite da autoridade competente.",
+   "irregular, pois a instrução só poderia ser encerrada com a concordância expressa do interessado.",
+   "irregular, pois documentos podem ser juntados mesmo depois da decisão definitiva, sem limite de prazo."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 9º, IV, garante alegação e documento antes da decisão, com exame obrigatório pela autoridade. Além disso, o art. 39 dá dez dias úteis para manifestação após a instrução, prazo que Paulo respeitou.",
+  "trecho": "formular alegação e apresentar documento antes da decisão, os quais serão objeto de consideração pela autoridade competente;",
+  "apoio": [
+   {
+    "artigo": "39",
+    "trecho": "Encerrada a instrução, o interessado terá o direito de manifestar-se no prazo de dez dias úteis"
+   }
+  ]
+ },
+ {
+  "id": "processo-065",
+  "lei": "processo",
+  "artigo": "15",
+  "assunto": "Início e forma do processo",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o requerimento e os documentos no processo administrativo, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- O requerimento inicial deve conter o domicílio do interessado ou o local para recebimento de correspondência.\nII- A firma deve ser reconhecida sempre que o requerimento for assinado por representante.\nIII- A autenticação de cópia de documento pode ser feita por funcionário do órgão em que tramitar o processo.\nIV- A Administração elaborará modelos ou formulários padronizados para assuntos que versem sobre pretensões equivalentes.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "I, III e IV, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A assertiva II está errada: o reconhecimento de firma só é exigido por imposição legal ou em caso de dúvida sobre a autenticidade (art. 20), e não pela simples assinatura do representante. As demais reproduzem os arts. 15, III, 21 e 16.",
+  "trecho": "domicílio do interessado ou local para recebimento de correspondência;",
+  "apoio": [
+   {
+    "artigo": "20",
+    "trecho": "Só será exigido reconhecimento de firma por imposição legal ou em caso de dúvida sobre a autenticidade do documento."
+   },
+   {
+    "artigo": "21",
+    "trecho": "A autenticação de cópia de documento pode ser feita por funcionário do órgão em que tramitar o processo."
+   },
+   {
+    "artigo": "16",
+    "trecho": "A Administração elaborará modelos ou formulários padronizados para assuntos que versem sobre pretensões equivalentes."
+   }
+  ]
+ },
+ {
+  "id": "processo-066",
+  "lei": "processo",
+  "artigo": "13",
+  "assunto": "Início e forma do processo",
+  "nivel": "Difícil",
+  "enunciado": "Suponha que uma lei própria sobre licenciamento ambiental em Santa Luzia fixe prazo de vinte dias para recurso e nada diga sobre a obtenção de cópias pelo interessado. De acordo com a Lei nº 4.055/2019, nesse processo de licenciamento",
+  "alternativas": [
+   "vale o prazo de recurso da Lei nº 4.055/2019, cujas regras se aplicam também à obtenção de cópias.",
+   "vale o prazo de vinte dias, e a obtenção de cópias fica a critério da autoridade, por falta de norma.",
+   "vale o prazo de recurso da Lei nº 4.055/2019, mas não se aplica a ele o direito à obtenção de cópias.",
+   "vale o prazo de vinte dias e aplica-se subsidiariamente a Lei nº 4.055/2019 quanto às cópias.",
+   "vale o maior dos dois prazos, e a obtenção de cópias depende de previsão na lei própria."
+  ],
+  "correta": "D",
+  "explicacao": "O licenciamento ambiental é processo especial: segue a norma própria e, no que ela não tratar, subsidiariamente a Lei nº 4.055/2019 (art. 13). O próprio art. 58 ressalva disposição legal específica ao fixar dez dias, e o art. 33 garante as cópias.",
+  "trecho": "Os processos especiais são aqueles disciplinados por normas próprias distintas das aplicáveis nos processos comuns, aplicando-se-lhes subsidiariamente os demais preceitos desta Lei.",
+  "apoio": [
+   {
+    "artigo": "58",
+    "trecho": "Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso"
+   },
+   {
+    "artigo": "33",
+    "trecho": "O interessado tem direito à vista do processo e à obtenção de certidão ou cópia dos dados e documentos que o integrem"
+   }
+  ]
+ },
+ {
+  "id": "processo-067",
+  "lei": "processo",
+  "artigo": "19",
+  "assunto": "Início e forma do processo",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre a forma, o tempo e o lugar dos atos processuais, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- Os atos do processo serão realizados por escrito, em vernáculo, com data, local e assinatura da autoridade responsável.\nII- Os atos do processo devem realizar-se exclusivamente na repartição por onde ele tramitar.\nIII- As páginas do processo serão numeradas sequencialmente e rubricadas.\nIV- Os atos do processo podem ser realizados em qualquer dia da semana, por escolha da autoridade.\nV- Durante a tramitação, o processo permanecerá na repartição onde tiver curso.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "I, III e V, apenas.",
+   "III e IV, apenas.",
+   "I, II, III e V, apenas.",
+   "II, IV e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A assertiva II erra porque a realização na repartição é preferencial, e o interessado é cientificado se o local for outro (art. 24). A IV erra porque os atos se realizam em dias úteis, no horário normal (art. 23).",
+  "trecho": "Os atos do processo serão realizados por escrito, em vernáculo, e conterão a data e o local de sua realização e a assinatura da autoridade por eles responsável.",
+  "apoio": [
+   {
+    "artigo": "24",
+    "trecho": "Os atos do processo devem realizar-se preferencialmente na repartição por onde tramitar, cientificando-se o interessado se outro for o local de realização."
+   },
+   {
+    "artigo": "23",
+    "trecho": "Os atos do processo serão realizados em dias úteis, no horário normal de funcionamento da repartição."
+   },
+   {
+    "artigo": "22",
+    "trecho": "As páginas do processo serão numeradas sequencialmente e rubricadas."
+   },
+   {
+    "artigo": "32",
+    "trecho": "Durante a tramitação, o processo permanecerá na repartição onde tiver curso."
+   }
+  ]
+ },
+ {
+  "id": "processo-068",
+  "lei": "processo",
+  "artigo": "25",
+  "assunto": "Prazos",
+  "nivel": "Médio",
+  "enunciado": "Uma enchente impediu Luís de praticar um ato, dentro do prazo geral da Lei nº 4.055/2019, no processo de que participa na Prefeitura de Santa Luzia. Ele comprovou o ocorrido. De acordo com essa lei, o prazo",
+  "alternativas": [
+   "será dilatado de forma automática, bastando que Luís comunique o fato ao servidor do protocolo.",
+   "poderá ser dilatado, desde que a força maior seja reconhecida formalmente pelo titular do órgão.",
+   "não poderá ser dilatado, pois a lei não admite exceção ao prazo geral para a prática de atos.",
+   "poderá ser dilatado somente por decreto do Prefeito que reconheça a situação de emergência.",
+   "será contado em dobro, independentemente de manifestação do titular do órgão responsável."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 25, parágrafo único, permite a dilação com dois requisitos: comprovação do caso fortuito ou da força maior e reconhecimento formal pelo titular do órgão. Não há dilação automática.",
+  "trecho": "O prazo previsto neste artigo poderá ser dilatado mediante comprovação de caso fortuito ou de força maior reconhecida formalmente pelo titular do órgão."
+ },
+ {
+  "id": "processo-069",
+  "lei": "processo",
+  "artigo": "26",
+  "assunto": "Instrução",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a instrução do processo administrativo, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- Os atos de instrução realizam-se de ofício, sem prejuízo do direito do interessado de produzir prova.\nII- Como cabe ao interessado provar os fatos que alegou, o órgão competente fica dispensado do dever de instrução.\nIII- Admitem-se no processo os meios de prova conhecidos em direito.\nIV- Os atos de instrução serão realizados do modo menos oneroso para a Administração, ainda que mais gravoso para o interessado.\nV- Na fase de instrução, o interessado pode juntar parecer, mas não pode requerer perícia.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, III e V, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I e III, apenas.",
+   "III, IV e V, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A II erra porque o ônus do interessado não afasta o dever de instrução do órgão (art. 28). A IV inverte a regra: o modo é o menos oneroso para o interessado (art. 26, § 2º). A V erra porque o interessado pode requerer diligência e perícia (art. 30).",
+  "trecho": "Os atos de instrução do processo se realizam de ofício, por iniciativa da Administração, sem prejuízo do direito do interessado de produzir prova.",
+  "apoio": [
+   {
+    "artigo": "26",
+    "trecho": "Os atos de instrução serão realizados do modo menos oneroso para o interessado."
+   },
+   {
+    "artigo": "27",
+    "trecho": "Admitem-se no processo os meios de prova conhecidos em direito."
+   },
+   {
+    "artigo": "28",
+    "trecho": "Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever de instrução atribuído ao órgão competente"
+   },
+   {
+    "artigo": "30",
+    "trecho": "requerer diligência e perícia, juntar documento e parecer"
+   }
+  ]
+ },
+ {
+  "id": "processo-070",
+  "lei": "processo",
+  "artigo": "31",
+  "assunto": "Instrução",
+  "nivel": "Difícil",
+  "enunciado": "Rita, interessada em processo administrativo em Santa Luzia, foi regularmente intimada a prestar informação necessária à instrução e não atendeu. De acordo com a Lei nº 4.055/2019, o órgão competente",
+  "alternativas": [
+   "deverá considerar verdadeiros os fatos contrários a Rita e decidir o processo no estado em que estiver.",
+   "deverá determinar o arquivamento, pois a lei não permite que a omissão da interessada seja suprida de ofício.",
+   "poderá suprir de ofício a omissão, se entender relevante a matéria, ou determinar o arquivamento.",
+   "deverá suprir de ofício a omissão, pois a lei não permite o arquivamento do processo por essa razão.",
+   "poderá declarar que Rita renunciou ao direito discutido, desde que o faça em decisão fundamentada."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 31, parágrafo único, dá as duas opções ao órgão: suprir a omissão ou arquivar. O silêncio não equivale a confissão nem a renúncia de direito (art. 42).",
+  "trecho": "Não sendo atendida a intimação a que se refere o caput, poderá o órgão competente suprir de ofício a omissão, se entender relevante a matéria, ou determinar o arquivamento do processo.",
+  "apoio": [
+   {
+    "artigo": "42",
+    "trecho": "O desatendimento da intimação não importa reconhecimento da verdade dos fatos nem a renúncia de direito."
+   }
+  ]
+ },
+ {
+  "id": "processo-071",
+  "lei": "processo",
+  "artigo": "34",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "Em relação à consulta pública prevista na Lei nº 4.055/2019, de Santa Luzia, NÃO é correto afirmar:",
+  "alternativas": [
+   "É obrigatória sempre que a matéria do processo envolver assunto de interesse geral.",
+   "Deve ser promovida mediante despacho motivado, antes da decisão do pedido.",
+   "Só pode ser promovida se não houver prejuízo para a parte interessada.",
+   "É divulgada pelos meios oficiais, com fixação de prazo para oferecimento de alegações.",
+   "Tem seus resultados apresentados com a indicação do procedimento adotado."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 34 diz que o órgão “poderá” promover a consulta: é faculdade, e não obrigação. As demais afirmações estão no caput e nos §§ 1º e 3º.",
+  "trecho": "o órgão competente poderá, mediante despacho motivado, antes da decisão do pedido, promover consulta pública para manifestação de terceiros, se não houver prejuízo para a parte interessada.",
+  "apoio": [
+   {
+    "artigo": "34",
+    "trecho": "Os resultados de consulta, audiência pública ou outro meio de participação de administrados serão apresentados com a indicação do procedimento adotado."
+   }
+  ]
+ },
+ {
+  "id": "processo-072",
+  "lei": "processo",
+  "artigo": "37",
+  "assunto": "Instrução",
+  "nivel": "Difícil",
+  "enunciado": "Um ato normativo exige que determinado processo do Município de Santa Luzia seja instruído com laudo técnico prévio de um órgão administrativo. Esse órgão não entregou o laudo no prazo assinalado. De acordo com a Lei nº 4.055/2019, o órgão responsável pela instrução deverá",
+  "alternativas": [
+   "dar prosseguimento ao processo e decidi-lo com a dispensa do laudo técnico.",
+   "solicitar o laudo a outro órgão de qualificação e capacidade técnica equivalentes.",
+   "manter o processo parado até que o órgão em atraso apresente o laudo técnico.",
+   "determinar que o interessado providencie o laudo com profissional de sua escolha.",
+   "declarar extinto o processo, por ter se tornado impossível o objeto da decisão."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 37 manda buscar o laudo em outro órgão equivalente. A dispensa e a paralisação são soluções do art. 35 para o parecer de órgão consultivo, não vinculante ou vinculante, e não para o laudo técnico.",
+  "trecho": "o órgão responsável pela instrução solicitará laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.",
+  "apoio": [
+   {
+    "artigo": "35",
+    "trecho": "Se um parecer obrigatório e não vinculante deixar de ser emitido no prazo fixado, o processo terá prosseguimento e será decidido com sua dispensa"
+   }
+  ]
+ },
+ {
+  "id": "processo-073",
+  "lei": "processo",
+  "artigo": "33",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "João pediu cópia de todo o processo em que é interessado na Prefeitura de Santa Luzia. Entre os documentos há dados de outra pessoa protegidos pelo sigilo constitucional. De acordo com a Lei nº 4.055/2019, João",
+  "alternativas": [
+   "não tem direito a cópia alguma, pois o dado sigiloso impede o acesso aos autos.",
+   "tem direito à cópia integral, pois o sigilo não pode ser oposto ao interessado.",
+   "tem direito apenas à vista do processo, pois a cópia é reservada a advogados.",
+   "tem direito à cópia, ressalvados os dados do terceiro protegidos pelo sigilo.",
+   "tem direito à cópia integral, desde que se comprometa a não divulgar os dados."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 33 garante vista, certidão e cópia, e ressalva somente os dados e documentos de terceiros protegidos pelo sigilo constitucional. A ressalva não elimina o acesso ao restante.",
+  "trecho": "O interessado tem direito à vista do processo e à obtenção de certidão ou cópia dos dados e documentos que o integrem, ressalvados os dados e documentos de terceiros protegidos pelo sigilo constitucional."
+ },
+ {
+  "id": "processo-074",
+  "lei": "processo",
+  "artigo": "41",
+  "assunto": "Instrução",
+  "nivel": "Médio",
+  "enunciado": "De acordo com a Lei nº 4.055/2019, de Santa Luzia, o órgão de instrução que não for competente para emitir a decisão final",
+  "alternativas": [
+   "elaborará relatório, formulará proposta de decisão justificada e encaminhará o processo à autoridade competente.",
+   "elaborará relatório das fases do procedimento e encaminhará o processo à autoridade competente, vedada a proposta de decisão.",
+   "proferirá decisão provisória, que produzirá efeitos até ser confirmada ou não pela autoridade competente.",
+   "devolverá o processo ao interessado, para que ele formule novo pedido perante a autoridade competente.",
+   "encaminhará o processo à autoridade competente, dispensado o relatório quando a instrução estiver completa."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 41 exige relatório com o pedido inicial e o conteúdo das fases, e também proposta de decisão objetivamente justificada. Não há decisão provisória nem dispensa do relatório.",
+  "trecho": "elaborará relatório indicando o pedido inicial e o conteúdo das fases do procedimento e formulará proposta de decisão, objetivamente justificada, encaminhando o processo à autoridade competente."
+ },
+ {
+  "id": "processo-075",
+  "lei": "processo",
+  "artigo": "40",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Helena teve ciência, na quinta-feira, dia 4, de intimação expedida em processo administrativo de Santa Luzia. Não há feriado no período, e a repartição funciona normalmente de segunda a sexta-feira. De acordo com a Lei nº 4.055/2019, o prazo para Helena atender à intimação termina",
+  "alternativas": [
+   "na terça-feira, dia 9.",
+   "na segunda-feira, dia 8.",
+   "no domingo, dia 7.",
+   "na quarta-feira, dia 10.",
+   "no domingo, dia 14."
+  ],
+  "correta": "A",
+  "explicacao": "O prazo é de três dias úteis (art. 40, § 2º), excluído o dia da ciência (art. 62): contam-se sexta, dia 5, segunda, dia 8, e terça, dia 9. Quem chega ao dia 8 ou ao dia 7 inclui o dia da ciência ou conta o fim de semana.",
+  "trecho": "O interessado terá o prazo de três dias úteis contados da ciência da intimação para atendê-la.",
+  "apoio": [
+   {
+    "artigo": "62",
+    "trecho": "excluindo-se da contagem o dia do início e incluindo-se o do vencimento."
+   }
+  ]
+ },
+ {
+  "id": "processo-076",
+  "lei": "processo",
+  "artigo": "40",
+  "assunto": "Intimação",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a comunicação dos atos, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- A intimação informará que o processo continuará independentemente do comparecimento do intimado.\nII- A intimação informará se o intimado precisa comparecer pessoalmente ou se pode fazer-se representar.\nIII- O ato que resulte em restrição ao exercício de atividade só será objeto de intimação se o interessado a requerer.\nIV- O interessado que não atender à intimação e comparecer depois não poderá mais se defender.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "III e IV, apenas.",
+   "I e II, apenas.",
+   "I, II e III, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A III erra porque os atos que restringem direito ou atividade são sempre objeto de intimação, sem depender de pedido (art. 43). A IV erra porque o interessado que comparecer terá amplo direito de defesa (art. 42, parágrafo único).",
+  "trecho": "a continuidade do processo independentemente do comparecimento do intimado;",
+  "apoio": [
+   {
+    "artigo": "40",
+    "trecho": "a necessidade de o intimado comparecer pessoalmente ou a possibilidade de se fazer representar;"
+   },
+   {
+    "artigo": "42",
+    "trecho": "Se o interessado comparecer, terá amplo direito de defesa."
+   },
+   {
+    "artigo": "43",
+    "trecho": "Serão objeto de intimação os atos do processo que resultarem em imposição de dever, ônus, sanção ou restrição ao exercício de direito e atividade"
+   }
+  ]
+ },
+ {
+  "id": "processo-077",
+  "lei": "processo",
+  "artigo": "44",
+  "assunto": "Competência e delegação",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a competência administrativa, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- A competência é irrenunciável, mas pode ser delegada.\nII- A edição de ato de caráter normativo pode ser delegada, desde que o ato de delegação fixe prazo.\nIII- O ato de delegação especificará as matérias e os poderes transferidos.\nIV- A revogação da delegação será divulgada por meio de publicação oficial.\nV- A matéria de competência exclusiva da autoridade delegante pode ser delegada em caráter excepcional.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "II, IV e V, apenas.",
+   "I, III, IV e V, apenas.",
+   "III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "As assertivas II e V estão erradas: ato normativo e matéria de competência exclusiva não podem ser delegados, e a lei não abre exceção (art. 47, I e III). As demais estão nos arts. 44 e 45.",
+  "trecho": "A competência é irrenunciável, é exercida pela autoridade a que foi atribuída e pode ser delegada.",
+  "apoio": [
+   {
+    "artigo": "45",
+    "trecho": "O ato de delegação especificará as matérias e poderes transferidos"
+   },
+   {
+    "artigo": "45",
+    "trecho": "sua revogação serão divulgados por meio de publicação oficial."
+   },
+   {
+    "artigo": "47",
+    "trecho": "a edição de ato de caráter normativo;"
+   },
+   {
+    "artigo": "47",
+    "trecho": "a matéria de competência exclusiva da autoridade delegante."
+   }
+  ]
+ },
+ {
+  "id": "processo-078",
+  "lei": "processo",
+  "artigo": "47",
+  "assunto": "Competência e delegação",
+  "nivel": "Difícil",
+  "enunciado": "Uma Secretária Municipal de Santa Luzia, por ato publicado oficialmente e com prazo de seis meses, delegou a um diretor a decisão de pedidos comuns e a decisão dos recursos dirigidos a ela. Nenhuma dessas matérias é de sua competência exclusiva. De acordo com a Lei nº 4.055/2019, a delegação é",
+  "alternativas": [
+   "admitida por inteiro, pois foi publicada oficialmente e tem prazo definido.",
+   "vedada por inteiro, pois a competência administrativa é irrenunciável.",
+   "vedada quanto aos recursos e admitida quanto aos pedidos comuns.",
+   "admitida quanto aos recursos e vedada quanto aos pedidos comuns.",
+   "admitida por inteiro, desde que o diretor mencione que decide por delegação."
+  ],
+  "correta": "C",
+  "explicacao": "A decisão de recurso não pode ser delegada (art. 47, II), e publicação, prazo ou menção à delegação não afastam a proibição. A competência é irrenunciável, mas pode ser delegada nos demais casos (art. 44).",
+  "trecho": "a decisão de recurso;",
+  "apoio": [
+   {
+    "artigo": "44",
+    "trecho": "A competência é irrenunciável, é exercida pela autoridade a que foi atribuída e pode ser delegada."
+   },
+   {
+    "artigo": "45",
+    "trecho": "ato de delegação indicará prazo para seu exercício"
+   }
+  ]
+ },
+ {
+  "id": "processo-079",
+  "lei": "processo",
+  "artigo": "46",
+  "assunto": "Competência e delegação",
+  "nivel": "Médio",
+  "enunciado": "Com base em delegação regular e já publicada, um diretor da Prefeitura de Santa Luzia decidiu um pedido e não fez, na decisão, nenhuma referência à delegação. De acordo com a Lei nº 4.055/2019, o diretor",
+  "alternativas": [
+   "agiu corretamente, pois a publicação do ato de delegação dispensa qualquer menção.",
+   "agiu corretamente, pois a menção só é exigida em decisão desfavorável ao interessado.",
+   "descumpriu a lei, pois a decisão deveria mencionar explicitamente que foi adotada por delegação.",
+   "descumpriu a lei, pois a decisão deveria ser assinada também pela autoridade delegante.",
+   "descumpriu a lei, pois a decisão por delegação só vale depois de homologada pelo Prefeito."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 46 exige que a decisão adotada por delegação mencione explicitamente essa qualidade. A publicação do ato de delegação (art. 45) é outra exigência e não substitui essa.",
+  "trecho": "As decisões adotadas por delegação mencionarão explicitamente essa qualidade.",
+  "apoio": [
+   {
+    "artigo": "45",
+    "trecho": "sua revogação serão divulgados por meio de publicação oficial."
+   }
+  ]
+ },
+ {
+  "id": "processo-080",
+  "lei": "processo",
+  "artigo": "50",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Difícil",
+  "enunciado": "Concluída a instrução de um processo em Santa Luzia, a autoridade prorrogou, por igual período e com motivação expressa, o prazo legal para decidir. No fim da prorrogação, ainda sem decisão, prorrogou o prazo outra vez, também com motivação. De acordo com a Lei nº 4.055/2019, a segunda prorrogação foi",
+  "alternativas": [
+   "regular, pois a lei exige apenas que cada prorrogação tenha motivação expressa.",
+   "regular, desde que o novo período não ultrapasse a duração do prazo original.",
+   "irregular, e o pedido do interessado passa a ser considerado deferido por decurso de prazo.",
+   "irregular, e a unidade fica impedida de concluir os demais processos até que decida.",
+   "irregular, assim como a primeira, pois o prazo para decidir não admite prorrogação."
+  ],
+  "correta": "D",
+  "explicacao": "O prazo de sessenta dias pode ser prorrogado uma única vez, por igual período (art. 50). Vencida a prorrogação sem decisão, a unidade fica impedida de concluir os demais processos (art. 51). A lei não prevê deferimento tácito.",
+  "trecho": "O prazo a que se refere o caput poderá ser prorrogado uma vez, por igual período, mediante motivação expressa.",
+  "apoio": [
+   {
+    "artigo": "51",
+    "trecho": "fica a unidade administrativa responsável pelo julgamento do processo impedida de concluir os demais processos em tramitação, até que seja emitida a decisão."
+   }
+  ]
+ },
+ {
+  "id": "processo-081",
+  "lei": "processo",
+  "artigo": "49",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre o dever de decidir, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- A decisão oral dispensa o registro escrito de sua motivação.\nII- O dever de emitir decisão motivada alcança também a solicitação ou a reclamação em matéria de competência da Administração.\nIII- A motivação será clara, suficiente e coerente com os fatos e fundamentos apresentados.\nIV- A motivação de decisão de órgão colegiado constará em ata ou em termo escrito.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "II, III e IV, apenas.",
+   "I e III, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correta": "A",
+  "explicacao": "A assertiva I está errada: a motivação da decisão oral, assim como a de órgão colegiado ou comissão, constará em ata ou em termo escrito (art. 49, § 3º).",
+  "trecho": "A motivação de decisão de órgão colegiado ou comissão, ou de decisão oral, constará em ata ou em termo escrito.",
+  "apoio": [
+   {
+    "artigo": "49",
+    "trecho": "A Administração tem o dever de emitir decisão motivada nos processos, bem como em solicitação ou reclamação em matéria de sua competência."
+   },
+   {
+    "artigo": "49",
+    "trecho": "A motivação será clara, suficiente e coerente com os fatos e fundamentos apresentados."
+   }
+  ]
+ },
+ {
+  "id": "processo-082",
+  "lei": "processo",
+  "artigo": "52",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Sônia, única interessada em um processo administrativo em Santa Luzia, desistiu do pedido por escrito. A Administração entende que o interesse público exige a continuidade do processo. De acordo com a Lei nº 4.055/2019, o processo",
+  "alternativas": [
+   "deverá ser extinto, pois a desistência escrita vincula a Administração.",
+   "poderá prosseguir, pois a desistência de Sônia não o impede.",
+   "poderá prosseguir somente se Sônia concordar com a continuidade.",
+   "deverá ser extinto, pois não há outro interessado no processo.",
+   "poderá prosseguir somente se houver autorização judicial."
+  ],
+  "correta": "B",
+  "explicacao": "A desistência não prejudica o prosseguimento se a Administração entender que o interesse público o exige (art. 52, § 2º). A lei não condiciona isso à existência de outros interessados nem à concordância de quem desistiu.",
+  "trecho": "A desistência ou renúncia do interessado não prejudica o prosseguimento do processo se a Administração entender que o interesse público o exige."
+ },
+ {
+  "id": "processo-083",
+  "lei": "processo",
+  "artigo": "52",
+  "assunto": "Decisão, desistência e extinção",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre a desistência e a extinção do processo, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- A renúncia a direito pode ser feita oralmente, desde que na presença de duas testemunhas.\nII- A desistência do pedido pode ser parcial.\nIII- Exaurida a finalidade do processo, a Administração pode declará-lo extinto.\nIV- Havendo vários interessados com pedidos idênticos, a renúncia de um deles alcança os demais.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "II e III, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A I erra porque a desistência e a renúncia exigem manifestação escrita (art. 52, caput). A IV erra porque a renúncia atinge somente quem a formulou (art. 52, § 1º), sem exceção para pedidos idênticos.",
+  "trecho": "O interessado pode desistir total ou parcialmente do pedido formulado, ou, ainda, renunciar a direito, em manifestação escrita.",
+  "apoio": [
+   {
+    "artigo": "52",
+    "trecho": "Havendo vários interessados, a desistência ou renúncia atinge somente quem a tenha formulado."
+   },
+   {
+    "artigo": "53",
+    "trecho": "A Administração pode declarar extinto o processo quando exaurida sua finalidade"
+   }
+  ]
+ },
+ {
+  "id": "processo-084",
+  "lei": "processo",
+  "artigo": "58",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Marcos teve ciência, na quarta-feira, dia 3, de decisão contrária a seu pedido em processo administrativo de Santa Luzia. Não há lei específica sobre o prazo de recurso nem feriado no período, e a repartição não tem expediente aos sábados e domingos. De acordo com a Lei nº 4.055/2019, o último dia para Marcos recorrer é",
+  "alternativas": [
+   "sexta-feira, dia 12.",
+   "segunda-feira, dia 15.",
+   "sábado, dia 13.",
+   "quarta-feira, dia 17.",
+   "segunda-feira, dia 8."
+  ],
+  "correta": "B",
+  "explicacao": "São dez dias contínuos, excluído o da ciência: a contagem termina no sábado, dia 13. Como não há expediente nesse dia, o prazo vai até o primeiro dia útil seguinte (art. 62, § 1º). Chegar ao dia 17 é contar em dias úteis, o que o art. 58 não prevê.",
+  "trecho": "é de dez dias o prazo para interposição de recurso, contado da ciência pelo interessado ou da divulgação oficial da decisão.",
+  "apoio": [
+   {
+    "artigo": "62",
+    "trecho": "Considera-se prorrogado o prazo até o primeiro dia útil seguinte ao do vencimento, se este iniciar em dia em que não houver expediente na repartição"
+   },
+   {
+    "artigo": "62",
+    "trecho": "Os prazos expressos em dias contam-se de modo contínuo."
+   }
+  ]
+ },
+ {
+  "id": "processo-085",
+  "lei": "processo",
+  "artigo": "55",
+  "assunto": "Recurso e revisão",
+  "nivel": "Difícil",
+  "enunciado": "Um interessado recorreu fora do prazo contra ato administrativo de Santa Luzia. Ao examinar o caso, a Administração percebeu que o ato era ilegal e que não havia ocorrido preclusão administrativa. De acordo com a Lei nº 4.055/2019, o recurso",
+  "alternativas": [
+   "não será conhecido, mas a Administração poderá rever de ofício o ato, por ser ilegal.",
+   "não será conhecido, e a perda do prazo impede a Administração de rever o ato.",
+   "será conhecido, pois a ilegalidade do ato afasta a exigência de prazo para recorrer.",
+   "não será conhecido, mas o prazo será devolvido ao interessado para novo recurso.",
+   "será conhecido, desde que a autoridade superior autorize a dispensa do prazo."
+  ],
+  "correta": "A",
+  "explicacao": "Recurso fora do prazo não é conhecido (art. 55, I), mas isso não impede a revisão de ofício do ato ilegal, se não houver preclusão administrativa (§ 2º). A devolução do prazo só é prevista para o recurso apresentado a órgão incompetente (§ 1º).",
+  "trecho": "O não conhecimento do recurso não impede que a Administração reveja, de ofício, o ato ilegal, desde que não ocorrida preclusão administrativa.",
+  "apoio": [
+   {
+    "artigo": "55",
+    "trecho": "Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para o recurso."
+   }
+  ]
+ },
+ {
+  "id": "processo-086",
+  "lei": "processo",
+  "artigo": "54",
+  "assunto": "Recurso e revisão",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o recurso administrativo, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- O recurso pode envolver toda a matéria objeto do processo.\nII- O terceiro cujos direitos e interesses forem afetados pela decisão tem legitimidade para recorrer.\nIII- O recurso será interposto por requerimento fundamentado, sendo obrigatória a juntada de documentos novos.\nIV- Não será conhecido o recurso interposto depois de exaurida a esfera administrativa.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A assertiva III está errada: o requerimento deve ser fundamentado, mas a juntada de documentos é facultada ao recorrente (art. 57). As demais estão nos arts. 54, 56, II, e 55, IV.",
+  "trecho": "Das decisões cabe recurso envolvendo toda a matéria objeto do processo.",
+  "apoio": [
+   {
+    "artigo": "57",
+    "trecho": "facultada ao requerente a juntada dos documentos que julgar convenientes."
+   },
+   {
+    "artigo": "56",
+    "trecho": "o terceiro cujos direitos e interesses forem afetados pela decisão;"
+   },
+   {
+    "artigo": "55",
+    "trecho": "depois de exaurida a esfera administrativa."
+   }
+  ]
+ },
+ {
+  "id": "processo-087",
+  "lei": "processo",
+  "artigo": "61",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre os prazos na fase de recurso, conforme a Lei nº 4.055/2019, de Santa Luzia, considerando que não haja disposição legal específica:\nI- A autoridade que proferiu a decisão tem cinco dias para reconsiderá-la, antes de encaminhar o recurso à autoridade superior.\nII- Interposto o recurso, o interessado será intimado a apresentar alegação no prazo de cinco dias.\nIII- O prazo para decidir o recurso é contado da data de sua interposição.\nIV- O prazo para decidir o recurso pode ser prorrogado quantas vezes forem necessárias, mediante justificativa explícita.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I e II, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A III erra porque o prazo de decisão conta do recebimento do processo pela autoridade competente, e a IV erra porque só cabe uma prorrogação, por igual período (art. 59). As demais estão nos arts. 54, § 1º, e 61.",
+  "trecho": "Interposto o recurso, o interessado será intimado a apresentar alegação no prazo de cinco dias contados da ciência da intimação.",
+  "apoio": [
+   {
+    "artigo": "54",
+    "trecho": "se não reconsiderar a decisão no prazo de cinco dias, encaminhá-lo-á à autoridade imediatamente superior."
+   },
+   {
+    "artigo": "59",
+    "trecho": "o recurso será decidido no prazo de trinta dias contados do recebimento do processo pela autoridade competente."
+   },
+   {
+    "artigo": "59",
+    "trecho": "O prazo fixado no caput pode ser prorrogado uma vez, por igual período, mediante justificativa explícita."
+   }
+  ]
+ },
+ {
+  "id": "processo-088",
+  "lei": "processo",
+  "artigo": "62",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre os prazos processuais, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- Os prazos podem ser suspensos pela autoridade, por motivo de conveniência do serviço.\nII- Se no dia do vencimento o expediente for encerrado antes do horário normal, o prazo fica prorrogado até o primeiro dia útil seguinte.\nIII- Os prazos fixados em meses são convertidos em dias, à razão de trinta dias por mês.\nIV- Os prazos começam a contar a partir do dia da ciência oficial do interessado, excluído da contagem o dia do início.\nV- A força maior comprovada pode justificar a suspensão de prazo processual.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e IV, apenas.",
+   "II e IV, apenas.",
+   "I, III e V, apenas.",
+   "II, IV e V, apenas.",
+   "II, III, IV e V, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A I erra porque os prazos só se interrompem ou suspendem por previsão legal ou força maior comprovada (art. 63), o que torna certa a V. A III erra porque os prazos em meses contam-se de data a data (art. 62, § 2º).",
+  "trecho": "Os prazos fixados em meses ou anos se contam de data a data",
+  "apoio": [
+   {
+    "artigo": "62",
+    "trecho": "ou em que for ele encerrado antes do horário normal."
+   },
+   {
+    "artigo": "62",
+    "trecho": "Os prazos começam a contar a partir do dia da ciência oficial do interessado, excluindo-se da contagem o dia do início"
+   },
+   {
+    "artigo": "63",
+    "trecho": "Salvo previsão legal ou motivo de força maior comprovado, os prazos processuais não se interrompem nem se suspendem."
+   }
+  ]
+ },
+ {
+  "id": "processo-089",
+  "lei": "processo",
+  "artigo": "39",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Encerrada a instrução de um processo administrativo em Santa Luzia, a interessada Beatriz foi cientificada desse fato na segunda-feira, dia 1º, para se manifestar. Não há feriado no mês nem disposição legal que altere o prazo, e a repartição funciona de segunda a sexta-feira. De acordo com a Lei nº 4.055/2019, o prazo de Beatriz termina",
+  "alternativas": [
+   "na segunda-feira, dia 15.",
+   "na quinta-feira, dia 11.",
+   "na sexta-feira, dia 12.",
+   "na segunda-feira, dia 8.",
+   "na segunda-feira, dia 22."
+  ],
+  "correta": "A",
+  "explicacao": "O prazo é de dez dias úteis (art. 39), excluído o dia da ciência (art. 62): vão do dia 2 ao dia 5, do dia 8 ao dia 12 e, por fim, o dia 15. O dia 11 resultaria da contagem contínua, que não se aplica quando a própria lei fala em dias úteis.",
+  "trecho": "o interessado terá o direito de manifestar-se no prazo de dez dias úteis",
+  "apoio": [
+   {
+    "artigo": "62",
+    "trecho": "excluindo-se da contagem o dia do início e incluindo-se o do vencimento."
+   }
+  ]
+ },
+ {
+  "id": "processo-090",
+  "lei": "processo",
+  "artigo": "61",
+  "assunto": "Prazos",
+  "nivel": "Difícil",
+  "enunciado": "Interposto recurso em processo administrativo de Santa Luzia, Carla foi intimada a apresentar alegação e teve ciência da intimação na quarta-feira, dia 10. Na segunda-feira, dia 15, a repartição encerrou o expediente duas horas antes do horário normal. Nos demais dias úteis, funcionou normalmente. De acordo com a Lei nº 4.055/2019, o prazo de Carla terminou",
+  "alternativas": [
+   "na segunda-feira, dia 15.",
+   "na quarta-feira, dia 17.",
+   "no sábado, dia 13.",
+   "na sexta-feira, dia 19.",
+   "na terça-feira, dia 16."
+  ],
+  "correta": "E",
+  "explicacao": "O prazo é de cinco dias contínuos (arts. 61 e 62, § 3º) e venceria na segunda-feira, dia 15. Como o expediente foi encerrado antes do horário normal, o prazo ficou prorrogado até o primeiro dia útil seguinte (art. 62, § 1º).",
+  "trecho": "o interessado será intimado a apresentar alegação no prazo de cinco dias contados da ciência da intimação.",
+  "apoio": [
+   {
+    "artigo": "62",
+    "trecho": "se este iniciar em dia em que não houver expediente na repartição ou em que for ele encerrado antes do horário normal."
+   },
+   {
+    "artigo": "62",
+    "trecho": "Os prazos expressos em dias contam-se de modo contínuo."
+   }
+  ]
+ },
+ {
+  "id": "processo-091",
+  "lei": "processo",
+  "artigo": "64",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "André, servidor de Santa Luzia, foi designado para atuar em processo administrativo no qual sua irmã já prestou depoimento como testemunha. André não conhece o interessado. De acordo com a Lei nº 4.055/2019, André",
+  "alternativas": [
+   "está impedido, devendo comunicar o fato e abster-se de atuar.",
+   "pode atuar, pois o impedimento só existe se o próprio servidor for testemunha.",
+   "pode atuar até que o interessado alegue sua suspeição e ela seja reconhecida.",
+   "está impedido somente se a irmã tiver interesse direto na matéria do processo.",
+   "pode atuar, desde que comunique o parentesco à autoridade competente."
+  ],
+  "correta": "A",
+  "explicacao": "O impedimento alcança o servidor cujo parente até o terceiro grau tenha atuado como perito, testemunha ou representante (art. 64, II), e irmã é parente em segundo grau. Não basta comunicar: ele deve abster-se de atuar (art. 65).",
+  "trecho": "tenha participado ou venha a participar no procedimento como perito, testemunha ou representante, ou cujo cônjuge, companheiro, parente ou afim até o terceiro grau esteja em uma dessas situações;",
+  "apoio": [
+   {
+    "artigo": "65",
+    "trecho": "A autoridade ou servidor que incorrer em impedimento comunicará o fato à autoridade competente, abstendo-se de atuar."
+   }
+  ]
+ },
+ {
+  "id": "processo-092",
+  "lei": "processo",
+  "artigo": "64",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Considere as seguintes situações de servidores designados para atuar em processos administrativos de Santa Luzia:\nI. O servidor é amigo íntimo do interessado.\nII. O servidor tem interesse indireto na matéria.\nIII. O servidor está em litígio administrativo com o companheiro da interessada.\nIV. O servidor tem inimizade notória com o irmão do interessado.\nV. O servidor atuou no procedimento como perito.\nDe acordo com a Lei nº 4.055/2019, há impedimento nas situações descritas em:",
+  "alternativas": [
+   "I e IV, apenas.",
+   "II e V, apenas.",
+   "I, II e III, apenas.",
+   "III, IV e V, apenas.",
+   "II, III e V, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "Interesse indireto, litígio com o companheiro da interessada e atuação como perito são casos de impedimento (art. 64, I, II e III). Amizade íntima e inimizade notória, inclusive com parente até o terceiro grau, são casos de suspeição (art. 66).",
+  "trecho": "tenha interesse direto ou indireto na matéria;",
+  "apoio": [
+   {
+    "artigo": "64",
+    "trecho": "esteja em litígio judicial ou administrativo com o interessado, seu cônjuge ou companheiro;"
+   },
+   {
+    "artigo": "64",
+    "trecho": "tenha participado ou venha a participar no procedimento como perito, testemunha ou representante"
+   },
+   {
+    "artigo": "66",
+    "trecho": "Pode ser arguida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com o interessado ou com seu cônjuge, companheiro, parente ou afim até o terceiro grau."
+   }
+  ]
+ },
+ {
+  "id": "processo-093",
+  "lei": "processo",
+  "artigo": "66",
+  "assunto": "Impedimento e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Em processo administrativo de Santa Luzia, arguiu-se a suspeição de uma servidora com um único fundamento: ela é amiga íntima de um primo do interessado, filho de um tio dele. De acordo com a Lei nº 4.055/2019, esse fato",
+  "alternativas": [
+   "configura suspeição, pois a lei alcança a amizade íntima com qualquer parente do interessado.",
+   "configura suspeição, pois o primo é parente em terceiro grau, limite fixado pela lei.",
+   "configura impedimento, pois a amizade íntima com parente do interessado impede a atuação.",
+   "não se enquadra na hipótese de suspeição, pois a lei só trata da amizade com o próprio interessado.",
+   "não se enquadra na hipótese de suspeição, pois o primo é parente em quarto grau."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 66 alcança a amizade íntima com parente ou afim do interessado até o terceiro grau. O primo é parente colateral em quarto grau, fora desse limite. A lei não se restringe, porém, à amizade com o próprio interessado.",
+  "trecho": "amizade íntima ou inimizade notória com o interessado ou com seu cônjuge, companheiro, parente ou afim até o terceiro grau."
+ },
+ {
+  "id": "processo-094",
+  "lei": "processo",
+  "artigo": "68",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Difícil",
+  "enunciado": "Em 10 de março de 2020, um ato ilegal do Município de Santa Luzia concedeu a Vera uma vantagem mensal. O primeiro pagamento foi recebido em 10 de setembro de 2020, e não houve má-fé. A Administração não adotou nenhuma medida contra o ato. De acordo com a Lei nº 4.055/2019, o prazo de decadência para anulá-lo terminou em",
+  "alternativas": [
+   "10 de março de 2025.",
+   "10 de setembro de 2023.",
+   "10 de março de 2023.",
+   "10 de setembro de 2030.",
+   "10 de setembro de 2025."
+  ],
+  "correta": "E",
+  "explicacao": "A regra é de cinco anos contados da prática do ato, mas, nos efeitos patrimoniais contínuos, a contagem começa na percepção do primeiro pagamento (art. 68, § 2º). Quem chega a março de 2025 aplica só a regra do caput.",
+  "trecho": "No caso de efeitos patrimoniais contínuos, o prazo de decadência será contado da percepção do primeiro pagamento.",
+  "apoio": [
+   {
+    "artigo": "68",
+    "trecho": "decai em cinco anos contados da data em que foi praticado, salvo comprovada má-fé."
+   }
+  ]
+ },
+ {
+  "id": "processo-095",
+  "lei": "processo",
+  "artigo": "68",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Difícil",
+  "enunciado": "Quatro anos depois de praticar ato ilegal favorável a uma empresa de boa-fé, sem efeitos patrimoniais contínuos, a Administração de Santa Luzia notificou-a formalmente de que discordava da validade do ato e pretendia anulá-lo. A anulação foi declarada seis anos após a prática do ato. De acordo com a Lei nº 4.055/2019, o dever de anular",
+  "alternativas": [
+   "já havia decaído, pois a anulação precisava ser declarada dentro dos cinco anos.",
+   "foi exercido a tempo, pois a anulação de ato ilegal não se sujeita a prazo.",
+   "já havia decaído, pois o prazo para anular ato favorável é de três anos.",
+   "foi exercido a tempo, pois o prazo é contado da descoberta da ilegalidade.",
+   "foi exercido a tempo, com a medida que manifestou discordância do ato."
+  ],
+  "correta": "E",
+  "explicacao": "O dever de anular considera-se exercido quando a Administração adota medida que importe discordância do ato (art. 68, § 1º). A notificação ocorreu no quarto ano, dentro do prazo de cinco anos, ainda que a anulação tenha sido declarada depois.",
+  "trecho": "Considera-se exercido o dever de anular ato sempre que a Administração adotar medida que importe discordância dele.",
+  "apoio": [
+   {
+    "artigo": "68",
+    "trecho": "decai em cinco anos contados da data em que foi praticado, salvo comprovada má-fé."
+   }
+  ]
+ },
+ {
+  "id": "processo-096",
+  "lei": "processo",
+  "artigo": "69",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a anulação, a revogação e a convalidação, conforme a Lei nº 4.055/2019, de Santa Luzia:\nI- A revogação de ato por conveniência ou oportunidade deve respeitar os direitos adquiridos.\nII- O ato com defeito sanável será convalidado ainda que a decisão cause prejuízo a terceiros.\nIII- A comprovada má-fé afasta a decadência de cinco anos para anular ato favorável ao destinatário.\nIV- A anulação por vício de legalidade é faculdade da Administração, conforme sua conveniência.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "I, III e IV, apenas.",
+   "I e III, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A II erra porque a convalidação exige que não haja lesão do interesse público nem prejuízo para terceiros (art. 69). A IV erra porque a Administração deve anular o ato ilegal; faculdade é a revogação (art. 67).",
+  "trecho": "Na hipótese de a decisão não acarretar lesão do interesse público nem prejuízo para terceiros, os atos que apresentarem defeito sanável serão convalidados pela Administração.",
+  "apoio": [
+   {
+    "artigo": "67",
+    "trecho": "A Administração deve anular seus próprios atos quando eivados de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos."
+   },
+   {
+    "artigo": "68",
+    "trecho": "decai em cinco anos contados da data em que foi praticado, salvo comprovada má-fé."
+   }
+  ]
+ },
+ {
+  "id": "processo-097",
+  "lei": "processo",
+  "artigo": "70",
+  "assunto": "Anulação, revogação e sanções",
+  "nivel": "Difícil",
+  "enunciado": "Fábio, servidor de Santa Luzia que nunca havia sido punido, descumpriu um prazo da Lei nº 4.055/2019. Apurou-se que ele não agiu de má-fé, não tinha ciência da gravidade do ato e não causou prejuízo ao erário. Assegurado o direito de defesa, entre as sanções abaixo, a que essa lei permite aplicar a Fábio é",
+  "alternativas": [
+   "a advertência escrita.",
+   "a suspensão por quinze dias.",
+   "a suspensão por cinco dias.",
+   "o ressarcimento ao erário.",
+   "a multa sobre o vencimento."
+  ],
+  "correta": "A",
+  "explicacao": "A advertência escrita não depende de requisito especial (art. 70, I). A suspensão, de qualquer duração, exige reincidência em falta já punida (IV), e o ressarcimento exige prejuízo e má-fé ou ciência da gravidade (III). Multa não está na lista.",
+  "trecho": "advertência escrita;",
+  "apoio": [
+   {
+    "artigo": "70",
+    "trecho": "ressarcimento ao erário do prejuízo que causar, quando agir de má-fé ou ciente da gravidade do ato;"
+   },
+   {
+    "artigo": "70",
+    "trecho": "suspensão por até quinze dias, quando for reincidente em falta já punida."
+   }
+  ]
+ },
+ {
+  "id": "processo-098",
+  "lei": "processo",
+  "artigo": "71",
+  "assunto": "Recurso e revisão",
+  "nivel": "Difícil",
+  "enunciado": "Há quatro anos, tornou-se definitiva a decisão que indeferiu um pedido de Cláudia em processo administrativo de Santa Luzia. Agora, ela alega fato novo que justifica a revisão do processo. De acordo com a Lei nº 4.055/2019, o pedido de revisão é",
+  "alternativas": [
+   "inadmissível, pois a revisão se restringe aos processos de que resulte sanção.",
+   "inadmissível, pois a revisão só pode ser feita por iniciativa da Administração.",
+   "admissível, pois a revisão também alcança o indeferimento e está no prazo.",
+   "admissível, pois a revisão fundada em fato novo pode ser pedida a qualquer tempo.",
+   "inadmissível, pois o prazo para a revisão é de dois anos após a decisão definitiva."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 71 admite revisão, a pedido ou de ofício, do processo de que resultar sanção ou indeferimento. O prazo é de cinco anos contados da decisão definitiva (§ 1º), e por isso não se pode pedir a qualquer tempo.",
+  "trecho": "O processo de que resultar sanção ou indeferimento pode ser revisto a pedido ou de ofício quando for alegado fato novo ou circunstância que justifique a revisão.",
+  "apoio": [
+   {
+    "artigo": "71",
+    "trecho": "O prazo para revisão é de cinco anos contados da decisão definitiva."
+   }
+  ]
+ },
+ {
+  "id": "processo-099",
+  "lei": "processo",
+  "artigo": "75",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Médio",
+  "enunciado": "A Lei nº 4.055/2019, de Santa Luzia, admite o uso de meio eletrônico nos processos administrativos, desde que regulamentado por decreto e assegurados os seguintes itens, EXCETO:",
+  "alternativas": [
+   "identificação do usuário na consulta e na alteração de dados.",
+   "armazenamento do histórico das transações eletrônicas.",
+   "utilização de sistema próprio por órgão para gerenciar os processos.",
+   "sigilo de dados pessoais.",
+   "segurança de dados e registros."
+  ],
+  "correta": "C",
+  "explicacao": "A lei exige o contrário: sistema único para planejar e gerenciar os processos (art. 75, VI). Os demais itens estão nos incisos II a V.",
+  "trecho": "sigilo de dados pessoais;",
+  "apoio": [
+   {
+    "artigo": "75",
+    "trecho": "níveis de acesso às informações;"
+   },
+   {
+    "artigo": "75",
+    "trecho": "identificação do usuário, seja na consulta, seja na alteração de dados;"
+   }
+  ]
+ },
+ {
+  "id": "processo-100",
+  "lei": "processo",
+  "artigo": "74",
+  "assunto": "Princípios e disposições gerais",
+  "nivel": "Médio",
+  "enunciado": "Sobre as disposições finais da Lei nº 4.055/2019, de Santa Luzia, assinale a alternativa CORRETA.",
+  "alternativas": [
+   "A digitalização de documentos para arquivamento é facultativa enquanto não houver processo eletrônico.",
+   "O Código de Processo Civil prevalece sobre a lei municipal quando as duas normas forem contrárias.",
+   "A publicação dos atos administrativos se fará no Diário Oficial do Município.",
+   "O uso de meio eletrônico na instrução e na decisão dos processos independe de regulamentação.",
+   "A lei não se aplica à Câmara Municipal, nem mesmo quando ela desempenha função administrativa."
+  ],
+  "correta": "C",
+  "explicacao": "É o art. 74. A digitalização é obrigatória mesmo que o processo eletrônico ainda não seja aplicável, e o meio eletrônico depende de decreto (art. 75). O CPC só se aplica no que não contrariar a lei (art. 77), e a Câmara é alcançada em função administrativa (art. 76).",
+  "trecho": "A publicação dos atos administrativos se fará no Diário Oficial do Município.",
+  "apoio": [
+   {
+    "artigo": "75",
+    "trecho": "A digitalização dos documentos é obrigatória para fins de arquivamento e manutenção de base de dados, ainda que pendente a aplicabilidade do processo eletrônico."
+   },
+   {
+    "artigo": "77",
+    "trecho": "de forma supletiva e subsidiária, no que não forem contrárias às disposições desta Lei."
+   },
+   {
+    "artigo": "76",
+    "trecho": "também se aplicam, no que couber, à Câmara Municipal de Santa Luzia quando no desempenho de função administrativa."
+   }
+  ]
+ }
+]

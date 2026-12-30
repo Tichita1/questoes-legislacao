@@ -1,0 +1,2170 @@
+[
+ {
+  "id": "tributario-001",
+  "lei": "tributario",
+  "artigo": "9",
+  "assunto": "Sistema tributário municipal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, as contribuições que integram o sistema tributário municipal são a de melhoria e",
+  "alternativas": [
+   "a de custeio da iluminação pública.",
+   "a de custeio da previdência municipal.",
+   "a de intervenção no domínio econômico.",
+   "a de custeio da limpeza urbana.",
+   "a de custeio do transporte coletivo."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 9º, III, lista só duas contribuições: a de melhoria e a de iluminação pública, criada em lei própria.",
+  "trecho": "para custeio dos serviços de iluminação pública, já instituída em Lei Municipal específica"
+ },
+ {
+  "id": "tributario-002",
+  "lei": "tributario",
+  "artigo": "11",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, ressalvadas as edificações feitas durante o exercício, o fato gerador do IPTU ocorre",
+  "alternativas": [
+   "na data de vencimento da cota única.",
+   "no último dia útil de cada exercício.",
+   "na data da notificação do lançamento.",
+   "no primeiro dia útil de fevereiro.",
+   "em 1º de janeiro de cada exercício."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 11, parágrafo único. Para a edificação nova, vale o primeiro dia do exercício seguinte ao habite-se ou à ocupação.",
+  "trecho": "O fato gerador do imposto ocorre no dia 1º de janeiro de cada exercício"
+ },
+ {
+  "id": "tributario-003",
+  "lei": "tributario",
+  "artigo": "13",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, para efeito do IPTU, é urbano o imóvel situado em zona beneficiada com, pelo menos,",
+  "alternativas": [
+   "um dos melhoramentos listados.",
+   "três dos melhoramentos listados.",
+   "dois dos melhoramentos listados.",
+   "quatro dos melhoramentos listados.",
+   "todos os melhoramentos listados."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 13 lista cinco melhoramentos, como água, esgoto e iluminação, e exige pelo menos dois.",
+  "trecho": "zona beneficiada com pelo menos dois melhoramentos indicados nos incisos abaixo"
+ },
+ {
+  "id": "tributario-004",
+  "lei": "tributario",
+  "artigo": "14",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o IPTU trata como solo sem edificação o imóvel que contenha",
+  "alternativas": [
+   "casa pronta e desocupada.",
+   "galpão pronto e sem inquilino.",
+   "loja fechada e posta à venda.",
+   "construção paralisada.",
+   "prédio de escritórios vazio."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 14, II, equipara ao terreno sem edificação a construção em andamento ou paralisada. O imóvel pronto, mesmo vazio, é prédio, porque a edificação pode ser utilizada (parágrafo único).",
+  "trecho": "construção em andamento ou paralisada"
+ },
+ {
+  "id": "tributario-005",
+  "lei": "tributario",
+  "artigo": "26",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a alíquota do IPTU para imóvel com edificação concluída, não destinado à indústria, é de",
+  "alternativas": [
+   "0,50%.",
+   "0,30%.",
+   "1%.",
+   "1,5%.",
+   "2%."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 26, I. A alíquota de 0,50% é a do imóvel edificado destinado à indústria.",
+  "trecho": "0,30% (zero vírgula trinta por cento) tratando-se de imóveis com edificação, exceto os destinados à indústria"
+ },
+ {
+  "id": "tributario-006",
+  "lei": "tributario",
+  "artigo": "26",
+  "assunto": "IPTU",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente do Código Tributário de Santa Luzia, ressalvado o imóvel vago contíguo a residência, a alíquota do IPTU para obras desabitadas ou lotes desabitados em que não haja edificações é de",
+  "alternativas": [
+   "0,30%.",
+   "0,50%.",
+   "2%.",
+   "1%.",
+   "3%."
+  ],
+  "correta": "C",
+  "explicacao": "É o art. 26, V, na redação da LC 4.012/2018. Atenção a textos antigos: a Lei 3.365/2013 tinha baixado para 1% a alíquota dos lotes vagos, e a Lei 3.855/2017 voltou aos 2%. O 1% de hoje vale para edificação em construção e para imóvel vago contíguo a residência.",
+  "trecho": "2% (dois por cento) em se tratando de obras desabitadas ou lotes desabitados em que não haja edificações"
+ },
+ {
+  "id": "tributario-007",
+  "lei": "tributario",
+  "artigo": "33",
+  "assunto": "IPTU",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, se o imóvel for desapropriado, o IPTU devido até a data do decreto expropriatório fica a cargo",
+  "alternativas": [
+   "do expropriante, sem nenhum reflexo no valor da indenização.",
+   "do expropriado, proibido o abatimento no valor da indenização.",
+   "do expropriante, com acréscimo dos débitos na indenização.",
+   "do expropriado, com abatimento dos débitos na indenização.",
+   "do Município, com perdão dos débitos que ainda existirem."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 33, § 11: o dono responde pelo imposto até o decreto, e a dívida é descontada da indenização.",
+  "trecho": "o IPTU devido até a data do decreto expropriatório, ficará a cargo do expropriado sendo que, havendo débitos de IPTU, deverá ser feito o abatimento no valor da indenização"
+ },
+ {
+  "id": "tributario-008",
+  "lei": "tributario",
+  "artigo": "40",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, quem paga o IPTU do exercício em cota única, até o vencimento, tem direito a desconto de",
+  "alternativas": [
+   "até 5%, conforme o regulamento.",
+   "até 15%, conforme o regulamento.",
+   "até 10%, conforme o regulamento.",
+   "até 20%, conforme o regulamento.",
+   "até 25%, conforme o regulamento."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 40, parágrafo único, fixa o teto de 15%. O percentual de cada ano depende do regulamento.",
+  "trecho": "terá direito ao desconto de até 15% (Quinze por cento), conforme dispuser o regulamento"
+ },
+ {
+  "id": "tributario-009",
+  "lei": "tributario",
+  "artigo": "41",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o imóvel de particular alugado para a Administração Pública Municipal de Santa Luzia fica, quanto ao IPTU,",
+  "alternativas": [
+   "isento enquanto durar a locação.",
+   "isento só no primeiro ano da locação.",
+   "sujeito à metade do imposto devido.",
+   "isento por cinco anos, sem renovação.",
+   "sujeito ao imposto, como os demais."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 41, VI: a isenção acompanha o contrato de locação.",
+  "trecho": "pertencente a particular, quando locados pela Administração Pública Municipal de Santa Luzia, enquanto perdurar o contrato de locação"
+ },
+ {
+  "id": "tributario-010",
+  "lei": "tributario",
+  "artigo": "44",
+  "assunto": "IPTU",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a isenção de 50% do IPTU para aposentados e pensionistas exige, ao mesmo tempo, um único imóvel, de uso só residencial, e renda bruta familiar de até",
+  "alternativas": [
+   "um salário e meio.",
+   "dois salários mínimos.",
+   "três salários mínimos.",
+   "um salário mínimo.",
+   "cinco salários mínimos."
+  ],
+  "correta": "D",
+  "explicacao": "Os requisitos do art. 44 são cumulativos: renda bruta familiar de até um salário mínimo e um único imóvel, só residencial.",
+  "trecho": "renda bruta familiar até 01(um) salário mínimo"
+ },
+ {
+  "id": "tributario-011",
+  "lei": "tributario",
+  "artigo": "62",
+  "assunto": "ISSQN",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente do Código Tributário de Santa Luzia, se for concedido benefício de ISSQN que resulte em carga menor que a da alíquota mínima, fora das exceções legais, o imposto será devido no local",
+  "alternativas": [
+   "do estabelecimento do prestador do serviço.",
+   "do estabelecimento do tomador ou intermediário.",
+   "da assinatura do contrato de prestação.",
+   "da sede do Município que deu o benefício.",
+   "do pagamento do preço pelo serviço prestado."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 62, § 2º, incluído em 2017, desloca o imposto para o tomador ou intermediário. As exceções são os subitens 7.02, 7.05 e 16.01.",
+  "trecho": "o imposto será devido no local do estabelecimento do tomador ou intermediário do serviço"
+ },
+ {
+  "id": "tributario-012",
+  "lei": "tributario",
+  "artigo": "63",
+  "assunto": "ISSQN",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, no caso de profissional autônomo já inscrito, o fato gerador do ISSQN ocorre",
+  "alternativas": [
+   "na data de emissão de cada nota fiscal.",
+   "no último dia do mês em que prestou o serviço.",
+   "na data em que recebeu o preço do serviço.",
+   "no dia da renovação de sua inscrição.",
+   "em 1º de janeiro de cada exercício civil."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 63, I. Para quem se inscreve no meio do ano, vale a data do início da atividade.",
+  "trecho": "em 1º de janeiro de cada exercício civil, para os contribuintes já inscritos"
+ },
+ {
+  "id": "tributario-013",
+  "lei": "tributario",
+  "artigo": "66",
+  "assunto": "ISSQN",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o serviço desenvolvido no Brasil, cujo resultado também se verifica no Brasil, mas pago por residente no exterior,",
+  "alternativas": [
+   "é exportação de serviço e fica fora do ISSQN.",
+   "é exportação de serviço, com alíquota reduzida à metade.",
+   "fica isento do ISSQN, desde que o pagamento seja comprovado.",
+   "tem o ISSQN suspenso até a entrada do pagamento no país.",
+   "não é tratado como exportação para afastar o ISSQN."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 66 deixa as exportações fora do ISSQN, mas o parágrafo único afasta essa regra quando o resultado ocorre no Brasil.",
+  "trecho": "Não se enquadram no disposto no inciso I deste artigo os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior"
+ },
+ {
+  "id": "tributario-014",
+  "lei": "tributario",
+  "artigo": "67",
+  "assunto": "ISSQN",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, como regra geral, o ISSQN é devido no local",
+  "alternativas": [
+   "do estabelecimento tomador.",
+   "do estabelecimento prestador.",
+   "da assinatura do contrato.",
+   "do pagamento do serviço.",
+   "da emissão da nota fiscal."
+  ],
+  "correta": "B",
+  "explicacao": "É a regra do art. 67. Sem estabelecimento, vale o domicílio do prestador. Os incisos trazem as exceções.",
+  "trecho": "o imposto devido no local do estabelecimento prestador ou, na falta do estabelecimento, no local do domicílio do prestador"
+ },
+ {
+  "id": "tributario-015",
+  "lei": "tributario",
+  "artigo": "67",
+  "assunto": "ISSQN",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente do Código Tributário de Santa Luzia, nos serviços de construção civil do subitem 7.02 da lista, o ISSQN é devido no local",
+  "alternativas": [
+   "do estabelecimento prestador.",
+   "do domicílio do dono da obra.",
+   "da execução da obra.",
+   "da compra dos materiais.",
+   "da assinatura do contrato."
+  ],
+  "correta": "C",
+  "explicacao": "É o art. 67, III, uma das exceções à regra do estabelecimento prestador.",
+  "trecho": "da execução da obra, no caso dos serviços descritos no subitem 7.02 e 7.19 da lista de serviços"
+ },
+ {
+  "id": "tributario-016",
+  "lei": "tributario",
+  "artigo": "72",
+  "assunto": "ISSQN",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a pessoa jurídica imune que deixa de reter o ISSQN na fonte, quando obrigada, sofre penalidade de",
+  "alternativas": [
+   "20% do imposto, com mínimo de R$ 100,00.",
+   "10% do imposto, com mínimo de R$ 100,00.",
+   "20% do imposto, com mínimo de R$ 500,00.",
+   "30% do imposto, com mínimo de R$ 200,00.",
+   "50% do imposto, com mínimo de R$ 100,00."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 72, parágrafo único. A imunidade não dispensa a entidade de reter o imposto do prestador.",
+  "trecho": "penalidade acessória de 20% (vinte por cento) sobre o valor total do imposto, observada a imposição mínima de R$100,00 (cem reais)"
+ },
+ {
+  "id": "tributario-017",
+  "lei": "tributario",
+  "artigo": "119",
+  "assunto": "ITBI",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, para o ITBI, a compra e venda ou a locação de imóveis é atividade preponderante da empresa quando dela vem mais de",
+  "alternativas": [
+   "50% da receita operacional.",
+   "30% da receita operacional.",
+   "40% da receita operacional.",
+   "60% da receita operacional.",
+   "75% da receita operacional."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 119, § 2º. Pelo texto municipal, a preponderância afasta a não incidência. Atenção: em 19/10/2026 o STF decidiu (Tema 1348) que a imunidade na integralização de capital não depende da atividade da empresa; a restrição fica para casos como fusão, incorporação, cisão e extinção.",
+  "trecho": "quando mais de 50% (cinqüenta por cento) da receita operacional da pessoa jurídica adquirente"
+ },
+ {
+  "id": "tributario-018",
+  "lei": "tributario",
+  "artigo": "119",
+  "assunto": "ITBI",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, se a empresa iniciar as atividades depois de adquirir o imóvel, a atividade preponderante, para o ITBI, será apurada",
+  "alternativas": [
+   "no primeiro ano seguinte à aquisição.",
+   "nos dois primeiros anos seguintes à aquisição.",
+   "nos quatro primeiros anos seguintes à aquisição.",
+   "nos três primeiros anos seguintes à aquisição.",
+   "nos cinco primeiros anos seguintes à aquisição."
+  ],
+  "correta": "D",
+  "explicacao": "É o art. 119, § 3º. A mesma regra vale para quem começou menos de dois anos antes. Nos demais casos, contam os dois anos anteriores e os dois seguintes. Para a integralização de capital, o STF afastou essa exigência (Tema 1348, 19/10/2026).",
+  "trecho": "levando em conta os 3 (três) primeiros anos seguintes à data da aquisição"
+ },
+ {
+  "id": "tributario-019",
+  "lei": "tributario",
+  "artigo": "120",
+  "assunto": "ITBI",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a alíquota do ITBI é de",
+  "alternativas": [
+   "0,5%.",
+   "2%.",
+   "1%.",
+   "3%.",
+   "4%."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 120 fixa alíquota única de 2%.",
+  "trecho": "é 2% (dois por cento)"
+ },
+ {
+  "id": "tributario-020",
+  "lei": "tributario",
+  "artigo": "123",
+  "assunto": "ITBI",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, na transmissão de usufruto, mesmo vitalício, a base de cálculo do ITBI é o rendimento presumido do bem, limitado a um período de",
+  "alternativas": [
+   "dois anos.",
+   "três anos.",
+   "dez anos.",
+   "cinco anos.",
+   "vinte anos."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 123, que também vale para uso, habitação e renda constituída sobre imóvel.",
+  "trecho": "limitada, porém a um período de 05 (cinco) anos"
+ },
+ {
+  "id": "tributario-021",
+  "lei": "tributario",
+  "artigo": "133",
+  "assunto": "ITBI",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, na transmissão de imóvel por sentença judicial, o ITBI deve ser pago em até",
+  "alternativas": [
+   "15 dias do trânsito em julgado da decisão.",
+   "60 dias do trânsito em julgado da decisão.",
+   "30 dias do trânsito em julgado da decisão.",
+   "30 dias da publicação da sentença no diário.",
+   "60 dias do registro da carta no cartório."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 133, IV. O prazo de 60 dias vale para instrumento lavrado em outro país (inciso VII).",
+  "trecho": "na transmissão em virtude de qualquer sentença judicial dentro de 30 (trinta) dias do trânsito em julgado da decisão"
+ },
+ {
+  "id": "tributario-022",
+  "lei": "tributario",
+  "artigo": "137",
+  "assunto": "ITBI",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, os oficiais de registro de imóveis devem enviar ao fisco a relação das transmissões registradas sem pagamento do ITBI até o",
+  "alternativas": [
+   "dia 5 do mês seguinte.",
+   "dia 10 do mês seguinte.",
+   "dia 20 do mês seguinte.",
+   "dia 15 do mês seguinte.",
+   "último dia do mês seguinte."
+  ],
+  "correta": "C",
+  "explicacao": "É a obrigação do art. 137, ligada aos casos de não incidência, imunidade e isenção.",
+  "trecho": "até o dia 20 (vinte) do mês seguinte, à repartição fiscal fazendária"
+ },
+ {
+  "id": "tributario-023",
+  "lei": "tributario",
+  "artigo": "144",
+  "assunto": "Taxas e contribuição de melhoria",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, para a cobrança de taxas, serviços divisíveis são os que",
+  "alternativas": [
+   "podem ser destacados em unidades autônomas de intervenção.",
+   "o contribuinte usufrui efetivamente, a qualquer título.",
+   "são de uso compulsório e estão à disposição de todos.",
+   "cada usuário pode utilizar separadamente.",
+   "o Município pode transferir a uma concessionária."
+  ],
+  "correta": "D",
+  "explicacao": "É a definição do art. 144, III. O serviço que se destaca em unidades autônomas é o específico (inciso II).",
+  "trecho": "quando suscetíveis de utilização, separadamente, por parte de cada um dos seus usuários"
+ },
+ {
+  "id": "tributario-024",
+  "lei": "tributario",
+  "artigo": "245",
+  "assunto": "Taxas e contribuição de melhoria",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, os limites total e individual da contribuição de melhoria são, nessa ordem,",
+  "alternativas": [
+   "a despesa realizada e a valorização de cada imóvel.",
+   "a valorização da área e a despesa por imóvel.",
+   "o orçamento da obra e o valor venal de cada imóvel.",
+   "a despesa prevista e a testada de cada imóvel.",
+   "a valorização total e o valor do IPTU de cada imóvel."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 245: a soma cobrada não passa do custo da obra, e cada dono não paga mais do que seu imóvel valorizou.",
+  "trecho": "tendo como limite total a despesa realizada e como limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado"
+ },
+ {
+  "id": "tributario-025",
+  "lei": "tributario",
+  "artigo": "254",
+  "assunto": "Taxas e contribuição de melhoria",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a parcela do custo da obra coberta pela contribuição de melhoria é rateada entre os imóveis beneficiados na proporção de",
+  "alternativas": [
+   "seus valores venais.",
+   "suas áreas totais.",
+   "suas áreas construídas.",
+   "suas distâncias da obra.",
+   "suas testadas."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 254 adota a testada, que é a frente do imóvel para a via. Atenção: o art. 251 admite outros elementos na base de cálculo, e o CTN, art. 82, § 1º, fala em fatores individuais de valorização.",
+  "trecho": "será rateada entre os imóveis beneficiados, na proporção de suas testadas"
+ },
+ {
+  "id": "tributario-026",
+  "lei": "tributario",
+  "artigo": "268",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a exigência de depósito ou fiança para aceitar defesa ou recurso em processo tributário é",
+  "alternativas": [
+   "permitida, mas só no recurso.",
+   "permitida, até 30% do débito.",
+   "vedada, mas só na defesa.",
+   "vedada, na defesa e no recurso.",
+   "permitida, se houver dolo."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 268 proíbe depósito, fiança, caução, aval ou qualquer ônus como condição para defesa ou recurso.",
+  "trecho": "É vedada a cobrança de depósito, fiança, caução, aval ou qualquer ônus como condição para aceitação de defesa ou recurso"
+ },
+ {
+  "id": "tributario-027",
+  "lei": "tributario",
+  "artigo": "274",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o crédito tributário prefere a qualquer outro, ressalvados os créditos decorrentes",
+  "alternativas": [
+   "de garantia hipotecária.",
+   "de contratos administrativos.",
+   "de honorários periciais.",
+   "de títulos executivos judiciais.",
+   "da legislação do trabalho."
+  ],
+  "correta": "E",
+  "explicacao": "É a ressalva expressa do art. 274. O CTN, art. 186, ressalva também os créditos de acidente do trabalho e tem regras próprias para a falência.",
+  "trecho": "ressalvados os créditos decorrentes da legislação do trabalho"
+ },
+ {
+  "id": "tributario-028",
+  "lei": "tributario",
+  "artigo": "277",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, no lançamento por homologação, sem manifestação da Fazenda e sem dolo, fraude ou simulação, o lançamento é tido por homologado em",
+  "alternativas": [
+   "três anos do fato gerador.",
+   "cinco anos do fato gerador.",
+   "cinco anos do pagamento.",
+   "dois anos do pagamento.",
+   "cinco anos do exercício seguinte."
+  ],
+  "correta": "B",
+  "explicacao": "É a homologação tácita do art. 277, § 2º, com prazo contado da ocorrência do fato gerador.",
+  "trecho": "Decorrido o prazo de cinco anos, a contar da ocorrência do fato gerador"
+ },
+ {
+  "id": "tributario-029",
+  "lei": "tributario",
+  "artigo": "278",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o ISSQN devido por profissionais autônomos é objeto de lançamento",
+  "alternativas": [
+   "por homologação.",
+   "por declaração.",
+   "direto ou de ofício.",
+   "por arbitramento.",
+   "por estimativa."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 278, I, “c”. O ISSQN por homologação é o dos contribuintes obrigados a emitir nota e escriturar livros.",
+  "trecho": "O Imposto Sobre Serviços de Qualquer Natureza - ISSQN, devido por profissionais autônomos, liberais ou por sociedades de profissionais"
+ },
+ {
+  "id": "tributario-030",
+  "lei": "tributario",
+  "artigo": "284",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, constatada a falta de pagamento de tributo, será expedida notificação preliminar para regularização no prazo de",
+  "alternativas": [
+   "15 dias, prorrogável por igual período.",
+   "5 dias, prorrogável por igual período.",
+   "10 dias, sem possibilidade de prorrogação.",
+   "15 dias, sem possibilidade de prorrogação.",
+   "30 dias, prorrogável por igual período."
+  ],
+  "correta": "A",
+  "explicacao": "O prazo está no art. 284, e a prorrogação, a critério da autoridade, no parágrafo único.",
+  "trecho": "no prazo de 15(quinze) dias, regularize a situação"
+ },
+ {
+  "id": "tributario-031",
+  "lei": "tributario",
+  "artigo": "288",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a prescrição da ação de cobrança do crédito tributário é interrompida",
+  "alternativas": [
+   "pela inscrição do débito na dívida ativa do Município.",
+   "pela publicação do edital de lançamento na imprensa oficial.",
+   "pelo pedido de certidão negativa apresentado pelo contribuinte.",
+   "pelo despacho do juiz que ordena a citação na execução fiscal.",
+   "pela impugnação do auto de infração na primeira instância."
+  ],
+  "correta": "D",
+  "explicacao": "É o art. 288, parágrafo único, I. Também interrompem o protesto judicial, o ato judicial que constitua em mora e o reconhecimento da dívida.",
+  "trecho": "pelo despacho do Juiz que determinar a citação do devedor nas ações de execução fiscal"
+ },
+ {
+  "id": "tributario-032",
+  "lei": "tributario",
+  "artigo": "295",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente do Código Tributário de Santa Luzia, o Prefeito pode conceder parcelamento de créditos tributários mediante",
+  "alternativas": [
+   "parecer da Junta de Recursos Fiscais.",
+   "autorização da Câmara Municipal.",
+   "homologação do Tribunal de Contas.",
+   "portaria do Secretário de Finanças.",
+   "acordo homologado pelo juiz."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 295 mudou em 2011: antes, bastava o critério da Administração; hoje, exige autorização da Câmara, por projeto de lei.",
+  "trecho": "mediante autorização da Câmara Municipal, através de Projeto de Lei, autorizado a conceder parcelamento de créditos tributários"
+ },
+ {
+  "id": "tributario-033",
+  "lei": "tributario",
+  "artigo": "297",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente do Código Tributário de Santa Luzia, o parcelamento com redução de encargos, concedido excepcionalmente, tem como limites de redução",
+  "alternativas": [
+   "50% dos juros e 30% das multas.",
+   "30% dos juros e 30% das multas.",
+   "50% dos juros e 50% das multas.",
+   "30% dos juros e 50% das multas.",
+   "50% dos juros e 90% das multas."
+  ],
+  "correta": "D",
+  "explicacao": "São os limites do art. 297, na redação de 2011, que substituiu a tabela antiga de descontos por número de parcelas.",
+  "trecho": "I - 30% (trinta por cento) para juros; II - 50% (cinqüenta por cento) para multas de qualquer natureza"
+ },
+ {
+  "id": "tributario-034",
+  "lei": "tributario",
+  "artigo": "298",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, suspende a exigibilidade do crédito tributário",
+  "alternativas": [
+   "a remissão.",
+   "a anistia.",
+   "o parcelamento.",
+   "a compensação.",
+   "a decadência."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 298, VI. Remissão, compensação e decadência extinguem o crédito; a anistia exclui.",
+  "trecho": "VI - o parcelamento"
+ },
+ {
+  "id": "tributario-035",
+  "lei": "tributario",
+  "artigo": "299",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, é causa de extinção do crédito tributário",
+  "alternativas": [
+   "a moratória.",
+   "a transação.",
+   "a isenção.",
+   "a anistia.",
+   "a liminar em mandado de segurança."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 299, III. Moratória e liminar suspendem a exigibilidade; isenção e anistia excluem o crédito.",
+  "trecho": "III - a transação"
+ },
+ {
+  "id": "tributario-036",
+  "lei": "tributario",
+  "artigo": "365",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a autoridade fazendária pode recusar o domicílio tributário eleito pelo sujeito passivo quando ele",
+  "alternativas": [
+   "for diferente do local da sede da empresa.",
+   "não constar do cadastro imobiliário.",
+   "dificultar a arrecadação ou a fiscalização.",
+   "coincidir com a residência de um dos sócios.",
+   "tiver sido alterado no mesmo exercício."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 365 permite a recusa quando o domicílio eleito impossibilita ou dificulta a arrecadação ou a fiscalização do tributo. Se o contribuinte não eleger domicílio, valem as regras do art. 363, como a residência da pessoa física e a sede da empresa.",
+  "trecho": "A autoridade fazendária pode recusar o domicílio tributário eleito pelo sujeito passivo, quando impossibilite ou dificulte a arrecadação ou a fiscalização do tributo."
+ },
+ {
+  "id": "tributario-037",
+  "lei": "tributario",
+  "artigo": "302",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a competência para autorizar a compensação é",
+  "alternativas": [
+   "do Prefeito, que não pode delegá-la a nenhuma autoridade.",
+   "do Secretário de Finanças, que pode delegá-la aos fiscais.",
+   "do Prefeito, que pode delegá-la ao Secretário de Finanças.",
+   "da Junta de Recursos Fiscais, que decide por maioria.",
+   "da Câmara Municipal, que decide em cada pedido apresentado."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 302 dá a competência ao Prefeito e permite delegá-la ao Secretário Municipal de Finanças. A regra é a mesma para a transação (art. 314).",
+  "trecho": "É competente para autorizar a compensação o Prefeito Municipal, que poderá delegar essa competência ao Secretário Municipal de Finanças"
+ },
+ {
+  "id": "tributario-038",
+  "lei": "tributario",
+  "artigo": "307",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a compensação com contribuinte cujo crédito está em ação judicial sem sentença transitada em julgado é",
+  "alternativas": [
+   "permitida, com caução.",
+   "permitida, até metade do débito.",
+   "permitida, com aval da Câmara.",
+   "obrigatória, se ele a pedir.",
+   "vedada."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 307 exige crédito líquido, certo e exigível, e o parágrafo único proíbe esse caso.",
+  "trecho": "É vedada compensação com contribuintes credores que possuam créditos ajuizados sem sentença transitada em julgado"
+ },
+ {
+  "id": "tributario-039",
+  "lei": "tributario",
+  "artigo": "319",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, na dação em pagamento, se o imóvel for avaliado acima do valor devido, o Município",
+  "alternativas": [
+   "não pode devolver a diferença.",
+   "devolve a diferença em até 30 dias.",
+   "devolve a diferença por precatório.",
+   "converte a diferença em crédito futuro.",
+   "deve recusar o imóvel oferecido."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 319 veda a devolução. No caso contrário, se o bem valer menos, o contribuinte paga a diferença.",
+  "trecho": "É vedado ao Município devolver qualquer diferença quando a avaliação do imóvel for superior ao valor devido pelo contribuinte"
+ },
+ {
+  "id": "tributario-040",
+  "lei": "tributario",
+  "artigo": "326",
+  "assunto": "Crédito tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a anistia alcança as infrações cometidas",
+  "alternativas": [
+   "depois da vigência da lei que a concede.",
+   "antes da vigência da lei que a concede.",
+   "até o pagamento integral do tributo devido.",
+   "a qualquer tempo, inclusive com dolo.",
+   "no exercício em que a lei for publicada."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 326 limita a anistia às infrações anteriores à lei e exclui crimes, contravenções, conluio, dolo, fraude e simulação.",
+  "trecho": "A anistia abrange exclusivamente as infrações cometidas anteriormente à vigência da Lei que a concede"
+ },
+ {
+  "id": "tributario-041",
+  "lei": "tributario",
+  "artigo": "330",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, se o contribuinte com direito a restituição tiver outros débitos vencidos com a Fazenda, o Município",
+  "alternativas": [
+   "devolve tudo e cobra os débitos à parte.",
+   "compensa e devolve só a diferença.",
+   "nega a restituição até a quitação total.",
+   "devolve metade e retém o restante.",
+   "remete o pedido à decisão judicial."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 330: a compensação é feita e só o saldo, se houver, é devolvido.",
+  "trecho": "será feita a compensação e devolvido somente a diferença, se houver"
+ },
+ {
+  "id": "tributario-042",
+  "lei": "tributario",
+  "artigo": "340",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, se o contribuinte só tem débito com a exigibilidade suspensa, a certidão cabível é a",
+  "alternativas": [
+   "negativa de débito, sem ressalvas.",
+   "positiva de débito, com ressalvas.",
+   "positiva com efeitos de negativa.",
+   "negativa com efeitos de positiva.",
+   "positiva de débito, sem efeitos."
+  ],
+  "correta": "C",
+  "explicacao": "É a CPEN, do art. 340, § 2º. O débito suspenso precisa constar no corpo da certidão.",
+  "trecho": "entretanto ressalva que existe débito com a exigibilidade suspensa, o que deverá constar do corpo da certidão"
+ },
+ {
+  "id": "tributario-043",
+  "lei": "tributario",
+  "artigo": "372",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a inscrição do imóvel no Cadastro Imobiliário deve ser feita, a contar da escritura definitiva ou da promessa de compra e venda, em",
+  "alternativas": [
+   "15 dias.",
+   "30 dias.",
+   "90 dias.",
+   "120 dias.",
+   "60 dias."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 372. Passado o prazo, a inscrição pode ser feita de ofício.",
+  "trecho": "deverá ser efetuada no prazo de 60 (sessenta) dias, contados da data da escritura definitiva ou da promessa de compra e venda do imóvel"
+ },
+ {
+  "id": "tributario-044",
+  "lei": "tributario",
+  "artigo": "419",
+  "assunto": "Infrações e multas",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, na primeira reincidência, a infração tributária é punida com",
+  "alternativas": [
+   "o triplo da penalidade.",
+   "a penalidade mais 30%.",
+   "a penalidade mais 50%.",
+   "a mesma penalidade.",
+   "o dobro da penalidade."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 419. O acréscimo de 30% sobre a multa anterior vale para cada reincidência seguinte.",
+  "trecho": "Na reincidência, a infração será punida com o dobro da penalidade"
+ },
+ {
+  "id": "tributario-045",
+  "lei": "tributario",
+  "artigo": "421",
+  "assunto": "Infrações e multas",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, várias faltas cometidas na emissão de um mesmo documento são tratadas como",
+  "alternativas": [
+   "infrações distintas, com penalidades somadas.",
+   "uma única infração, com a penalidade mais leve.",
+   "infrações distintas, com a metade de cada penalidade.",
+   "uma única infração, com a penalidade em dobro.",
+   "uma única infração, com a penalidade mais grave."
+  ],
+  "correta": "E",
+  "explicacao": "É a exceção do art. 421, parágrafo único. Fora dela, as penas se somam, uma para cada infração.",
+  "trecho": "serão consideradas uma única infração, sujeita à penalidade mais grave, dentre as previstas para elas"
+ },
+ {
+  "id": "tributario-046",
+  "lei": "tributario",
+  "artigo": "423",
+  "assunto": "Infrações e multas",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, não havendo regra específica, quem paga espontaneamente o tributo oito dias após o vencimento fica sujeito a multa moratória de",
+  "alternativas": [
+   "2% do valor devido.",
+   "5% do valor devido.",
+   "10% do valor devido.",
+   "20% do valor devido.",
+   "30% do valor devido."
+  ],
+  "correta": "B",
+  "explicacao": "Pelo art. 423, parágrafo único, I: 5% até 10 dias, 10% até 30 dias e 20% depois disso. Atenção: para o STF, a multa moratória não pode passar de 20% do débito (Tema 816).",
+  "trecho": "5% (cinco por cento) do valor devido, quando o pagamento for efetuado até 10 (dez) dias após o vencimento"
+ },
+ {
+  "id": "tributario-047",
+  "lei": "tributario",
+  "artigo": "440",
+  "assunto": "Infrações e multas",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a denúncia espontânea do crédito tributário constitui",
+  "alternativas": [
+   "pedido de parcelamento da dívida.",
+   "confissão que admite retratação.",
+   "confissão irretratável de dívida.",
+   "impugnação parcial do lançamento.",
+   "consulta sobre o valor da dívida."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 440. Ela deixa de ser espontânea se apresentada após o início de procedimento ou fiscalização ligados à infração.",
+  "trecho": "A denúncia espontânea do crédito tributário constitui confissão irretratável de dívida"
+ },
+ {
+  "id": "tributario-048",
+  "lei": "tributario",
+  "artigo": "441",
+  "assunto": "Infrações e multas",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, havendo denúncia espontânea, a expedição da guia impede o início de ação fiscal sobre a infração denunciada durante",
+  "alternativas": [
+   "12 horas.",
+   "48 horas.",
+   "24 horas.",
+   "72 horas.",
+   "5 dias."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 441 dá 24 horas, contadas da expedição da guia, e só quanto à infração denunciada. Se não houver recolhimento, parcelamento nem recurso, a denúncia fica sem efeito (art. 442, § 1º).",
+  "trecho": "a expedição da guia impede, durante 24 horas, o início de ação fiscal"
+ },
+ {
+  "id": "tributario-049",
+  "lei": "tributario",
+  "artigo": "459",
+  "assunto": "Dívida ativa",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, os créditos não pagos no vencimento são inscritos em dívida ativa a partir do primeiro dia útil",
+  "alternativas": [
+   "do exercício seguinte ao do lançamento.",
+   "do mês seguinte ao do vencimento.",
+   "do trimestre seguinte ao do vencimento.",
+   "do exercício seguinte ao da defesa.",
+   "do segundo exercício após o lançamento."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 459 toma como referência o exercício do lançamento, e não o mês do vencimento. Assim, crédito lançado em 2026 e não pago no vencimento é inscrito a partir do primeiro dia útil de 2027.",
+  "trecho": "a partir do primeiro dia útil do exercício seguinte aquele em que tiver ocorrido o lançamento"
+ },
+ {
+  "id": "tributario-050",
+  "lei": "tributario",
+  "artigo": "464",
+  "assunto": "Dívida ativa",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a nulidade da inscrição em dívida ativa por falta de requisito do termo pode ser sanada, com a troca da certidão, até",
+  "alternativas": [
+   "a decisão judicial de primeira instância.",
+   "a decisão judicial de segunda instância.",
+   "a citação do devedor na execução fiscal.",
+   "a penhora dos bens do devedor.",
+   "o trânsito em julgado da execução fiscal."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 464. O prazo de defesa é devolvido ao devedor, mas só quanto à parte modificada.",
+  "trecho": "podendo a nulidade ser sanada até a decisão judicial de primeira instância, mediante substituição da certidão nula"
+ },
+ {
+  "id": "tributario-051",
+  "lei": "tributario",
+  "artigo": "467",
+  "assunto": "Dívida ativa",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a cobrança judicial da dívida ativa",
+  "alternativas": [
+   "pode começar mesmo sem cobrança amigável.",
+   "só pode começar após a cobrança amigável.",
+   "depende de autorização da Câmara Municipal.",
+   "depende de decisão da Junta de Recursos Fiscais.",
+   "só pode começar um ano após a inscrição."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 467, parágrafo único, diz que as vias amigável e judicial são independentes. Atenção: para o STF (Tema 1184), a execução fiscal depende de tentativa de conciliação ou solução administrativa e, em regra, de protesto do título. Responda pelo Código só quando o enunciado o citar.",
+  "trecho": "podendo o Fisco providenciar imediatamente a cobrança judicial da dívida, mesmo que não tenha dado início ao procedimento amigável"
+ },
+ {
+  "id": "tributario-052",
+  "lei": "tributario",
+  "artigo": "475",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, no processo tributário administrativo, a declaração de inconstitucionalidade de lei ou decreto",
+  "alternativas": [
+   "cabe só à segunda instância.",
+   "não cabe aos órgãos julgadores.",
+   "cabe às duas instâncias.",
+   "cabe só quanto aos decretos.",
+   "cabe só à primeira instância."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 475 retira essa competência dos órgãos julgadores, sem distinguir a instância nem separar lei de decreto.",
+  "trecho": "Não se inclui na competência dos órgãos julgadores a declaração de inconstitucionalidade de Lei ou Decreto"
+ },
+ {
+  "id": "tributario-053",
+  "lei": "tributario",
+  "artigo": "481",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o prazo do sujeito passivo para apresentar reclamação ou defesa contra a exigência fiscal é de",
+  "alternativas": [
+   "30 dias.",
+   "10 dias.",
+   "15 dias.",
+   "20 dias.",
+   "60 dias."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 481. Não confunda com os 15 dias da notificação preliminar (art. 284).",
+  "trecho": "apresentar reclamação ou defesa contra a exigência fiscal, no prazo de 30 (trinta) dias"
+ },
+ {
+  "id": "tributario-054",
+  "lei": "tributario",
+  "artigo": "483",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, na reclamação ou defesa, o sujeito passivo pode arrolar testemunhas, até o máximo de",
+  "alternativas": [
+   "três.",
+   "duas.",
+   "cinco.",
+   "oito.",
+   "dez."
+  ],
+  "correta": "A",
+  "explicacao": "O limite está no fim do art. 483.",
+  "trecho": "arrolará testemunhas, até o máximo três"
+ },
+ {
+  "id": "tributario-055",
+  "lei": "tributario",
+  "artigo": "491",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, o julgamento do processo tributário administrativo compete, em primeira e segunda instâncias, respectivamente,",
+  "alternativas": [
+   "à Junta de Recursos Fiscais e ao Secretário Municipal de Finanças.",
+   "ao Secretário Municipal de Finanças e ao Prefeito Municipal de Santa Luzia.",
+   "à Chefia imediata da Fiscalização Tributária e à Procuradoria-Geral do Município.",
+   "à Chefia imediata da Fiscalização Tributária e à Junta de Recursos Fiscais.",
+   "ao fiscal que lavrou o auto de infração e à Junta de Recursos Fiscais."
+  ],
+  "correta": "D",
+  "explicacao": "É a divisão do art. 491, I e II. O Secretário Municipal de Finanças não julga o processo: ele recebe as consultas (art. 503).",
+  "trecho": "I - em primeira instância: Chefia imediata da Fiscalização Tributária; e II - em segunda instância: Junta de Recursos Fiscais"
+ },
+ {
+  "id": "tributario-056",
+  "lei": "tributario",
+  "artigo": "498",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, se a decisão de primeira instância não sair no prazo legal, nem houver conversão em diligência, a parte pode",
+  "alternativas": [
+   "considerar aceita a defesa, com extinção do crédito.",
+   "pedir a troca do julgador, com novo prazo de decisão.",
+   "exigir a devolução do que pagou, com correção.",
+   "interpor recurso voluntário, como se tivesse perdido.",
+   "repetir a defesa, com direito a novas testemunhas."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 498, § 2º, permite recorrer como se o auto fosse procedente. Com o recurso, cessa a jurisdição da primeira instância.",
+  "trecho": "poderá a parte interpor recurso voluntário, como se fora julgado procedente o auto de infração ou improcedente a impugnação contra o lançamento"
+ },
+ {
+  "id": "tributario-057",
+  "lei": "tributario",
+  "artigo": "499",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, contra a decisão de primeira instância, o sujeito passivo pode interpor recurso voluntário em",
+  "alternativas": [
+   "15 dias, com efeito suspensivo.",
+   "15 dias, sem efeito suspensivo.",
+   "30 dias, sem efeito suspensivo.",
+   "60 dias, com efeito suspensivo.",
+   "30 dias, com efeito suspensivo."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 499. O prazo conta da ciência da decisão, e o recurso pode ser total ou parcial.",
+  "trecho": "com efeito suspensivo, dentro dos trinta dias seguintes à ciência da mesma"
+ },
+ {
+  "id": "tributario-058",
+  "lei": "tributario",
+  "artigo": "500",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a autoridade de primeira instância deve recorrer de ofício sempre que a decisão for",
+  "alternativas": [
+   "contrária ao contribuinte, no todo ou em parte.",
+   "contrária ao Município, mas só se for total.",
+   "tomada sem a produção de prova pericial.",
+   "contrária ao Município, no todo ou em parte.",
+   "proferida depois do prazo legal de julgamento."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 500. Basta que a decisão seja parcialmente contrária ao Município.",
+  "trecho": "recorrerá de ofício sempre que a decisão for contrária, no todo ou em parte, ao Município"
+ },
+ {
+  "id": "tributario-059",
+  "lei": "tributario",
+  "artigo": "504",
+  "assunto": "Processo tributário",
+  "nivel": "Fácil",
+  "enunciado": "Segundo o Código Tributário de Santa Luzia, a consulta sobre a legislação tributária, enquanto não respondida,",
+  "alternativas": [
+   "suspende a cobrança do tributo.",
+   "suspende só a cobrança das multas.",
+   "suspende só a atualização monetária.",
+   "suspende a cobrança por 30 dias.",
+   "não suspende a cobrança do tributo."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 504 nega efeito suspensivo quanto ao tributo, à atualização e às penalidades. Atenção: o CTN, art. 161, § 2º, afasta juros e multa se a consulta for feita dentro do prazo de pagamento.",
+  "trecho": "A formulação da consulta não terá efeito suspensivo da cobrança de tributos e respectivas atualizações e penalidades"
+ },
+ {
+  "id": "tributario-060",
+  "lei": "tributario",
+  "artigo": "33",
+  "assunto": "IPTU",
+  "nivel": "Difícil",
+  "enunciado": "Paulo concluiu em agosto de 2026 a construção de sua casa e mudou-se para ela em setembro, antes da expedição do “habite-se”. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a edificação será considerada no cadastro, para fins de IPTU,",
+  "alternativas": [
+   "a partir de setembro de 2026, em valor proporcional aos meses de uso.",
+   "a partir do exercício seguinte ao da expedição do “habite-se”, e não antes.",
+   "a partir do exercício de 2026, por meio de lançamento complementar.",
+   "a partir do exercício de 2028, por ter sido concluída no segundo semestre.",
+   "a partir do exercício de 2027, ainda que o “habite-se” só seja expedido depois."
+  ],
+  "correta": "E",
+  "explicacao": "Pelo art. 33, § 7º, a alteração vale a partir do exercício seguinte ao da conclusão ou da ocupação, independentemente do “habite-se”. O art. 11, parágrafo único, também aceita a ocupação como marco.",
+  "trecho": "incidirão a partir do exercício seguinte àquele em que as edificações tenham sido concluídas, independentemente da expedição do \"habite-se\"",
+  "apoio": [
+   {
+    "artigo": "11",
+    "trecho": "no primeiro dia do exercício seguinte ao da concessão do habite-se ou de sua ocupação"
+   }
+  ]
+ },
+ {
+  "id": "tributario-061",
+  "lei": "tributario",
+  "artigo": "33",
+  "assunto": "IPTU",
+  "nivel": "Médio",
+  "enunciado": "Joana demoliu sua casa em maio, depois do lançamento do IPTU daquele ano, e pediu que o imóvel passasse a constar do cadastro como terreno. Nos termos do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a alteração, para fins de cobrança do imposto,",
+  "alternativas": [
+   "valerá a partir do mês da demolição.",
+   "valerá a partir do exercício seguinte.",
+   "valerá desde 1º de janeiro do mesmo ano.",
+   "valerá a partir da data do requerimento.",
+   "valerá somente após o segundo exercício."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 33, § 9º, manda aplicar a alteração a partir do exercício seguinte quando a demolição ocorre durante o exercício e após o lançamento.",
+  "trecho": "demolidas durante o exercício fiscal e após o lançamento do Imposto sobre a Propriedade Predial e Territorial Urbana as alterações no cadastro imobiliário, para fins de cobrança desse imposto, incidirão a partir do exercício seguinte"
+ },
+ {
+  "id": "tributario-062",
+  "lei": "tributario",
+  "artigo": "26",
+  "assunto": "IPTU",
+  "nivel": "Difícil",
+  "enunciado": "Carlos obteve, para imóvel com edificação em construção, o benefício da alíquota de 1% do IPTU. Ao final do primeiro prazo, renovou o pedido e conseguiu a prorrogação. Terminada também a prorrogação, a obra ainda não estava concluída. Conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o imóvel",
+  "alternativas": [
+   "passará a ser tributado pela alíquota de 2%.",
+   "continuará na alíquota de 1%, se houver novo pedido de prorrogação.",
+   "continuará na alíquota de 1% até a conclusão da obra.",
+   "passará a ser tributado pela alíquota de 0,30%.",
+   "passará a ser tributado pela alíquota de 0,50%."
+  ],
+  "correta": "A",
+  "explicacao": "O benefício vale por dois exercícios e só admite prorrogação por mais um (art. 26, § 5º). Sem a conclusão da obra nesse prazo, a alíquota sobe para 2% (§ 6º).",
+  "trecho": "Não sendo concluída a construção no prazo previstos no § 5º, o imóvel passará a ser tributado pela alíquota de 2% (dois por cento)",
+  "apoio": [
+   {
+    "artigo": "26",
+    "trecho": "terá validade por 02 (dois) exercícios fiscais a contar da data da concessão, podendo ser prorrogado por mais um exercício fiscal"
+   }
+  ]
+ },
+ {
+  "id": "tributario-063",
+  "lei": "tributario",
+  "artigo": "44",
+  "assunto": "IPTU",
+  "nivel": "Médio",
+  "enunciado": "Rita, aposentada pelo INSS, tem renda bruta familiar de um salário mínimo e é dona de um único imóvel, de uso exclusivamente residencial. No imóvel há duas unidades lançadas: Rita mora em uma e um parente mora na outra. Segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), feito o pedido no prazo, Rita terá direito à isenção de 50% do IPTU",
+  "alternativas": [
+   "para as duas unidades lançadas no imóvel.",
+   "apenas para a unidade de maior valor venal.",
+   "para as duas unidades, reduzida à metade em cada uma.",
+   "apenas para a unidade em que reside.",
+   "apenas se unificar antes as duas unidades no cadastro."
+  ],
+  "correta": "D",
+  "explicacao": "Havendo mais de uma unidade lançada, a isenção alcança só aquela em que o requerente reside; a outra paga o IPTU respectivo (art. 44, parágrafo único).",
+  "trecho": "a isenção será concedida, exclusivamente, para a unidade em que o requerente resida devendo as demais unidades quitar o IPTU respectivo",
+  "apoio": [
+   {
+    "artigo": "43",
+    "trecho": "sejam aposentados ou pensionistas de sistema previdenciário oficial"
+   }
+  ]
+ },
+ {
+  "id": "tributario-064",
+  "lei": "tributario",
+  "artigo": "35",
+  "assunto": "IPTU",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o lançamento do IPTU, de acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- É anual e feito de ofício, com base nos elementos do cadastro imobiliário em 1º de janeiro do ano a que corresponder.\nII- No condomínio cujas unidades são propriedades autônomas, é feito em nome do condomínio.\nIII- No imóvel objeto de compromisso de compra e venda, pode ser feito em nome do promissário comprador, mediante apresentação do contrato.\nIV- No imóvel de massa falida, é feito em nome dela, com a notificação endereçada aos representantes legais.\nV- No imóvel sem dados cadastrais por omissão do contribuinte, só pode ser feito depois que ele regularizar o cadastro.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II, IV e V, apenas.",
+   "I, III e V, apenas.",
+   "III, IV e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A assertiva II erra porque, nas unidades autônomas, o lançamento é individual, em nome de cada proprietário (art. 35, § 1º). A V erra porque, na omissão do contribuinte, o lançamento é feito em qualquer época, com os elementos que o fisco conhecer (art. 33, § 5º). A I está no art. 32; a III, no art. 33, § 10; a IV, no art. 35, § 4º.",
+  "trecho": "o imposto será lançado em nome individual dos respectivos proprietários das unidades",
+  "apoio": [
+   {
+    "artigo": "35",
+    "trecho": "será feito em nome das mesmas, mas a notificação será endereçada aos seus representantes legais"
+   },
+   {
+    "artigo": "32",
+    "trecho": "será anual, efetuado de ofício pela autoridade fazendária"
+   },
+   {
+    "artigo": "33",
+    "trecho": "podendo a Fazenda Municipal, proceder ao lançamento em nome do promissário comprador"
+   },
+   {
+    "artigo": "33",
+    "trecho": "o lançamento será efetuado, em qualquer época, com base nos elementos que a repartição fiscal tiver conhecimento"
+   }
+  ]
+ },
+ {
+  "id": "tributario-065",
+  "lei": "tributario",
+  "artigo": "41",
+  "assunto": "IPTU",
+  "nivel": "Médio",
+  "enunciado": "De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), são isentos do IPTU os imóveis a seguir, EXCETO o",
+  "alternativas": [
+   "de agremiação desportiva licenciada, alugado a terceiro para uso comercial.",
+   "de ex-combatente da Força Expedicionária Brasileira, usado como residência própria.",
+   "de particular, cedido ao Município para uso deste.",
+   "de particular, alugado à Administração Pública Municipal, enquanto durar a locação.",
+   "utilizado na exploração agrícola, com a devida comprovação."
+  ],
+  "correta": "A",
+  "explicacao": "A isenção da agremiação desportiva licenciada exige que o imóvel seja usado efetiva e habitualmente em suas atividades sociais (art. 41, I). As outras hipóteses estão nos incisos III, V, VI e VIII.",
+  "trecho": "pertencentes à agremiação desportiva licenciada, quando utilizado efetiva e habitualmente no exercício de suas atividades sociais"
+ },
+ {
+  "id": "tributario-066",
+  "lei": "tributario",
+  "artigo": "70",
+  "assunto": "ISSQN",
+  "nivel": "Difícil",
+  "enunciado": "Bruno comprou a oficina de Davi e continuou a explorá-la com outro nome. Davi encerrou a atividade de oficina, mas, três meses depois da venda, abriu uma lavanderia. Quanto aos débitos de ISSQN da oficina anteriores à venda, o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010) estabelece que Bruno responde",
+  "alternativas": [
+   "integralmente, porque Davi deixou o ramo de oficina.",
+   "solidariamente com Davi, porque manteve a mesma atividade.",
+   "subsidiariamente com Davi, porque ele abriu outro negócio.",
+   "apenas pelos débitos do último exercício anterior à venda.",
+   "por nenhum débito, porque mudou o nome da oficina."
+  ],
+  "correta": "C",
+  "explicacao": "O adquirente responde de forma subsidiária se o alienante iniciar, em até seis meses da venda, nova atividade no mesmo ou em outro ramo (art. 70, II, “b”). A responsabilidade integral supõe que o alienante cesse a atividade e não abra outra nesse prazo.",
+  "trecho": "subsidiariamente com o alienante, se este prosseguir na atividade ou iniciar dentro de 06 (seis) meses, a contar da data da alienação, nova atividade no mesmo ou em outro ramo"
+ },
+ {
+  "id": "tributario-067",
+  "lei": "tributario",
+  "artigo": "67",
+  "assunto": "ISSQN",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o local em que é devido o ISSQN, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- Na demolição, o imposto é devido no local da demolição.\nII- Na guarda e estacionamento de veículos, o imposto é devido onde o bem estiver guardado ou estacionado.\nIII- No fornecimento de mão de obra (subitem 17.05), o imposto é devido no estabelecimento de quem fornece os trabalhadores.\nIV- Na decoração, na jardinagem e na poda de árvores, o imposto é devido no local da execução do serviço.\nV- Na vigilância de bens e pessoas (subitem 11.02), o imposto é devido no estabelecimento da empresa de vigilância.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e V, apenas.",
+   "I, IV e V, apenas.",
+   "III, IV e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A assertiva III erra porque o imposto é devido no estabelecimento do tomador da mão de obra (art. 67, XVIII). A V erra porque vale o local dos bens ou do domicílio das pessoas vigiadas (art. 67, XIV). A I, a II e a IV estão no art. 67, IV, XIII e VIII.",
+  "trecho": "do estabelecimento do tomador da mão-de-obra ou, na falta de estabelecimento, onde ele estiver domiciliado, no caso dos serviços descritos pelo subitem 17.05",
+  "apoio": [
+   {
+    "artigo": "67",
+    "trecho": "dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02"
+   },
+   {
+    "artigo": "67",
+    "trecho": "IV - da demolição, no caso dos serviços descritos no subitem 7.04"
+   },
+   {
+    "artigo": "67",
+    "trecho": "onde o bem estiver guardado ou estacionado"
+   },
+   {
+    "artigo": "67",
+    "trecho": "da execução da decoração e jardinagem, do corte e poda de árvores"
+   }
+  ]
+ },
+ {
+  "id": "tributario-068",
+  "lei": "tributario",
+  "artigo": "424",
+  "assunto": "Infrações e multas",
+  "nivel": "Difícil",
+  "enunciado": "Um contribuinte pagou espontaneamente, de forma integral e à vista, o IPTU vencido havia 40 dias e a respectiva multa. O imposto, já atualizado, era de R$ 2.000,00. Conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a multa moratória é de",
+  "alternativas": [
+   "R$ 100,00.",
+   "R$ 264,00.",
+   "R$ 200,00.",
+   "R$ 400,00.",
+   "R$ 600,00."
+  ],
+  "correta": "C",
+  "explicacao": "No IPTU, a multa espontânea é de 0,33% por dia, limitada a 10% (art. 424, I). Quarenta dias dariam 13,2%, mas o teto reduz a multa a R$ 200,00. Os 20% do art. 423 só valem quando não há regra específica para o tributo.",
+  "trecho": "0,33% (zero vírgula trinta e três por cento) por dia de atraso até o limite máximo de 10% (dez por cento)",
+  "apoio": [
+   {
+    "artigo": "423",
+    "trecho": "Não havendo regra específica será aplicada a multa moratória"
+   }
+  ]
+ },
+ {
+  "id": "tributario-069",
+  "lei": "tributario",
+  "artigo": "118",
+  "assunto": "ITBI",
+  "nivel": "Difícil",
+  "enunciado": "Ana vendeu a Beto um imóvel situado em Santa Luzia, por contrato assinado em Betim. Pago o ITBI, lavrada e transcrita a escritura, as partes resolveram se retratar do contrato, e o imóvel voltará para Ana. Segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), em razão da retratação,",
+  "alternativas": [
+   "é devido novo ITBI a Betim, local do contrato.",
+   "deve ser devolvido o ITBI pago na venda.",
+   "é devida só metade do ITBI, a Santa Luzia.",
+   "é devido novo ITBI a Santa Luzia.",
+   "nada é devido, por haver um só fato gerador."
+  ],
+  "correta": "D",
+  "explicacao": "A retratação de contrato já lavrado e transcrito gera novo imposto (art. 118, § 2º), pois cada transmissão é um fato gerador distinto (§ 1º). O imposto cabe ao Município onde está o imóvel, e não ao do local do contrato.",
+  "trecho": "Será devido novo imposto quando as partes resolverem a retratação do contrato que já houver sido lavrado e transcrito",
+  "apoio": [
+   {
+    "artigo": "118",
+    "trecho": "mesmo que a mutação patrimonial decorra de contrato celebrado fora da circunscrição territorial do município"
+   }
+  ]
+ },
+ {
+  "id": "tributario-070",
+  "lei": "tributario",
+  "artigo": "127",
+  "assunto": "ITBI",
+  "nivel": "Difícil",
+  "enunciado": "Ana e Beto permutaram imóveis situados em Santa Luzia. Ana recebeu um apartamento de R$ 500.000,00; Beto recebeu uma casa de R$ 300.000,00 e a diferença em dinheiro. Não há isenção nem imunidade. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o ITBI será de",
+  "alternativas": [
+   "R$ 6.000,00 para Ana e R$ 10.000,00 para Beto.",
+   "R$ 4.000,00 para Ana e nenhum valor para Beto.",
+   "R$ 8.000,00 para Ana e R$ 8.000,00 para Beto.",
+   "R$ 10.000,00 para Ana e nenhum valor para Beto.",
+   "R$ 10.000,00 para Ana e R$ 6.000,00 para Beto."
+  ],
+  "correta": "E",
+  "explicacao": "Na permuta, cada parte paga o imposto sobre o valor do bem que adquire (art. 127, II), à alíquota de 2% (art. 120). O imposto não incide só sobre a diferença.",
+  "trecho": "na permuta, cada permutante pagará o imposto sobre o valor do bem adquirido ou direito cedido",
+  "apoio": [
+   {
+    "artigo": "120",
+    "trecho": "é 2% (dois por cento)"
+   }
+  ]
+ },
+ {
+  "id": "tributario-071",
+  "lei": "tributario",
+  "artigo": "136",
+  "assunto": "ITBI",
+  "nivel": "Médio",
+  "enunciado": "Sobre os deveres e a responsabilidade dos tabeliães e registradores quanto ao ITBI, nos termos do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), assinale a alternativa CORRETA.",
+  "alternativas": [
+   "Podem lavrar a transmissão com simples declaração do comprador de que pagou o imposto.",
+   "Respondem solidariamente pelo imposto quanto aos atos praticados perante eles em razão do ofício.",
+   "Podem recusar à fiscalização tributária o exame, em cartório, dos livros e registros de imóveis.",
+   "Estão dispensados de transcrever no instrumento o comprovante de pagamento do imposto.",
+   "Devem enviar à Câmara Municipal a relação das transmissões registradas sem pagamento do imposto."
+  ],
+  "correta": "B",
+  "explicacao": "A solidariedade está no art. 130, III. O art. 136 exige o comprovante original, transcrito em inteiro teor, e o exame dos livros pela fiscalização. A relação das transmissões sem pagamento vai para a repartição fiscal (art. 137).",
+  "trecho": "a exigir que os interessados apresentem comprovante original do pagamento do imposto, o qual será transcrito em seu inteiro teor no instrumento respectivo",
+  "apoio": [
+   {
+    "artigo": "130",
+    "trecho": "os tabeliães, escrivães e demais serventuários de ofício, relativamente dos atos por eles ou perante eles praticados em razão de seu ofício"
+   },
+   {
+    "artigo": "136",
+    "trecho": "a facilitar, à fiscalização tributária, o exame, em cartório, dos livros"
+   },
+   {
+    "artigo": "137",
+    "trecho": "à repartição fiscal fazendária, relação das transmissões registradas sem o pagamento do ITBI"
+   }
+  ]
+ },
+ {
+  "id": "tributario-072",
+  "lei": "tributario",
+  "artigo": "144",
+  "assunto": "Taxas e contribuição de melhoria",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre as taxas e a contribuição de melhoria, segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- O serviço de utilização compulsória, posto à disposição do contribuinte por atividade em efetivo funcionamento, considera-se utilizado potencialmente.\nII- Consideram-se utilizados efetivamente os serviços postos à disposição do contribuinte, ainda que ele não os usufrua.\nIII- O exercício regular do poder de polícia exige órgão competente, respeito aos limites da lei e observância do processo legal.\nIV- O lançamento da contribuição de melhoria é feito após a conclusão da obra ou etapa.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, III e IV, apenas.",
+   "I e IV, apenas.",
+   "III e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "A",
+  "explicacao": "A assertiva II erra porque a utilização efetiva exige que o contribuinte usufrua do serviço (art. 144, I, “a”). O serviço compulsório só posto à disposição é de utilização potencial, como diz a I (art. 144, I, “b”). A III está no art. 144, V, e a IV, no art. 253.",
+  "trecho": "Serviços divisíveis: quando suscetíveis de utilização, separadamente, por parte de cada um dos seus usuários",
+  "apoio": [
+   {
+    "artigo": "144",
+    "trecho": "potencialmente, quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento"
+   },
+   {
+    "artigo": "144",
+    "trecho": "quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal"
+   },
+   {
+    "artigo": "253",
+    "trecho": "O lançamento será efetuado após a conclusão da obra ou etapa"
+   }
+  ]
+ },
+ {
+  "id": "tributario-073",
+  "lei": "tributario",
+  "artigo": "245",
+  "assunto": "Taxas e contribuição de melhoria",
+  "nivel": "Difícil",
+  "enunciado": "O Município pavimentou uma via e decidiu custear parte da despesa com contribuição de melhoria. No rateio pelas testadas, caberiam R$ 10.000,00 ao imóvel de Marta, que se valorizou R$ 8.000,00 com a obra. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), pode ser cobrado de Marta, no máximo,",
+  "alternativas": [
+   "R$ 2.000,00.",
+   "R$ 9.000,00.",
+   "R$ 10.000,00.",
+   "R$ 18.000,00.",
+   "R$ 8.000,00."
+  ],
+  "correta": "E",
+  "explicacao": "O rateio segue as testadas (art. 254), mas ninguém paga mais do que a valorização do próprio imóvel, que é o limite individual (art. 245).",
+  "trecho": "como limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado",
+  "apoio": [
+   {
+    "artigo": "254",
+    "trecho": "será rateada entre os imóveis beneficiados, na proporção de suas testadas"
+   }
+  ]
+ },
+ {
+  "id": "tributario-074",
+  "lei": "tributario",
+  "artigo": "276",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Difícil",
+  "enunciado": "Uma empresa prestou serviço em 2024, quando a alíquota do ISSQN aplicável era de 4%. Em 2025, uma lei municipal reduziu essa alíquota para 3% e ampliou os poderes de investigação da fiscalização. Em 2026, o fisco lança o imposto daquele serviço. Conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o lançamento deve observar",
+  "alternativas": [
+   "a alíquota de 4% e os poderes de investigação ampliados.",
+   "a alíquota de 3% e os poderes de investigação ampliados.",
+   "a alíquota de 4% e somente os poderes existentes em 2024.",
+   "a alíquota de 3% e somente os poderes existentes em 2024.",
+   "a alíquota de 4% e, se a empresa concordar, os poderes ampliados."
+  ],
+  "correta": "A",
+  "explicacao": "O lançamento segue a lei vigente na data do fato gerador, mesmo que depois modificada (art. 276, “caput”). Já a lei posterior que amplia os poderes de fiscalização aplica-se de imediato (§ 1º).",
+  "trecho": "rege-se pela legislação então vigente, ainda que posteriormente modificada ou revogada",
+  "apoio": [
+   {
+    "artigo": "276",
+    "trecho": "ampliado os poderes das autoridades fazendárias"
+   }
+  ]
+ },
+ {
+  "id": "tributario-075",
+  "lei": "tributario",
+  "artigo": "287",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Difícil",
+  "enunciado": "O Município deixou de lançar o IPTU de 2021 de um imóvel, embora devesse tê-lo feito naquele ano. Não houve notificação de medida preparatória nem lançamento anulado. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o direito de lançar esse imposto pode ser exercido até o fim de",
+  "alternativas": [
+   "2024.",
+   "2025.",
+   "2026.",
+   "2027.",
+   "2031."
+  ],
+  "correta": "C",
+  "explicacao": "Os cinco anos correm do primeiro dia do exercício seguinte àquele em que o lançamento deveria ter sido feito (art. 287, II): começam em 1º de janeiro de 2022 e terminam com o ano de 2026.",
+  "trecho": "do primeiro dia do exercício seguinte aquele em que o lançamento deveria ter sido efetuado"
+ },
+ {
+  "id": "tributario-076",
+  "lei": "tributario",
+  "artigo": "288",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre decadência e prescrição do crédito tributário, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- Anulado o lançamento por vício formal, o prazo de decadência conta-se da data em que a decisão se tornar definitiva.\nII- O prazo de prescrição da ação de cobrança conta-se da data do fato gerador.\nIII- O ato extrajudicial pelo qual o devedor reconhece o débito de modo inequívoco interrompe a prescrição.\nIV- O crédito prescrito pode ser cancelado de ofício, mediante despacho fundamentado.\nV- O protesto judicial não interrompe a prescrição.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e IV, apenas.",
+   "II, III e V, apenas.",
+   "I, IV e V, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A assertiva II erra porque a prescrição conta da constituição definitiva do crédito (art. 288). A V erra porque o protesto judicial é causa de interrupção (art. 288, parágrafo único, II). A I está no art. 287, III; a III, no art. 288, parágrafo único, IV; a IV, no art. 289.",
+  "trecho": "prescreve em 5 (cinco) anos, contados da data da sua constituição definitiva",
+  "apoio": [
+   {
+    "artigo": "288",
+    "trecho": "II - pelo protesto judicial; III - por qualquer ato judicial que constitua em mora o devedor; e IV - por qualquer ato inequívoco, ainda que extrajudicial"
+   },
+   {
+    "artigo": "287",
+    "trecho": "da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado"
+   },
+   {
+    "artigo": "289",
+    "trecho": "mediante despacho fundamentado, cancelar de ofício o crédito tributário, quando estiver prescrito"
+   }
+  ]
+ },
+ {
+  "id": "tributario-077",
+  "lei": "tributario",
+  "artigo": "298",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre o crédito tributário, de acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- O depósito do seu montante integral suspende a exigibilidade do crédito.\nII- A conversão de depósito em renda suspende a exigibilidade do crédito.\nIII- A moratória exclui o crédito.\nIV- A decisão administrativa irreformável extingue o crédito.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "I e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A assertiva II erra porque a conversão de depósito em renda extingue o crédito (art. 299, VI). A III erra porque a moratória suspende a exigibilidade (art. 298, I); só excluem o crédito a isenção e a anistia (art. 322).",
+  "trecho": "I - moratória; II - o depósito do seu montante integral",
+  "apoio": [
+   {
+    "artigo": "299",
+    "trecho": "VI - a conversão de depósito em renda"
+   },
+   {
+    "artigo": "299",
+    "trecho": "IX - a decisão administrativa irreformável"
+   },
+   {
+    "artigo": "322",
+    "trecho": "I - a isenção; e II - a anistia"
+   }
+  ]
+ },
+ {
+  "id": "tributario-078",
+  "lei": "tributario",
+  "artigo": "340",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "O único débito de uma empresa com o Município está com a exigibilidade suspensa por liminar em mandado de segurança. Por causa disso, ela parou de escriturar os livros fiscais relativos ao imposto discutido e pediu certidão de débitos. Segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a empresa",
+  "alternativas": [
+   "tem direito à certidão positiva com efeitos de negativa e está dispensada da escrituração.",
+   "tem direito à certidão negativa de débito, mas deve manter a escrituração dos livros fiscais.",
+   "tem direito à certidão negativa de débito e está dispensada da escrituração enquanto durar a liminar.",
+   "tem direito à certidão positiva com efeitos de negativa, mas deve manter a escrituração.",
+   "tem direito apenas à certidão positiva de débito, mas está dispensada da escrituração."
+  ],
+  "correta": "D",
+  "explicacao": "O débito suspenso leva à certidão positiva com efeitos de negativa (art. 340, § 2º). A suspensão, porém, não dispensa as obrigações acessórias (art. 298, parágrafo único).",
+  "trecho": "entretanto ressalva que existe débito com a exigibilidade suspensa",
+  "apoio": [
+   {
+    "artigo": "298",
+    "trecho": "não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja suspenso"
+   },
+   {
+    "artigo": "298",
+    "trecho": "a concessão de medida liminar em mandado de segurança"
+   }
+  ]
+ },
+ {
+  "id": "tributario-079",
+  "lei": "tributario",
+  "artigo": "317",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Sobre a extinção do crédito tributário, nos termos do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), assinale a alternativa CORRETA.",
+  "alternativas": [
+   "A dação em pagamento admite imóvel de terceiro, se o proprietário concordar por escrito.",
+   "A competência para autorizar a transação é do Prefeito, que não pode delegá-la ao Secretário.",
+   "A remissão depende do cumprimento simultâneo de todos os requisitos previstos no Código.",
+   "A compensação pode usar crédito ainda ilíquido, desde que o contribuinte preste garantia.",
+   "A dação de imóvel em pagamento só se aperfeiçoa com a aceitação expressa da Fazenda."
+  ],
+  "correta": "E",
+  "explicacao": "É a regra do art. 317. O imóvel deve ser do próprio devedor (art. 318), a transação admite delegação ao Secretário (art. 314), a remissão pede pelo menos um dos requisitos (art. 315, I) e a compensação exige crédito líquido, certo e exigível (art. 307).",
+  "trecho": "a qual só se aperfeiçoará após a aceitação expressa da Fazenda Pública Municipal",
+  "apoio": [
+   {
+    "artigo": "318",
+    "trecho": "só serão admitidos imóveis, do próprio devedor"
+   },
+   {
+    "artigo": "314",
+    "trecho": "que poderá delegar essa competência ao Secretário Municipal de Finanças"
+   },
+   {
+    "artigo": "315",
+    "trecho": "condicionada à observância de pelo menos um dos seguintes requisitos"
+   },
+   {
+    "artigo": "307",
+    "trecho": "quando o crédito do contribuinte for líquido, certo e exigível"
+   }
+  ]
+ },
+ {
+  "id": "tributario-080",
+  "lei": "tributario",
+  "artigo": "319",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "João tem débito tributário de R$ 200.000,00, já inscrito em dívida ativa, e oferece em dação um terreno próprio, situado em Santa Luzia, livre de ônus. O órgão competente avaliou o terreno em R$ 180.000,00. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a dação",
+  "alternativas": [
+   "pode ser aceita, e a diferença de R$ 20.000,00 será perdoada.",
+   "não pode ser aceita, porque o débito já está inscrito em dívida ativa.",
+   "pode ser aceita, e João recolherá a diferença de R$ 20.000,00.",
+   "não pode ser aceita, porque o terreno vale menos do que o débito.",
+   "considera-se aceita desde o protocolo da oferta feita por João."
+  ],
+  "correta": "C",
+  "explicacao": "Créditos inscritos ou não em dívida ativa admitem dação (art. 317). Se o bem valer menos que o crédito, o devedor recolhe a diferença (art. 319, parágrafo único).",
+  "trecho": "o valor do bem for inferior ao do crédito tributário, o requerente recolherá a diferença",
+  "apoio": [
+   {
+    "artigo": "317",
+    "trecho": "Os créditos tributários, inscritos ou não em dívida ativa, poderão ser extintos pelo devedor"
+   },
+   {
+    "artigo": "318",
+    "trecho": "comprovadamente livres e desembaraçados de quaisquer ônus ou dívidas"
+   }
+  ]
+ },
+ {
+  "id": "tributario-081",
+  "lei": "tributario",
+  "artigo": "325",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a isenção, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- Salvo disposição em contrário, a isenção não se estende às taxas.\nII- Salvo disposição em contrário, a isenção alcança os tributos instituídos depois de sua concessão.\nIII- A isenção em caráter geral pode ter a aplicação restrita a determinada área do Município.\nIV- No tributo lançado por período certo, o despacho que concede a isenção individual dispensa renovação.\nV- O despacho que concede a isenção não gera direito adquirido.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "II, IV e V, apenas.",
+   "I, III e IV, apenas.",
+   "I, III e V, apenas.",
+   "II, III e V, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A assertiva II contraria o art. 324, II: a isenção não alcança tributos posteriores. A IV contraria o art. 325, parágrafo único: o despacho deve ser renovado antes do fim de cada período. A I está no art. 324, I; a III, no art. 325, I; a V, no art. 327, § 2º.",
+  "trecho": "o despacho referido neste artigo deverá ser renovado antes da expiração de cada período",
+  "apoio": [
+   {
+    "artigo": "325",
+    "trecho": "embora sua aplicabilidade possa ser restrita a determinada área do Município"
+   },
+   {
+    "artigo": "324",
+    "trecho": "não é extensiva: I - às taxas e às contribuições; e II - aos tributos instituídos posteriormente à sua concessão"
+   },
+   {
+    "artigo": "327",
+    "trecho": "O despacho que conceder a isenção ou anistia do crédito tributário e não tributário, não gera direito adquirido"
+   }
+  ]
+ },
+ {
+  "id": "tributario-082",
+  "lei": "tributario",
+  "artigo": "332",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "Em 20 de abril de 2026, Marcos pediu a restituição de dois pagamentos indevidos de tributo municipal: o primeiro feito em 5 de março de 2021 e o segundo, em 10 de junho de 2021. Ele não tem débitos com o Município. Considerado apenas o prazo fixado no Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), é possível restituir",
+  "alternativas": [
+   "somente o primeiro pagamento.",
+   "os dois pagamentos, pois o prazo é de dez anos.",
+   "somente o segundo pagamento.",
+   "os dois pagamentos, pois o prazo corre do exercício seguinte.",
+   "nenhum dos pagamentos, pois o prazo é de três anos."
+  ],
+  "correta": "C",
+  "explicacao": "O direito de pedir a restituição se extingue em cinco anos a partir do pagamento (art. 332). O prazo do primeiro terminou em março de 2026; o do segundo vai até junho de 2026.",
+  "trecho": "extingue-se com o decurso do prazo de 05 (cinco) anos a partir do pagamento",
+  "apoio": [
+   {
+    "artigo": "328",
+    "trecho": "I - o pagamento for indevido"
+   }
+  ]
+ },
+ {
+  "id": "tributario-083",
+  "lei": "tributario",
+  "artigo": "343",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "Sobre as certidões e os débitos tributários, de acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), assinale a alternativa CORRETA.",
+  "alternativas": [
+   "O parcelamento em atraso leva à certidão positiva de débito.",
+   "O pedido de certidão depende de prova de que o contribuinte está em dia com o fisco.",
+   "A baixa de inscrição cadastral exige a apresentação da certidão negativa de débitos.",
+   "A certidão positiva com efeitos de negativa pode omitir o débito suspenso.",
+   "O débito vencido e ainda não inscrito em dívida ativa permite a certidão negativa."
+  ],
+  "correta": "A",
+  "explicacao": "O parcelamento em atraso e o débito vencido, inscrito ou não, levam à certidão positiva (art. 340, § 3º). O direito à certidão independe de estar em dia (art. 266), e a baixa cadastral não exige a apresentação da negativa, embora não possa haver débitos (art. 343, IV).",
+  "trecho": "Não será exigida a apresentação da Certidão Negativa de Débitos, mas o contribuinte não poderá ter débitos com a Municipalidade",
+  "apoio": [
+   {
+    "artigo": "340",
+    "trecho": "seja o débito vencido, inscrito, ajuizado ou parcelamento em atraso"
+   },
+   {
+    "artigo": "340",
+    "trecho": "o que deverá constar do corpo da certidão"
+   },
+   {
+    "artigo": "266",
+    "trecho": "independe de prova de o contribuinte estar em dia com suas obrigações tributárias"
+   }
+  ]
+ },
+ {
+  "id": "tributario-084",
+  "lei": "tributario",
+  "artigo": "348",
+  "assunto": "Crédito tributário",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre a obrigação tributária, segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- A obrigação principal tem por objeto o pagamento de tributo ou de penalidade pecuniária.\nII- A obrigação acessória descumprida converte-se em principal quanto à penalidade pecuniária.\nIII- Responsável é quem tem relação pessoal e direta com a situação que constitui o fato gerador.\nIV- A sociedade sem constituição regular pode ser sujeito passivo, se configurar unidade econômica ou profissional.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A assertiva III descreve o contribuinte (art. 353, parágrafo único, I). Responsável é quem, sem ser contribuinte, tem obrigação decorrente de disposição expressa em lei. A I e a II estão no art. 348, §§ 1º e 3º, e a IV, no art. 357, III.",
+  "trecho": "tem por objeto o pagamento de tributo ou penalidade pecuniária",
+  "apoio": [
+   {
+    "artigo": "348",
+    "trecho": "pelo simples fato de sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária"
+   },
+   {
+    "artigo": "353",
+    "trecho": "contribuinte - quando tiver relação pessoal direta com a situação que constitua o respectivo fato gerador"
+   },
+   {
+    "artigo": "357",
+    "trecho": "de estar a pessoa jurídica regularmente constituída, bastando que configure uma unidade econômica ou profissional"
+   }
+  ]
+ },
+ {
+  "id": "tributario-085",
+  "lei": "tributario",
+  "artigo": "356",
+  "assunto": "Crédito tributário",
+  "nivel": "Difícil",
+  "enunciado": "Ana, Bia e Caio são devedores solidários de um crédito tributário de R$ 9.000,00. Uma lei concedeu remissão pessoal só a Ana, no valor de R$ 3.000,00, correspondente à parte dela. Conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), Bia e Caio",
+  "alternativas": [
+   "continuam devedores solidários de R$ 9.000,00.",
+   "continuam devedores solidários de R$ 6.000,00.",
+   "ficam exonerados, pois a remissão aproveita a todos.",
+   "deixam de ser solidários e devem R$ 3.000,00 cada um.",
+   "só respondem se Ana não pagar os R$ 9.000,00."
+  ],
+  "correta": "B",
+  "explicacao": "A remissão exonera todos os obrigados, salvo se dada pessoalmente a um deles; nesse caso, a solidariedade continua entre os demais pelo saldo (art. 356, II).",
+  "trecho": "salvo se outorgada pessoalmente a um deles, substituindo, neste caso, a solidariedade quanto aos demais pelo saldo"
+ },
+ {
+  "id": "tributario-086",
+  "lei": "tributario",
+  "artigo": "419",
+  "assunto": "Infrações e multas",
+  "nivel": "Difícil",
+  "enunciado": "Uma empresa foi punida com multa de R$ 1.000,00, aplicada em fevereiro de 2025. Em agosto do mesmo ano, repetiu a infração ao mesmo dispositivo e foi punida como reincidente. Em novembro de 2025, repetiu-a mais uma vez. Pelas regras de reincidência do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a multa da infração de novembro será de",
+  "alternativas": [
+   "R$ 1.300,00.",
+   "R$ 2.000,00.",
+   "R$ 2.600,00.",
+   "R$ 3.000,00.",
+   "R$ 4.000,00."
+  ],
+  "correta": "C",
+  "explicacao": "Na primeira reincidência, a multa dobra: R$ 2.000,00. Na seguinte, aplica-se a multa da reincidência anterior mais 30%: R$ 2.600,00 (art. 419). Tudo ocorreu em menos de dois anos da primeira penalidade.",
+  "trecho": "a cada reincidência subseqüente, aplicar-se-á multa correspondente à reincidência anterior, acrescida de 30% (trinta por cento) sobre o seu valor",
+  "apoio": [
+   {
+    "artigo": "419",
+    "trecho": "antes de completados 02 (dois) anos da data de aplicação da penalidade relativa à primeira infração"
+   }
+  ]
+ },
+ {
+  "id": "tributario-087",
+  "lei": "tributario",
+  "artigo": "421",
+  "assunto": "Infrações e multas",
+  "nivel": "Difícil",
+  "enunciado": "Em uma ação fiscal, apurou-se que uma empresa cometeu duas faltas na emissão de um mesmo documento, punidas com 100 e 300 UFM-SL, e ainda uma infração distinta, sem relação com esse documento, punida com 200 UFM-SL. Não há reincidência. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), as multas somam",
+  "alternativas": [
+   "500 UFM-SL.",
+   "200 UFM-SL.",
+   "300 UFM-SL.",
+   "400 UFM-SL.",
+   "600 UFM-SL."
+  ],
+  "correta": "A",
+  "explicacao": "As faltas no mesmo documento contam como uma só infração, com a penalidade mais grave, de 300 (art. 421, parágrafo único). A outra infração é distinta e soma mais 200 (art. 421, “caput”).",
+  "trecho": "As faltas cometidas na emissão de um mesmo documento ou na feitura de um mesmo lançamento serão consideradas uma única infração, sujeita à penalidade mais grave",
+  "apoio": [
+   {
+    "artigo": "421",
+    "trecho": "aplicar-se-ão cumulativamente as penas a elas cominadas, uma para cada infração"
+   }
+  ]
+ },
+ {
+  "id": "tributario-088",
+  "lei": "tributario",
+  "artigo": "444",
+  "assunto": "Infrações e multas",
+  "nivel": "Difícil",
+  "enunciado": "Na segunda-feira, a fiscalização apreendeu livros de uma empresa por suspeita de falta de recolhimento de ISSQN. Na terça-feira, ainda sem auto de infração, a empresa denunciou a infração relativa a esses livros e pagou o imposto com os encargos. Segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a denúncia",
+  "alternativas": [
+   "é espontânea, porque ainda não havia sido lavrado o auto de infração.",
+   "não é espontânea, porque a apreensão já iniciou o procedimento fiscal.",
+   "é espontânea, porque foi apresentada em até 24 horas após a apreensão.",
+   "é espontânea, porque veio acompanhada do pagamento integral do imposto.",
+   "não é espontânea, porque dependia de prévia autorização da Junta de Recursos Fiscais."
+  ],
+  "correta": "B",
+  "explicacao": "O procedimento fiscal começa também com a apreensão de livros, e seu início exclui a espontaneidade (art. 444, II e parágrafo único; art. 440, parágrafo único). As 24 horas do art. 441 contam da guia expedida após denúncia espontânea, e não da apreensão.",
+  "trecho": "II - a apreensão de bens, mercadorias, documentos ou livros. Parágrafo único. O início do procedimento exclui a espontaneidade do sujeito passivo em relação aos atos anteriores",
+  "apoio": [
+   {
+    "artigo": "440",
+    "trecho": "Não será considerada espontânea a denúncia apresentada após o início"
+   }
+  ]
+ },
+ {
+  "id": "tributario-089",
+  "lei": "tributario",
+  "artigo": "442",
+  "assunto": "Infrações e multas",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre as multas e a denúncia espontânea, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- A denúncia espontânea, acompanhada, se for o caso, do pagamento do tributo atualizado e dos encargos moratórios, exclui a multa fiscal.\nII- Se não houver recolhimento, parcelamento nem recurso, a denúncia fica sem efeito, e deve ser lavrado o auto de infração.\nIII- O contribuinte pode se retratar da denúncia espontânea até o início da ação fiscal.\nIV- A multa moratória é fixa e calculada com base na UFM-SL.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I e II, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A assertiva III erra porque a denúncia é confissão irretratável (art. 440). A IV erra porque fixa e calculada em UFM-SL é a multa fiscal; a moratória incide sobre o tributo atualizado (art. 417, §§ 1º e 2º). A I está no art. 417, § 3º, e a II, no art. 442, § 1º. Atenção: para o STJ, a denúncia espontânea do CTN afasta também a multa moratória.",
+  "trecho": "ficará sem efeito a denúncia espontânea, devendo ser lavrado o Auto de Infração",
+  "apoio": [
+   {
+    "artigo": "417",
+    "trecho": "A aplicação da multa fiscal é excluída pela denúncia espontânea da infração"
+   },
+   {
+    "artigo": "417",
+    "trecho": "A multa moratória será calculada tomando-se como base o valor do tributo, atualizado monetariamente"
+   },
+   {
+    "artigo": "440",
+    "trecho": "constitui confissão irretratável de dívida"
+   }
+  ]
+ },
+ {
+  "id": "tributario-090",
+  "lei": "tributario",
+  "artigo": "456",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "Um auto de infração trouxe erro no endereço da empresa autuada, mas permitia identificar com clareza a infração e o infrator. O representante da empresa recusou-se a assiná-lo. Nos termos do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o auto",
+  "alternativas": [
+   "é nulo, por causa do erro no endereço da empresa.",
+   "é nulo, por causa da falta de assinatura do autuado.",
+   "não é nulo, mas a recusa importa confissão da falta.",
+   "não é nulo, e a recusa não agrava a infração.",
+   "não é nulo, mas a recusa agrava a infração apurada."
+  ],
+  "correta": "D",
+  "explicacao": "Incorreções não anulam o processo se o auto permite determinar a infração e o infrator (art. 456). A assinatura não significa confissão, e a recusa não agrava a infração nem anula o auto (§ 2º).",
+  "trecho": "não constituem motivo de nulidade do processo, desde que no mesmo constem elementos suficientes para determinar a infração e o infrator",
+  "apoio": [
+   {
+    "artigo": "456",
+    "trecho": "nem sua recusa agravará a infração ou anulará o auto"
+   }
+  ]
+ },
+ {
+  "id": "tributario-091",
+  "lei": "tributario",
+  "artigo": "454",
+  "assunto": "Processo tributário",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre as nulidades e o auto de infração, de acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- É nulo o termo de fiscalização lavrado por pessoa que não seja fiscal tributário.\nII- É nula a decisão não fundamentada.\nIII- A nulidade de um ato alcança todos os atos posteriores, ainda que dele não dependam.\nIV- Alterado o auto de infração, devolve-se ao autuado o prazo de defesa.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II e IV, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A assertiva III erra porque a nulidade só atinge os atos posteriores que decorram do ato nulo ou dele dependam (art. 454, parágrafo único). A I e a II estão no art. 454, I e II, e a IV, no art. 456, § 1º.",
+  "trecho": "A nulidade do ato não alcança os atos posteriores, salvo quando dele decorram ou dependam",
+  "apoio": [
+   {
+    "artigo": "454",
+    "trecho": "os autos e termos de fiscalização lavrados por pessoa que não seja fiscal tributário"
+   },
+   {
+    "artigo": "454",
+    "trecho": "as decisões proferidas por autoridade incompetente, os não fundamentados"
+   },
+   {
+    "artigo": "456",
+    "trecho": "será devolvido ao contribuinte autuado o prazo de defesa"
+   }
+  ]
+ },
+ {
+  "id": "tributario-092",
+  "lei": "tributario",
+  "artigo": "464",
+  "assunto": "Dívida ativa",
+  "nivel": "Difícil",
+  "enunciado": "Em execução fiscal ainda sem sentença, constatou-se que a certidão de dívida ativa omitiu o número do processo administrativo que deu origem ao crédito. Segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), o Município",
+  "alternativas": [
+   "pode substituir a certidão, e a nova defesa abrange toda a matéria da cobrança.",
+   "pode substituir a certidão, sem que se devolva ao devedor o prazo de defesa.",
+   "não pode substituir a certidão, porque a execução fiscal já foi proposta.",
+   "não precisa substituir a certidão, porque esse número é dado facultativo.",
+   "pode substituir a certidão, e a nova defesa se limita à parte modificada."
+  ],
+  "correta": "E",
+  "explicacao": "O número do processo administrativo, sendo o caso, é requisito do termo e da certidão (art. 463, VI e § 1º). A nulidade pode ser sanada até a decisão de primeira instância, com novo prazo de defesa restrito à parte modificada (art. 464).",
+  "trecho": "mediante substituição da certidão nula, devolvido ao sujeito passivo o prazo para defesa, que somente poderá versar a parte modificada",
+  "apoio": [
+   {
+    "artigo": "463",
+    "trecho": "sendo o caso, o número do processo administrativo ou auto de infração de que se originar o crédito"
+   },
+   {
+    "artigo": "463",
+    "trecho": "A certidão de dívida ativa conterá os mesmos elementos do termo de inscrição"
+   }
+  ]
+ },
+ {
+  "id": "tributario-093",
+  "lei": "tributario",
+  "artigo": "457",
+  "assunto": "Dívida ativa",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a dívida ativa, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- A dívida ativa tributária abrange multas decorrentes de infrações à legislação tributária.\nII- Um crédito lançado em maio de 2026 e não pago no vencimento, em junho, é inscrito a partir do primeiro dia útil de 2027.\nIII- A certidão de dívida ativa pode trazer menos elementos do que o termo de inscrição.\nIV- O termo de inscrição e a certidão podem ser preparados por processo eletrônico.\nV- O termo de inscrição deve relacionar os bens penhoráveis do devedor.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "II, III e V, apenas.",
+   "I, IV e V, apenas.",
+   "III, IV e V, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A assertiva III erra porque a certidão contém os mesmos elementos do termo (art. 463, § 1º). A V erra porque a relação de bens não está entre os requisitos do art. 463. A I está no art. 457; a II, no art. 459; a IV, no art. 463, § 2º.",
+  "trecho": "multas de qualquer natureza, decorrentes de quaisquer infrações à legislação tributária",
+  "apoio": [
+   {
+    "artigo": "459",
+    "trecho": "a partir do primeiro dia útil do exercício seguinte aquele em que tiver ocorrido o lançamento"
+   },
+   {
+    "artigo": "463",
+    "trecho": "A certidão de dívida ativa conterá os mesmos elementos do termo de inscrição"
+   },
+   {
+    "artigo": "463",
+    "trecho": "por processo manual, mecânico ou eletrônico"
+   }
+  ]
+ },
+ {
+  "id": "tributario-094",
+  "lei": "tributario",
+  "artigo": "472",
+  "assunto": "Processo tributário",
+  "nivel": "Difícil",
+  "enunciado": "Uma empresa teve ciência de um auto de infração na sexta-feira, 6 de março de 2026. Considere que os únicos dias não úteis do período são os sábados e os domingos. Pelas regras de prazo do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a defesa pode ser apresentada até",
+  "alternativas": [
+   "5 de abril.",
+   "7 de abril.",
+   "6 de abril.",
+   "10 de abril.",
+   "17 de abril."
+  ],
+  "correta": "B",
+  "explicacao": "O prazo de defesa é de 30 dias (art. 481), contínuos, sem contar o dia do início, e a contagem só começa em dia útil (art. 472, § 1º). O primeiro dia é a segunda-feira, 9 de março, e o trigésimo é 7 de abril. A data de 17 de abril resultaria de contar só dias úteis.",
+  "trecho": "são contínuos, excluindo-se da contagem o dia do início do prazo. § 1º A contagem do prazo somente se inicia e vence em dia útil",
+  "apoio": [
+   {
+    "artigo": "481",
+    "trecho": "no prazo de 30 (trinta) dias"
+   }
+  ]
+ },
+ {
+  "id": "tributario-095",
+  "lei": "tributario",
+  "artigo": "500",
+  "assunto": "Processo tributário",
+  "nivel": "Difícil",
+  "enunciado": "A decisão de primeira instância manteve o tributo exigido em um auto de infração, mas reduziu a multa à metade. O contribuinte, satisfeito, não recorreu. De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), a redução da multa",
+  "alternativas": [
+   "ainda depende de recurso de ofício à Junta de Recursos Fiscais.",
+   "é definitiva, porque se esgotou o prazo de recurso do contribuinte.",
+   "é definitiva, porque o recurso de ofício só cabe no cancelamento total.",
+   "ainda depende de homologação do Prefeito Municipal.",
+   "ainda depende de parecer da Procuradoria-Geral do Município."
+  ],
+  "correta": "A",
+  "explicacao": "A autoridade recorre de ofício quando a decisão é contrária ao Município, mesmo em parte (art. 500). Decisão sujeita a esse recurso não se torna definitiva só pelo fim do prazo da parte (art. 493), e a segunda instância é a Junta de Recursos Fiscais (art. 491, II).",
+  "trecho": "recorrerá de ofício sempre que a decisão for contrária, no todo ou em parte, ao Município",
+  "apoio": [
+   {
+    "artigo": "493",
+    "trecho": "uma vez esgotado o prazo para interposição de recurso, salvo se sujeitas a recurso de ofício"
+   },
+   {
+    "artigo": "491",
+    "trecho": "em segunda instância: Junta de Recursos Fiscais"
+   }
+  ]
+ },
+ {
+  "id": "tributario-096",
+  "lei": "tributario",
+  "artigo": "490",
+  "assunto": "Processo tributário",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre os prazos do processo tributário administrativo, segundo o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- O sujeito passivo tem 30 dias para apresentar reclamação ou defesa.\nII- O prazo para apresentar provas é de 30 dias, prorrogável por igual período.\nIII- O prazo para a autoridade julgadora proferir a decisão é de 60 dias.\nIV- O prazo do recurso voluntário é de 15 dias, contados da ciência da decisão.\nV- Aberta nova vista às partes para alegações finais, o prazo de julgamento é restabelecido.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e IV, apenas.",
+   "I, II e V, apenas.",
+   "II, III e V, apenas.",
+   "I, III e IV, apenas.",
+   "III, IV e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A assertiva III erra porque a decisão deve sair em 30 dias (art. 490). A IV erra porque o recurso voluntário também tem prazo de 30 dias (art. 499). A I está no art. 481; a II, no art. 487; a V, no art. 490, parágrafo único.",
+  "trecho": "que proferirá decisão, no prazo de 30 (trinta) dias. Parágrafo único. A autoridade julgadora poderá abrir nova vista do processo às partes para alegações finais, nessa hipótese o prazo para julgamento será restabelecido",
+  "apoio": [
+   {
+    "artigo": "481",
+    "trecho": "no prazo de 30 (trinta) dias"
+   },
+   {
+    "artigo": "487",
+    "trecho": "será concedido prazo de 30 (trinta) dias, prorrogável por igual período"
+   },
+   {
+    "artigo": "499",
+    "trecho": "dentro dos trinta dias seguintes à ciência da mesma"
+   }
+  ]
+ },
+ {
+  "id": "tributario-097",
+  "lei": "tributario",
+  "artigo": "495",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "De acordo com o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), encerram o litígio tributário os atos e fatos a seguir, EXCETO:",
+  "alternativas": [
+   "a decisão definitiva.",
+   "a desistência do recurso.",
+   "a conversão do julgamento em diligência.",
+   "a extinção do crédito.",
+   "o ato que importe confissão da dívida."
+  ],
+  "correta": "C",
+  "explicacao": "A conversão em diligência só busca novas provas quando a autoridade não se considera habilitada a decidir (art. 491, § 2º); o processo continua. As outras hipóteses estão no art. 495.",
+  "trecho": "Encerra-se o litígio tributário com: I - a decisão definitiva; II - a desistência de impugnação ou de recurso; III - a extinção do crédito; e IV - qualquer ato que importe confissão da dívida",
+  "apoio": [
+   {
+    "artigo": "491",
+    "trecho": "a autoridade poderá converter o processo em diligência e determinar produção de novas provas"
+   }
+  ]
+ },
+ {
+  "id": "tributario-098",
+  "lei": "tributario",
+  "artigo": "505",
+  "assunto": "Processo tributário",
+  "nivel": "Médio",
+  "enunciado": "Analise as assertivas sobre a consulta em matéria tributária, conforme o Código Tributário de Santa Luzia (Lei Complementar 3.160/2010):\nI- Deve ser feita antes da ação fiscal.\nII- Pode tratar de tese geral, sem relação com fato determinado.\nIII- O contribuinte que age de acordo com a resposta fica isento de penalidades.\nIV- A resposta obriga a Administração, mesmo se baseada em elementos inexatos fornecidos pelo contribuinte.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e IV, apenas.",
+   "I, III e IV, apenas.",
+   "I e III, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A assertiva II erra porque a consulta trata de fato determinado (art. 502). A IV erra porque a resposta não é respeitada quando se baseia em elementos inexatos dados pelo contribuinte (art. 505). A I está no art. 502, e a III, no art. 505, parágrafo único.",
+  "trecho": "será respeitada pela administração, salvo se baseada em elementos inexatos fornecidos pelo contribuinte",
+  "apoio": [
+   {
+    "artigo": "505",
+    "trecho": "O contribuinte que proceder na conformidade da resposta dada à consulta, fica isento de penalidades"
+   },
+   {
+    "artigo": "502",
+    "trecho": "a fato determinado, desde que feita antes de ação fiscal"
+   }
+  ]
+ },
+ {
+  "id": "tributario-099",
+  "lei": "tributario",
+  "artigo": "269",
+  "assunto": "Sistema tributário municipal",
+  "nivel": "Médio",
+  "enunciado": "Em relação aos direitos do contribuinte assegurados pelo Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), NÃO é correto afirmar que ele pode",
+  "alternativas": [
+   "corrigir a obrigação tributária após o início do procedimento fiscal, sem autorização do fisco.",
+   "ter vista, na repartição, do processo tributário administrativo em que seja parte e obter cópia.",
+   "receber comprovante dos documentos, livros e mercadorias que a fiscalização apreender.",
+   "ter acesso aos dados a seu respeito registrados nos sistemas de tributação e arrecadação.",
+   "apresentar defesa ou recurso em processo tributário sem precisar oferecer depósito ou fiança."
+  ],
+  "correta": "A",
+  "explicacao": "A correção da obrigação é direito a ser exercido antes de iniciado o procedimento fiscal e com prévia autorização do fisco (art. 269, IX). As outras afirmações estão no art. 269, III, V e VII, e no art. 268.",
+  "trecho": "corrigir obrigação tributária, antes de iniciado o procedimento fiscal, mediante prévia autorização do fisco",
+  "apoio": [
+   {
+    "artigo": "269",
+    "trecho": "ter vista na repartição e obter cópia"
+   },
+   {
+    "artigo": "268",
+    "trecho": "É vedada a cobrança de depósito, fiança, caução, aval ou qualquer ônus como condição para aceitação de defesa ou recurso"
+   }
+  ]
+ },
+ {
+  "id": "tributario-100",
+  "lei": "tributario",
+  "artigo": "279",
+  "assunto": "Lançamento e cobrança",
+  "nivel": "Médio",
+  "enunciado": "Nos termos do Código Tributário de Santa Luzia (Lei Complementar 3.160/2010), enquanto não extinto o direito da Fazenda, o lançamento pode ser revisto de ofício nos casos a seguir, EXCETO quando",
+  "alternativas": [
+   "o fisco mudar sua interpretação da lei sobre os mesmos fatos.",
+   "se comprovar que o sujeito passivo agiu com dolo ou fraude.",
+   "se comprovar fraude funcional do servidor que o efetuou.",
+   "for preciso apreciar fato não conhecido no lançamento anterior.",
+   "se comprovar falsidade em elemento de declaração obrigatória."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 279 admite a revisão por dolo ou fraude (VI), fraude funcional (VIII), fato não conhecido (VII) e falsidade (III), entre outros casos, mas não por simples mudança de interpretação. O CTN, art. 146, também impede aplicar o novo critério a fatos geradores passados do mesmo contribuinte.",
+  "trecho": "nos seguintes casos: I - quando a declaração não seja prestada por quem de direito",
+  "apoio": [
+   {
+    "artigo": "279",
+    "trecho": "quando se comprove falsidade, erro ou omissão quanto a qualquer elemento definido na legislação tributária como sendo de declaração obrigatória"
+   },
+   {
+    "artigo": "279",
+    "trecho": "quando deva ser apreciado fato não conhecido ou não aprovado por ocasião do lançamento anterior; VIII - quando se comprove que no lançamento anterior ocorreu fraude funcional do servidor que o efetuou"
+   }
+  ]
+ }
+]

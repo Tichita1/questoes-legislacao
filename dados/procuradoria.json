@@ -1,0 +1,2150 @@
+[
+ {
+  "id": "procuradoria-001",
+  "lei": "procuradoria",
+  "artigo": "1",
+  "assunto": "Natureza e competências",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a Procuradoria-Geral do Município (PGM) é instituição",
+  "alternativas": [
+   "de natureza permanente, essencial à administração da justiça.",
+   "de natureza permanente, essencial ao controle externo da administração.",
+   "de natureza autônoma, essencial à função legislativa do Município.",
+   "de natureza permanente, essencial à segurança pública.",
+   "de natureza autárquica, com personalidade jurídica própria."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 1º define a PGM como permanente e essencial à administração da justiça. Ela representa o Município e assessora juridicamente o Poder Executivo.",
+  "trecho": "é instituição de natureza permanente, essencial à administração da justiça"
+ },
+ {
+  "id": "procuradoria-002",
+  "lei": "procuradoria",
+  "artigo": "3",
+  "assunto": "Natureza e competências",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, são princípios institucionais da PGM:",
+  "alternativas": [
+   "unidade, vitaliciedade e inamovibilidade de seus membros.",
+   "unidade, indivisibilidade e independência técnico-jurídica de seus membros.",
+   "indivisibilidade, hierarquia funcional e subordinação técnica de seus membros à chefia.",
+   "indivisibilidade, inamovibilidade e autonomia financeira.",
+   "unidade, indivisibilidade e vitaliciedade de seus membros."
+  ],
+  "correta": "B",
+  "explicacao": "São os três princípios do art. 3º. Vitaliciedade e inamovibilidade não constam desse artigo.",
+  "trecho": "a unidade, a indivisibilidade e a independência técnico-jurídica de seus membros."
+ },
+ {
+  "id": "procuradoria-003",
+  "lei": "procuradoria",
+  "artigo": "5",
+  "assunto": "Natureza e competências",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente, quanto à inscrição de créditos tributários e não tributários em dívida ativa, compete à PGM",
+  "alternativas": [
+   "realizá-la sozinha, por ato do Procurador-Geral, sem participação das Secretarias Municipais.",
+   "apenas tomar ciência dela, depois do ajuizamento da execução.",
+   "homologá-la, depois de encerrada, por ato do Subprocurador-Geral.",
+   "participar dela, no exercício do controle de legalidade, em colaboração com as Secretarias Municipais.",
+   "supervisioná-la, sem exercer o controle de legalidade, que cabe exclusivamente às Secretarias Municipais."
+  ],
+  "correta": "D",
+  "explicacao": "A LC 4.454/2022 mudou o art. 5º, XII. Antes a PGM inscrevia o crédito; agora participa da inscrição, em colaboração com as Secretarias.",
+  "trecho": "participar da inscrição do crédito tributário e não tributário em dívida ativa, em colaboração com as Secretarias Municipais;"
+ },
+ {
+  "id": "procuradoria-004",
+  "lei": "procuradoria",
+  "artigo": "5",
+  "assunto": "Natureza e competências",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a PGM representará interesse de entidade da Administração Indireta em juízo",
+  "alternativas": [
+   "de forma obrigatória, independentemente de solicitação.",
+   "em regime de colaboração, mediante solicitação da entidade.",
+   "somente por determinação judicial.",
+   "em regime de exclusividade, vedada a atuação de procuradoria própria.",
+   "mediante autorização da Câmara Municipal."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 5º, IV, exige solicitação da entidade e fala em regime de colaboração.",
+  "trecho": "representar, em regime de colaboração, interesse de entidade da Administração Indireta em qualquer juízo ou tribunal, mediante solicitação da entidade;"
+ },
+ {
+  "id": "procuradoria-005",
+  "lei": "procuradoria",
+  "artigo": "5",
+  "assunto": "Natureza e competências",
+  "nivel": "Fácil",
+  "enunciado": "Uma empresa privada, interessada em processo administrativo que tramita na Prefeitura de Santa Luzia, pede diretamente à PGM um parecer sobre o caso. Segundo a Lei Complementar nº 4.397/2022, o pedido direto é",
+  "alternativas": [
+   "permitido, desde que o parecer se limite a esclarecer a legislação municipal aplicável.",
+   "permitido, desde que a empresa tenha contrato vigente com o Município e demonstre urgência no exame do caso.",
+   "vedado, pois a assessoria jurídica da PGM é exclusiva de órgãos públicos.",
+   "permitido, se houver concordância de um Procurador Municipal.",
+   "vedado, salvo anuência escrita da Secretaria em que tramita o processo."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 5º, § 1º, dá à PGM assessoria exclusiva dos órgãos públicos e veda a demanda direta por pessoas físicas, jurídicas ou entidades privadas externas interessadas.",
+  "trecho": "sendo vedado ser demandada diretamente por pessoas físicas, jurídicas, ou entidades de direito privado externas"
+ },
+ {
+  "id": "procuradoria-006",
+  "lei": "procuradoria",
+  "artigo": "4",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente, NÃO integra a estrutura organizacional da PGM",
+  "alternativas": [
+   "o Gabinete do Subprocurador-Geral.",
+   "o Conselho Superior da Procuradoria.",
+   "a Corregedoria da Procuradoria.",
+   "a Coordenação Jurídica Fiscal.",
+   "a Diretoria Administrativa."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 4º prevê os Gabinetes do Procurador-Geral e do Subprocurador-Geral, o Conselho Superior, as Coordenações e a Diretoria Administrativa. Não há corregedoria.",
+  "trecho": "A estrutura organizacional da PGM será composta pelo:"
+ },
+ {
+  "id": "procuradoria-007",
+  "lei": "procuradoria",
+  "artigo": "23-J",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a Avaliação Gerencial (AG), que integra a Avaliação para Progressão Horizontal (APH), é realizada",
+  "alternativas": [
+   "pelo Conselho Superior, com o auxílio da Diretoria Administrativa.",
+   "pelo Subprocurador-Geral, com o auxílio dos Coordenadores Jurídicos.",
+   "pelo Coordenador da área, com o auxílio do Procurador-Geral.",
+   "por comissão especial, designada pelo Chefe do Poder Executivo.",
+   "pelo Procurador-Geral, com o auxílio do Conselho Superior."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 23-J entrega a AG ao Procurador-Geral; o Conselho Superior apenas auxilia. A outra parte da APH é a Autoavaliação, feita pelo próprio servidor (art. 23-K, § 1º).",
+  "trecho": "A Avaliação Gerencial – AG é realizada pelo Procurador-Geral, com o auxílio do Conselho Superior da Procuradoria."
+ },
+ {
+  "id": "procuradoria-008",
+  "lei": "procuradoria",
+  "artigo": "4-A",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, no Quadro de Pessoal da PGM, são classificados como membros:",
+  "alternativas": [
+   "o Procurador-Geral, o Procurador Municipal e o Assessor de Procurador.",
+   "somente os ocupantes de cargo efetivo.",
+   "o Procurador-Geral, o Subprocurador-Geral e o Procurador Municipal.",
+   "o Procurador Municipal, o Chefe de Gabinete e o Diretor Administrativo.",
+   "todos os servidores lotados na PGM."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 4º-A separa membros (inciso I) e servidores de apoio (inciso II). Assessor, Diretor Administrativo e Chefe de Gabinete são servidores de apoio.",
+  "trecho": "I – membros: a) Procurador-Geral do Município; b) Subprocurador-Geral do Município; e c) Procurador Municipal;"
+ },
+ {
+  "id": "procuradoria-009",
+  "lei": "procuradoria",
+  "artigo": "5-A",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "Um Procurador Municipal de Santa Luzia foi designado para ter exercício no Instituto Municipal de Previdência e Assistência Social (IMPAS). Segundo a Lei Complementar nº 4.397/2022, o órgão de lotação do Procurador e o responsável por sua remuneração são, respectivamente,",
+  "alternativas": [
+   "o IMPAS e a PGM.",
+   "o IMPAS e o IMPAS.",
+   "a PGM e o IMPAS.",
+   "a PGM e a PGM.",
+   "a PGM e a Secretaria Municipal de Administração."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 5º-A mantém a lotação na PGM, com todos os direitos do cargo, mas o § 2º atribui a remuneração à autarquia.",
+  "trecho": "A remuneração do Procurador Municipal designado para exercício junto ao IMPAS incumbe à autarquia."
+ },
+ {
+  "id": "procuradoria-010",
+  "lei": "procuradoria",
+  "artigo": "5-A",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o Procurador Municipal em exercício no IMPAS permanece subordinado hierárquica e administrativamente",
+  "alternativas": [
+   "ao dirigente máximo do IMPAS.",
+   "ao Conselho Superior da Procuradoria.",
+   "ao Procurador-Geral do Município.",
+   "ao Secretário Municipal de Administração.",
+   "ao Diretor Administrativo da Procuradoria."
+  ],
+  "correta": "C",
+  "explicacao": "Pelo art. 5º-A, § 1º, a subordinação hierárquica é ao Procurador-Geral. A técnica é aos Coordenadores Jurídicos, conforme a área.",
+  "trecho": "permanecerá subordinado hierárquica e administrativamente ao Procurador-Geral do Município e, tecnicamente, conforme a área de atuação, aos Coordenadores Jurídicos."
+ },
+ {
+  "id": "procuradoria-011",
+  "lei": "procuradoria",
+  "artigo": "15",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente do art. 15, o Assessor de Procurador ocupa cargo",
+  "alternativas": [
+   "de provimento em comissão e deve ter formação em Direito.",
+   "de provimento efetivo e deve ter formação em Direito.",
+   "de provimento em comissão e pode ter formação superior em qualquer área.",
+   "de provimento em comissão e deve comprovar dois anos de inscrição na OAB.",
+   "de provimento efetivo e deve ter ensino médio completo."
+  ],
+  "correta": "A",
+  "explicacao": "A LC 4.736/2024 retirou do art. 15 a exigência de inscrição na OAB. Continuam exigidos formação em Direito e pleno gozo dos direitos profissionais, políticos e civis.",
+  "trecho": "Os Assessores de Procurador, cargo de provimento em comissão, deverão possuir formação em Direito, estar em pleno gozo"
+ },
+ {
+  "id": "procuradoria-012",
+  "lei": "procuradoria",
+  "artigo": "32",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente, o número total de cargos de Assessor de Procurador criados é de",
+  "alternativas": [
+   "oito.",
+   "vinte.",
+   "treze.",
+   "dezesseis.",
+   "vinte e cinco."
+  ],
+  "correta": "B",
+  "explicacao": "A LC 4.736/2024 elevou de 8 para 20. Treze é a soma da distribuição mínima (3+3+3+3+1), e 16 é o total de cargos de Procurador Municipal.",
+  "trecho": "Criam-se 20 (vinte) cargos de Assessor de Procurador"
+ },
+ {
+  "id": "procuradoria-013",
+  "lei": "procuradoria",
+  "artigo": "32",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o recebimento de honorários advocatícios pelo Assessor de Procurador é",
+  "alternativas": [
+   "permitido, em igualdade com os Procuradores Municipais.",
+   "permitido, até metade do valor pago aos Procuradores.",
+   "vedado.",
+   "vedado, salvo nas execuções fiscais.",
+   "vedado, salvo autorização do Conselho Superior."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 32, § 1º, veda os honorários aos assessores. O art. 33, parágrafo único, faz o mesmo com o Diretor Administrativo.",
+  "trecho": "Aos Assessores de Procurador fica vedado recebimento de honorários advocatícios."
+ },
+ {
+  "id": "procuradoria-014",
+  "lei": "procuradoria",
+  "artigo": "35-A",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente, o total de cargos de Procurador Municipal é de",
+  "alternativas": [
+   "oito.",
+   "dezesseis.",
+   "dez.",
+   "quinze.",
+   "vinte."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 35-A criou mais um cargo, chegando a 16. Vinte é o número de cargos de Assessor de Procurador.",
+  "trecho": "Fica criado mais um cargo de Procurador Municipal, totalizando 16 (dezesseis) cargos."
+ },
+ {
+  "id": "procuradoria-015",
+  "lei": "procuradoria",
+  "artigo": "6",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, compete ao Procurador-Geral do Município",
+  "alternativas": [
+   "elaborar e aprovar o regimento interno do Conselho Superior.",
+   "declarar a nulidade de atos administrativos da Administração Direta.",
+   "desistir, transigir, firmar compromissos e reconhecer pedidos nas ações de interesse da PGM.",
+   "avaliar, para fins de estabilidade, o desempenho do Procurador Municipal em estágio probatório.",
+   "editar o decreto que estabelece as metas relativas à Gratificação de Metas Jurídicas (GMJ)."
+  ],
+  "correta": "C",
+  "explicacao": "É a competência do art. 6º, VI. Quanto à nulidade, o Procurador-Geral apenas a propõe ao Chefe do Poder Executivo (art. 6º, III). O regimento do Conselho e a avaliação do estágio probatório cabem ao Conselho Superior (art. 18, I e III), e o decreto das metas, ao Chefe do Executivo (art. 23-Q, parágrafo único).",
+  "trecho": "desistir, transigir, firmar compromissos e reconhecer pedidos nas ações de interesse da PGM;"
+ },
+ {
+  "id": "procuradoria-016",
+  "lei": "procuradoria",
+  "artigo": "6",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, diante de ato administrativo nulo da Administração Direta, compete ao Procurador-Geral",
+  "alternativas": [
+   "propor ao Chefe do Poder Executivo a declaração de nulidade.",
+   "submeter o ato à homologação da Câmara Municipal.",
+   "propor ao Conselho Superior a revogação do ato.",
+   "encaminhar o ato ao Tribunal de Contas do Estado, para que este o anule.",
+   "determinar que o Subprocurador-Geral anule o ato."
+  ],
+  "correta": "A",
+  "explicacao": "Pelo art. 6º, III, o Procurador-Geral propõe a declaração de nulidade ao Chefe do Poder Executivo.",
+  "trecho": "propor ao Chefe do Poder Executivo declaração de nulidade de atos administrativos da Administração Direta;"
+ },
+ {
+  "id": "procuradoria-017",
+  "lei": "procuradoria",
+  "artigo": "6",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, quanto às manifestações jurídicas e aos pareceres emitidos, o Procurador-Geral pode",
+  "alternativas": [
+   "apenas aprová-los integralmente.",
+   "aprová-los, total ou parcialmente, ou rejeitá-los.",
+   "rejeitá-los somente com autorização do Prefeito.",
+   "apenas tomar ciência, em razão da independência técnica do autor.",
+   "rejeitá-los somente após decisão do Conselho Superior."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 6º, XVII, permite aprovação total ou parcial e também rejeição, sem exigir autorização de outra autoridade.",
+  "trecho": "aprovar, total ou parcialmente, ou rejeitar as manifestações jurídicas e os pareceres emitidos;"
+ },
+ {
+  "id": "procuradoria-018",
+  "lei": "procuradoria",
+  "artigo": "7",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o Subprocurador-Geral substitui o Procurador-Geral, sem necessidade de solicitação escrita, nas ausências e impedimentos temporários superiores a",
+  "alternativas": [
+   "cinco dias úteis.",
+   "dez dias corridos.",
+   "quinze dias úteis.",
+   "dez dias úteis.",
+   "trinta dias corridos."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 7º, XVII, fixa mais de 10 dias úteis. Nas ausências eventuais, a substituição ocorre quando o próprio Procurador-Geral a solicita por escrito.",
+  "trecho": "superiores a 10 (dez) dias úteis ou eventuais quando solicitado por escrito pelo próprio Procurador-Geral."
+ },
+ {
+  "id": "procuradoria-019",
+  "lei": "procuradoria",
+  "artigo": "8",
+  "assunto": "Coordenações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, são requisitos para exercer a função de coordenador na PGM:",
+  "alternativas": [
+   "ser ocupante do cargo de Procurador Municipal e contar com mais de um ano de efetivo exercício.",
+   "ser ocupante do cargo de Procurador Municipal e contar com mais de três anos de efetivo exercício.",
+   "ser advogado inscrito na OAB, ainda que sem vínculo com o Município.",
+   "ser Assessor de Procurador com mais de dois anos de exercício.",
+   "ser Procurador Municipal estável e integrar o Conselho Superior."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 8º exige o cargo de Procurador Municipal e mais de 1 ano de efetivo exercício. Não exige estabilidade.",
+  "trecho": "ser ocupante do cargo de Procurador Municipal e contar com mais de 1 (um) ano de efetivo exercício."
+ },
+ {
+  "id": "procuradoria-020",
+  "lei": "procuradoria",
+  "artigo": "8",
+  "assunto": "Coordenações",
+  "nivel": "Médio",
+  "enunciado": "Em uma coordenação da PGM de Santa Luzia, não há Procurador Municipal que preencha os requisitos para ser coordenador. Segundo a redação vigente da Lei Complementar nº 4.397/2022, as funções serão exercidas",
+  "alternativas": [
+   "pelo Assessor de Procurador mais antigo da coordenação, até a posse de novo Procurador.",
+   "por Procurador escolhido em eleição entre os pares.",
+   "pelo Diretor Administrativo da Procuradoria.",
+   "por advogado contratado temporariamente.",
+   "diretamente pelo Subprocurador-Geral ou, na sua ausência, pelo Procurador-Geral."
+  ],
+  "correta": "E",
+  "explicacao": "É a regra do art. 8º, § 3º, na redação da LC 4.704/2024: primeiro o Subprocurador-Geral e, na ausência dele, o Procurador-Geral.",
+  "trecho": "as funções serão exercidas diretamente pelo Subprocurador-Geral ou, na sua ausência, pelo Procurador-Geral."
+ },
+ {
+  "id": "procuradoria-021",
+  "lei": "procuradoria",
+  "artigo": "8",
+  "assunto": "Coordenações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a carga horária semanal do Coordenador Jurídico é de",
+  "alternativas": [
+   "vinte horas.",
+   "trinta horas.",
+   "trinta e seis horas.",
+   "quarenta horas.",
+   "quarenta e quatro horas."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 8º, § 2º, fixa 40 horas. A jornada regular do Procurador Municipal é de 30 horas (art. 23-W).",
+  "trecho": "O Coordenador Jurídico exercerá carga horária de 40 (quarenta) horas semanais."
+ },
+ {
+  "id": "procuradoria-022",
+  "lei": "procuradoria",
+  "artigo": "12",
+  "assunto": "Coordenações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, gerenciar a formação e o pagamento dos precatórios judiciais compete à Coordenação Jurídica",
+  "alternativas": [
+   "Fiscal.",
+   "Consultiva e Legislativa.",
+   "de Licitação e Contratos.",
+   "Contenciosa.",
+   "de Acompanhamento do Controle Externo."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 12, XVI, atribui os precatórios à Coordenação Contenciosa. A Fiscal cuida das matérias tributárias e da execução fiscal (art. 13).",
+  "trecho": "gerenciar a formação e pagamento dos precatórios judiciais da Justiça Comum e da Justiça do Trabalho;"
+ },
+ {
+  "id": "procuradoria-023",
+  "lei": "procuradoria",
+  "artigo": "13",
+  "assunto": "Coordenações",
+  "nivel": "Médio",
+  "enunciado": "Compete à Coordenação Jurídica Fiscal da PGM, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia, EXCETO:",
+  "alternativas": [
+   "Gerir o crédito tributário.",
+   "Avaliar e lançar a prescrição ordinária do crédito tributário.",
+   "Auxiliar no planejamento estratégico da execução da dívida ativa.",
+   "Auxiliar na concepção e no aperfeiçoamento da legislação tributária do Município.",
+   "Promover a arguição de inconstitucionalidade de leis por meio de ADI."
+  ],
+  "correta": "E",
+  "explicacao": "Promover a arguição de inconstitucionalidade por meio de ADI compete à Coordenação Contenciosa (art. 12, IV). As demais estão no art. 13, incisos IV, XIV, XIII e X.",
+  "trecho": "avaliar e lançar prescrição ordinária do crédito tributário;"
+ },
+ {
+  "id": "procuradoria-024",
+  "lei": "procuradoria",
+  "artigo": "10",
+  "assunto": "Coordenações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, analisar a pertinência e a adequação jurídico-legal dos atos normativos expedidos pelo Chefe do Poder Executivo compete à Coordenação Jurídica",
+  "alternativas": [
+   "Consultiva e Legislativa.",
+   "Contenciosa.",
+   "Fiscal.",
+   "de Licitação e Contratos.",
+   "de Acompanhamento do Controle Externo."
+  ],
+  "correta": "A",
+  "explicacao": "É o art. 10, § 2º, III. A mesma Coordenação também delibera sobre a elaboração de vetos a projetos de lei (inciso II). A Contenciosa cuida das ações judiciais (art. 12).",
+  "trecho": "deliberar sobre a elaboração de vetos totais ou parciais relacionados aos projetos de leis considerados inconstitucionais, ou contrários ao interesse público;"
+ },
+ {
+  "id": "procuradoria-025",
+  "lei": "procuradoria",
+  "artigo": "13-A",
+  "assunto": "Coordenações",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a Coordenação Jurídica de Acompanhamento do Controle Externo integra",
+  "alternativas": [
+   "o Gabinete do Procurador-Geral.",
+   "o Conselho Superior da Procuradoria.",
+   "a Diretoria Administrativa.",
+   "a Coordenação Jurídica Contenciosa.",
+   "o Gabinete do Subprocurador-Geral."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 13-A diz que ela integra o Gabinete do Subprocurador-Geral e o auxilia diretamente.",
+  "trecho": "À Coordenação Jurídica de Acompanhamento do Controle Externo, integrante do Gabinete do Subprocurador-Geral"
+ },
+ {
+  "id": "procuradoria-026",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o Conselho Superior da Procuradoria-Geral é composto",
+  "alternativas": [
+   "pelo Subprocurador-Geral, que o preside, e por três Procuradores Municipais eleitos.",
+   "pelo Procurador-Geral, que o preside, e por dois Procuradores nomeados pelo Prefeito.",
+   "pelo Procurador-Geral, que o preside, e por dois Procuradores Municipais em atividade, eleitos.",
+   "pelo Prefeito, que o preside, e por todos os Coordenadores.",
+   "por cinco Procuradores Municipais, que elegem o presidente entre si."
+  ],
+  "correta": "C",
+  "explicacao": "É a composição do art. 17. O Subprocurador-Geral só preside na ausência ou no impedimento do Procurador-Geral (§ 4º).",
+  "trecho": "composto pelo Procurador-Geral, que o presidirá, e por 2 (dois) Procuradores Municipais, em atividade, escolhidos em eleição"
+ },
+ {
+  "id": "procuradoria-027",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o mandato dos Procuradores eleitos para o Conselho Superior é de",
+  "alternativas": [
+   "dois anos, vedada a recondução.",
+   "um ano, permitida a recondução.",
+   "três anos, vedada a recondução.",
+   "dois anos, permitida a recondução.",
+   "quatro anos, coincidente com o mandato do Prefeito."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 17 fixa mandato de 2 anos e permite a recondução.",
+  "trecho": "para um mandato de 2 (dois) anos, permitida a recondução."
+ },
+ {
+  "id": "procuradoria-028",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a eleição dos Procuradores Municipais que integram o Conselho Superior ocorre por",
+  "alternativas": [
+   "maioria simples de votos dos pares, em votação direta e secreta.",
+   "maioria absoluta de votos dos pares, em votação aberta.",
+   "dois terços dos votos dos pares, em votação secreta.",
+   "aclamação dos Coordenadores, em sessão pública.",
+   "maioria simples de votos de todos os servidores da PGM, em votação aberta."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 17, § 2º, exige maioria simples entre os pares, com voto direto e secreto.",
+  "trecho": "obtiverem maioria simples de votos, dentre os seus pares, em votação direta e secreta."
+ },
+ {
+  "id": "procuradoria-029",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, as sessões ordinárias do Conselho Superior são",
+  "alternativas": [
+   "mensais e sempre reservadas aos seus membros.",
+   "bimestrais e públicas, sem ressalvas.",
+   "mensais e públicas, ressalvadas as hipóteses legais de sigilo.",
+   "semanais e públicas, ressalvadas as hipóteses legais de sigilo.",
+   "semestrais e reservadas, salvo convocação do Prefeito."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 17, § 5º, prevê periodicidade mensal e publicidade, com ressalva do sigilo legal. Qualquer membro da Procuradoria pode assistir e pedir a palavra (§ 9º).",
+  "trecho": "As sessões do Conselho, com periodicidade mensal, serão públicas, ressalvadas as hipóteses legais de sigilo"
+ },
+ {
+  "id": "procuradoria-030",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, se não houver interessados nos cargos eletivos do Conselho Superior, as vagas serão ocupadas pelos Procuradores Municipais",
+  "alternativas": [
+   "mais novos na carreira, de forma obrigatória.",
+   "sorteados em sessão pública.",
+   "indicados pelo Prefeito.",
+   "que exercerem função de coordenador, de forma obrigatória.",
+   "mais antigos que aceitarem a atribuição."
+  ],
+  "correta": "E",
+  "explicacao": "É a solução do art. 17, § 10: antiguidade, desde que o Procurador aceite.",
+  "trecho": "serão designados para ocupar as vagas os Procuradores Municipais mais antigos que aceitarem a atribuição."
+ },
+ {
+  "id": "procuradoria-031",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o desempenho das funções no Conselho Superior é",
+  "alternativas": [
+   "remunerado por sessão a que o membro comparecer.",
+   "remunerado com gratificação equivalente à função de confiança de coordenador.",
+   "sem remuneração, mas com redução da jornada pela metade.",
+   "sem remuneração e considerado serviço relevante prestado ao Município.",
+   "remunerado apenas nas sessões extraordinárias."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 17, § 11, afasta a remuneração e qualifica a função como serviço relevante.",
+  "trecho": "será sem remuneração, sendo considerado serviço relevante prestado ao Município de Santa Luzia."
+ },
+ {
+  "id": "procuradoria-032",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, na redação vigente, quanto às indicações dos Assessores de Procurador, compete ao Conselho Superior",
+  "alternativas": [
+   "aprovar.",
+   "vetar.",
+   "opinar.",
+   "nomear os indicados.",
+   "homologar o resultado da seleção."
+  ],
+  "correta": "C",
+  "explicacao": "A LC 4.736/2024 mudou o art. 18, XVI. Antes o Conselho aprovava as indicações; agora apenas opina.",
+  "trecho": "opinar sobre normas no âmbito da Procuradoria Municipal e sobre as indicações dos Assessores de Procurador;"
+ },
+ {
+  "id": "procuradoria-033",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, avaliar o desempenho do Procurador em estágio probatório, para fins de estabilidade, compete",
+  "alternativas": [
+   "ao Subprocurador-Geral, de forma exclusiva.",
+   "à Diretoria Administrativa da Procuradoria.",
+   "ao Coordenador da área, com recurso ao Prefeito.",
+   "ao Procurador-Geral, mediante relatório anual elaborado pelo Coordenador da área.",
+   "ao Conselho Superior, por si ou por meio de comissão especial designada."
+  ],
+  "correta": "E",
+  "explicacao": "É competência do Conselho Superior, pelo art. 18, III.",
+  "trecho": "avaliar o desempenho do Procurador em estágio probatório, por si ou por meio de comissão especial designada, para fins de estabilidade;"
+ },
+ {
+  "id": "procuradoria-034",
+  "lei": "procuradoria",
+  "artigo": "20",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a fixação de tese institucional depende",
+  "alternativas": [
+   "da aprovação de seu texto pelo Conselho Superior e de sanção do Prefeito, publicada em decreto.",
+   "da aprovação de seu texto pelo Procurador-Geral e de sugestão do Conselho Superior.",
+   "do voto favorável de todos os Procuradores Municipais.",
+   "da aprovação de seu texto pela maioria dos Coordenadores e de homologação do Subprocurador-Geral.",
+   "da decisão de cada Coordenador, sem outra formalidade."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 20 combina a sugestão do Conselho com a aprovação do texto pelo Procurador-Geral.",
+  "trecho": "mediante aprovação de seu texto pelo Procurador-Geral e sugestão do Conselho Superior da Procuradoria-Geral."
+ },
+ {
+  "id": "procuradoria-035",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Médio",
+  "enunciado": "Ao analisar parecer de um Procurador Municipal, a Coordenação da área chega a convencimento jurídico diferente. Segundo o art. 21 da Lei Complementar nº 4.397/2022, a chefia da Coordenação deverá",
+  "alternativas": [
+   "determinar que o autor do parecer mude a conclusão.",
+   "suspender o processo e submeter a divergência ao Conselho Superior, cuja decisão obrigará o autor a refazer o parecer.",
+   "manter o parecer nos autos, sem outra providência, em respeito à independência funcional do autor.",
+   "submeter a divergência à votação dos Procuradores da Coordenação, prevalecendo a tese da maioria.",
+   "realizar ela própria o parecer, encaminhando-o ao Subprocurador-Geral, ou designar outro Procurador."
+  ],
+  "correta": "E",
+  "explicacao": "É a regra do art. 21, § 3º. A independência funcional impede obrigar o autor a mudar a conclusão, mas não impede a chefia de emitir o próprio parecer ou designar outro Procurador. O Conselho Superior não atua como instância de desempate nesse caso.",
+  "trecho": "deverá a própria chefia realizar o parecer, encaminhando-o para análise do Subprocurador-Geral, ou designar outro Procurador Municipal para análise do caso."
+ },
+ {
+  "id": "procuradoria-036",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o órgão municipal que, sem justificativa, não atender à requisição de informações feita por Procurador Municipal para instruir processo fica sujeito a penalidades, respeitado o procedimento administrativo, se ultrapassar o prazo de",
+  "alternativas": [
+   "cinco dias.",
+   "dez dias.",
+   "vinte dias.",
+   "trinta dias.",
+   "quinze dias."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 21, § 7º, fixa 15 dias e exige procedimento com contraditório e ampla defesa.",
+  "trecho": "de forma injustificada, no prazo de 15 (quinze) dias, ensejará penalidades administrativas e/ou cíveis"
+ },
+ {
+  "id": "procuradoria-037",
+  "lei": "procuradoria",
+  "artigo": "22",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, designar Procurador Municipal para patrocinar ação individual que vise tutelar interesse particular de agente público do Município, sem relação com as atribuições do cargo, é",
+  "alternativas": [
+   "permitido, com autorização do Prefeito.",
+   "permitido, se o agente for servidor estável.",
+   "expressamente vedado.",
+   "vedado, salvo na via extrajudicial.",
+   "vedado, salvo autorização do Procurador-Geral."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 22 veda a designação, tanto judicial quanto extrajudicial, para interesses particulares. Situação diferente é a do art. 29, que permite defender agentes políticos em conflitos ligados às atribuições do cargo.",
+  "trecho": "sendo expressamente vedada sua designação para patrocinar, judicial ou extrajudicialmente, ações individuais que visem tutelar interesses particulares de agentes públicos do Município."
+ },
+ {
+  "id": "procuradoria-038",
+  "lei": "procuradoria",
+  "artigo": "23",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o exercício da advocacia privada pelo Procurador Municipal é",
+  "alternativas": [
+   "vedado em qualquer hipótese.",
+   "permitido, observadas as proibições do Estatuto da OAB e os impedimentos da própria Lei Complementar.",
+   "permitido sem restrições quanto à matéria e às partes, desde que exercido fora do horário de trabalho.",
+   "permitido apenas após a estabilidade.",
+   "permitido somente a quem renunciar aos honorários do cargo."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 23 permite, com limites. Um deles está no art. 26, I: não advogar contra o Município de Santa Luzia.",
+  "trecho": "O Procurador Municipal poderá exercer a advocacia privada, observadas as proibições legais"
+ },
+ {
+  "id": "procuradoria-039",
+  "lei": "procuradoria",
+  "artigo": "26",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, é vedado ao Procurador Municipal atuar em processo quando houver interesse de parente consanguíneo ou afim, em linha reta ou colateral, até o",
+  "alternativas": [
+   "primeiro grau.",
+   "segundo grau.",
+   "quarto grau.",
+   "terceiro grau.",
+   "quinto grau."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 26, VI, fixa o terceiro grau e inclui também o cônjuge.",
+  "trecho": "quando houver interesse de cônjuge, parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau;"
+ },
+ {
+  "id": "procuradoria-040",
+  "lei": "procuradoria",
+  "artigo": "26",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Médio",
+  "enunciado": "Um Procurador Municipal de Santa Luzia pretende dar entrevista sobre processo em que atua no exercício do cargo. Segundo a Lei Complementar nº 4.397/2022, a manifestação é",
+  "alternativas": [
+   "vedada, salvo quando autorizada pelo Procurador-Geral do Município.",
+   "livre, em razão da independência funcional.",
+   "vedada, sem exceção.",
+   "permitida, bastando comunicação posterior ao Conselho Superior.",
+   "permitida, salvo se o processo ainda não tiver sentença."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 26, V, proíbe a manifestação por qualquer meio de divulgação, com exceção da autorização do Procurador-Geral.",
+  "trecho": "salvo quando autorizado pelo Procurador-Geral do Município;"
+ },
+ {
+  "id": "procuradoria-041",
+  "lei": "procuradoria",
+  "artigo": "28",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Fácil",
+  "enunciado": "Um membro da PGM de Santa Luzia havia dado parecer favorável à pretensão que a parte adversa agora leva a juízo contra o Município. Segundo a Lei Complementar nº 4.397/2022, ele deverá",
+  "alternativas": [
+   "atuar normalmente, pois o parecer não vincula a defesa judicial do Município.",
+   "atuar somente se o Conselho Superior autorizar, depois de examinar o parecer.",
+   "retificar o parecer antes da contestação e, em seguida, atuar no processo.",
+   "atuar apenas na fase recursal, pois o impedimento se limita à primeira instância.",
+   "declarar-se suspeito, em razão do parecer que proferiu."
+  ],
+  "correta": "E",
+  "explicacao": "É hipótese de suspeição do art. 28, I. A lei não prevê autorização nem retificação do parecer que afaste a suspeição. Também há suspeição por motivo de foro íntimo, ético e profissional (inciso II) e nos casos da legislação processual (inciso III).",
+  "trecho": "houver proferido parecer favorável à pretensão deduzida em juízo pela parte adversa;"
+ },
+ {
+  "id": "procuradoria-042",
+  "lei": "procuradoria",
+  "artigo": "29",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o patrocínio de agentes políticos municipais por membros da PGM é",
+  "alternativas": [
+   "permitido somente enquanto os agentes estiverem em exercício.",
+   "permitido em conflitos relacionados ao desempenho das atribuições do cargo, estejam os agentes em exercício ou não.",
+   "permitido em qualquer conflito em que o agente seja parte, inclusive os de natureza pessoal, enquanto durar o mandato.",
+   "vedado em qualquer hipótese.",
+   "permitido somente na via extrajudicial."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 29 alcança agentes em exercício ou não, em via judicial ou extrajudicial, mas só em conflitos ligados às atribuições do cargo.",
+  "trecho": "em exercício ou não, em conflitos judiciais ou extrajudiciais relacionados ao desempenho das atribuições do seu respectivo cargo"
+ },
+ {
+  "id": "procuradoria-043",
+  "lei": "procuradoria",
+  "artigo": "23-A",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, um dos requisitos para ingresso na carreira de Procurador Municipal é ter",
+  "alternativas": [
+   "três anos de atividade jurídica, exercida a partir da conclusão do curso de Direito.",
+   "dois anos de atividade jurídica, incluído o estágio feito durante a graduação.",
+   "cinco anos de inscrição na OAB.",
+   "um ano de exercício em cargo público municipal.",
+   "dois anos de atividade jurídica, exercida a partir da conclusão do curso de Direito."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 23-A, § 1º, V, exige 2 anos contados da conclusão do curso, o que exclui o estágio da graduação.",
+  "trecho": "ter 2 (dois) anos de atividade jurídica, exercida a partir da conclusão do curso de Direito e comprovada na forma da lei;"
+ },
+ {
+  "id": "procuradoria-044",
+  "lei": "procuradoria",
+  "artigo": "23-A",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o concurso para Procurador Municipal deverá ter, no mínimo, as fases",
+  "alternativas": [
+   "objetiva, discursiva e de avaliação de títulos.",
+   "objetiva, oral e de avaliação psicológica.",
+   "objetiva e discursiva, sendo vedada a avaliação de títulos.",
+   "discursiva, oral e de investigação social.",
+   "objetiva, prática e de curso de formação."
+  ],
+  "correta": "A",
+  "explicacao": "São as fases mínimas do art. 23-A, § 3º. A participação da OAB/MG no concurso é possível, mas não obrigatória (§ 2º).",
+  "trecho": "O concurso deverá contar no mínimo com as seguintes fases: I – objetiva; II – discursiva; e III – avaliação de títulos."
+ },
+ {
+  "id": "procuradoria-045",
+  "lei": "procuradoria",
+  "artigo": "23-D",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Médio",
+  "enunciado": "Uma Procuradora Municipal de Santa Luzia protocolou título de mestrado para fins de progressão vertical. O Executivo não se manifestou em trinta dias. Segundo a Lei Complementar nº 4.397/2022,",
+  "alternativas": [
+   "a titulação está tacitamente aceita, e a progressão tem como termo inicial o fim do prazo de análise.",
+   "o pedido está tacitamente negado, cabendo recurso ao Conselho Superior.",
+   "o prazo de análise fica prorrogado por mais trinta dias.",
+   "a titulação está tacitamente aceita, e a progressão tem como termo inicial a data do protocolo.",
+   "a Procuradora deverá aguardar o triênio para renovar o pedido."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 23-D, §§ 1º a 3º, dá 30 dias ao Executivo, prevê aceitação tácita e manda retroagir ao protocolo. A progressão vertical acontece a qualquer tempo (§ 4º).",
+  "trecho": "Havendo deferimento ou aprovação tácita, o termo inicial da progressão vertical é aquela data do protocolo."
+ },
+ {
+  "id": "procuradoria-046",
+  "lei": "procuradoria",
+  "artigo": "23-G",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a progressão horizontal do Procurador Municipal acontece a cada",
+  "alternativas": [
+   "dois anos, a partir da data da posse.",
+   "três anos, a partir da homologação do concurso.",
+   "cinco anos, a partir da data da posse.",
+   "três anos, a partir da data da posse.",
+   "um ano, a partir da estabilidade."
+  ],
+  "correta": "D",
+  "explicacao": "É o que diz o art. 23-G. Os efeitos retroagem à data do aniversário da posse. A vertical, por títulos, não tem esse intervalo.",
+  "trecho": "A progressão horizontal acontecerá sempre a cada 3 (três) anos, a partir da data da posse."
+ },
+ {
+  "id": "procuradoria-047",
+  "lei": "procuradoria",
+  "artigo": "23-F",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, para a progressão horizontal, exige-se na Avaliação de Desempenho para Progressão Horizontal (ADPH) a pontuação mínima de",
+  "alternativas": [
+   "quarenta pontos.",
+   "cinquenta pontos.",
+   "sessenta pontos.",
+   "setenta pontos.",
+   "oitenta pontos."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 23-F exige 70 pontos ou mais. Sessenta é o total da APH (art. 23-I) e quarenta é o total da ADO (art. 23-H).",
+  "trecho": "por meio da obtenção de pontuação de 70 (setenta) pontos ou mais pontos na Avaliação de Desempenho para Progressão Horizontal – ADPH."
+ },
+ {
+  "id": "procuradoria-048",
+  "lei": "procuradoria",
+  "artigo": "23-L",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, se houver diferença de 25% entre as notas da Avaliação Gerencial (AG) e da Autoavaliação (AV), prevalecerá",
+  "alternativas": [
+   "a nota da Autoavaliação.",
+   "a nota da Avaliação Gerencial.",
+   "a média das duas notas.",
+   "a menor das duas notas.",
+   "a nota dada por comissão especial."
+  ],
+  "correta": "A",
+  "explicacao": "Pelo art. 23-L, quando a diferença é igual ou superior a 20%, vale a nota da própria Autoavaliação.",
+  "trecho": "diferença igual ou superior a 20% (vinte por cento) entre as notas atribuídas pela AG e AV, prevalecerá a nota atribuída pela AV."
+ },
+ {
+  "id": "procuradoria-049",
+  "lei": "procuradoria",
+  "artigo": "23-T",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, o Procurador Municipal pode postular em juízo ou fora dele",
+  "alternativas": [
+   "somente com procuração assinada pelo Prefeito.",
+   "independentemente de mandato, sem qualquer ressalva.",
+   "somente com autorização escrita do Procurador-Geral, renovada a cada processo ou recurso.",
+   "independentemente de mandato, ressalvados os casos em que a lei exija poderes especiais.",
+   "sem mandato apenas na primeira instância."
+  ],
+  "correta": "D",
+  "explicacao": "É a prerrogativa do art. 23-T, VIII, com a ressalva dos poderes especiais.",
+  "trecho": "postular em juízo ou fora dele, independentemente de mandato, ressalvados os casos para os quais a lei exija poderes especiais;"
+ },
+ {
+  "id": "procuradoria-050",
+  "lei": "procuradoria",
+  "artigo": "23-T",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Médio",
+  "enunciado": "Um Procurador Municipal de Santa Luzia considera manifestamente incabível a ação que lhe foi distribuída. Segundo a Lei Complementar nº 4.397/2022, ele",
+  "alternativas": [
+   "é obrigado a ajuizá-la, em razão da hierarquia.",
+   "pode deixar de patrociná-la, comunicando o fato por escrito ao Procurador-Geral, com suas razões.",
+   "pode deixar de patrociná-la, sem necessidade de comunicação.",
+   "só pode deixar de patrociná-la com decisão prévia do Conselho Superior, tomada por maioria de seus membros.",
+   "só pode deixar de patrociná-la se outro Procurador aceitar assumir a causa."
+  ],
+  "correta": "B",
+  "explicacao": "A garantia está no art. 23-T, III, e exige comunicação escrita e fundamentada ao Procurador-Geral.",
+  "trecho": "comunicando o fato por escrito ao Procurador-Geral do Município, com as razões de seu proceder;"
+ },
+ {
+  "id": "procuradoria-051",
+  "lei": "procuradoria",
+  "artigo": "23-W",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a jornada regular do Procurador Municipal é de",
+  "alternativas": [
+   "vinte horas semanais, facultada a ampliação para trinta horas.",
+   "trinta horas semanais, facultada a ampliação para quarenta horas.",
+   "trinta horas semanais, vedada a ampliação.",
+   "quarenta horas semanais, facultada a redução para trinta horas.",
+   "quarenta horas semanais, vedada a redução."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 23-W fixa 30 horas. A ampliação para 40, com acréscimo proporcional, depende de requerimento do Procurador e anuência do Procurador-Geral (§ 2º).",
+  "trecho": "O Procurador Municipal está submetido à jornada de trabalho de 30 (trinta) horas semanais"
+ },
+ {
+  "id": "procuradoria-052",
+  "lei": "procuradoria",
+  "artigo": "23-W",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a jornada ampliada do Procurador Municipal pode ser revertida",
+  "alternativas": [
+   "somente a pedido do Procurador.",
+   "a qualquer tempo, a pedido do Procurador ou de ofício, por decisão motivada do Procurador-Geral.",
+   "somente após um ano de jornada ampliada.",
+   "a qualquer tempo, de ofício, por decisão do Procurador-Geral, sem necessidade de motivação ou publicação.",
+   "somente por decisão do Conselho Superior."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 23-W, § 3º, admite as duas formas. A reversão de ofício precisa ser motivada, e o ato deve ser publicado no Diário Oficial.",
+  "trecho": "poderá ser revertida, a qualquer tempo, a pedido do Procurador Municipal, ou de ofício, por decisão motivada do Procurador-Geral do Município"
+ },
+ {
+  "id": "procuradoria-053",
+  "lei": "procuradoria",
+  "artigo": "23-Q",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, a Gratificação de Metas Jurídicas (GMJ) é devida ao Procurador-Geral, ao Subprocurador-Geral e aos Procuradores Municipais no percentual de até",
+  "alternativas": [
+   "50% do vencimento auferido no mês de referência.",
+   "10% do vencimento auferido no mês de referência.",
+   "25% do vencimento auferido no mês de referência.",
+   "30% da remuneração anual.",
+   "100% do vencimento auferido no mês de referência."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 23-Q, II, limita a GMJ a 50%, conforme o desempenho coletivo. A gratificação dos servidores de apoio é a GAAJ (inciso I).",
+  "trecho": "Gratificação de Metas Jurídicas – GMJ, no percentual de até 50% (cinquenta por cento) do vencimento auferido no mês de referência"
+ },
+ {
+  "id": "procuradoria-054",
+  "lei": "procuradoria",
+  "artigo": "23-Q",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Complementar nº 4.397/2022, de Santa Luzia, as metas relativas à Gratificação por Auxílio à Atividade Jurídica (GAAJ) e à Gratificação de Metas Jurídicas (GMJ) são estabelecidas por",
+  "alternativas": [
+   "decreto do Chefe do Poder Executivo.",
+   "portaria do Procurador-Geral.",
+   "resolução do Conselho Superior.",
+   "lei complementar específica.",
+   "resolução da Câmara Municipal."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 23-Q, parágrafo único, prevê decreto do Chefe do Executivo, com texto sugerido pela PGM e auxílio do Conselho Superior.",
+  "trecho": "As metas tratadas nesse artigo serão estabelecidas em Decreto do Chefe do Poder Executivo"
+ },
+ {
+  "id": "procuradoria-055",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o funcionamento do Conselho Superior da Procuradoria-Geral, nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- O Conselho pode ser convocado extraordinariamente por seu Presidente ou pela maioria dos seus membros.\nII- Na ausência ou no impedimento do Procurador-Geral, a presidência cabe ao Procurador eleito mais votado.\nIII- As decisões são tomadas pela maioria dos membros, dispensada a motivação.\nIV- Qualquer membro da Procuradoria pode assistir às reuniões extraordinárias e solicitar a palavra.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e IV, apenas.",
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "A",
+  "explicacao": "A II erra porque o substituto na presidência é o Subprocurador-Geral (art. 17, § 4º). A III erra porque as decisões devem ser motivadas e publicadas (§ 8º). A I está no art. 17, § 7º, e a IV, no § 9º.",
+  "trecho": "O Conselho Superior da Procuradoria Geral do Município poderá ser convocado extraordinariamente por seu Presidente ou pela maioria dos seus membros.",
+  "apoio": [
+   {
+    "artigo": "17",
+    "trecho": "As decisões do Conselho, tomadas pela maioria dos seus membros, serão motivadas e publicadas."
+   },
+   {
+    "artigo": "17",
+    "trecho": "O Subprocurador-Geral substituirá o Procurador-Geral na presidência do Conselho, na sua ausência ou impedimento."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-056",
+  "lei": "procuradoria",
+  "artigo": "17",
+  "assunto": "Conselho Superior",
+  "nivel": "Difícil",
+  "enunciado": "Na data da sessão ordinária do Conselho Superior da PGM de Santa Luzia, o Procurador-Geral estava em viagem oficial e um dos dois Procuradores eleitos faltou por doença. Compareceram o Subprocurador-Geral e o outro Procurador eleito. De acordo com a Lei Complementar nº 4.397/2022, a sessão",
+  "alternativas": [
+   "não pode ser instalada, pois a lei exige a presença de todos os membros nas sessões ordinárias.",
+   "não pode ser instalada, pois somente o Procurador-Geral pode presidir o Conselho, vedada a substituição.",
+   "pode ser instalada, sob a presidência do Procurador eleito, pois o Subprocurador-Geral atua ali como ouvinte.",
+   "pode ser instalada, sob a presidência do Subprocurador-Geral, pois está presente a maioria dos membros.",
+   "pode ser instalada com qualquer número de presentes, desde que o Prefeito ratifique depois as decisões."
+  ],
+  "correta": "D",
+  "explicacao": "O Conselho tem três membros e se instala com a maioria deles (art. 17, § 5º). O Subprocurador-Geral substitui o Procurador-Geral na presidência (§ 4º), de modo que há dois dos três. Essa regra da presidência não depende do prazo de dez dias úteis do art. 7º, XVII, que trata da substituição no cargo.",
+  "trecho": "instaladas com a presença da maioria de seus membros.",
+  "apoio": [
+   {
+    "artigo": "17",
+    "trecho": "O Subprocurador-Geral substituirá o Procurador-Geral na presidência do Conselho, na sua ausência ou impedimento."
+   },
+   {
+    "artigo": "17",
+    "trecho": "composto pelo Procurador-Geral, que o presidirá, e por 2 (dois) Procuradores Municipais"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-057",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Difícil",
+  "enunciado": "A respeito da divisão de competências entre o Conselho Superior e o Procurador-Geral, analise as assertivas, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Cabe ao Conselho regulamentar as normas de lotação e relotação dos Procuradores Municipais.\nII- Cabe ao Procurador-Geral expedir os atos de lotação e de designação dos Procuradores.\nIII- Cabe ao Conselho autorizar as despesas e ordenar os empenhos na gestão da PGM.\nIV- Cabe ao Procurador-Geral aprovar a lista de antiguidade dos membros da PGM.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "III e IV, apenas.",
+   "I e II, apenas.",
+   "I, II e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "O Conselho regulamenta as normas de lotação (art. 18, XXI) e o Procurador-Geral expede os atos (art. 6º, XV). A III descreve competência do Procurador-Geral (art. 6º, XIX) e a IV, do Conselho (art. 18, VI).",
+  "trecho": "regulamentar as normas de lotação e relotação dos Procuradores Municipais;",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "expedir atos de lotação e de designação dos Procuradores do Município e demais servidores lotados na Procuradoria;"
+   },
+   {
+    "artigo": "6",
+    "trecho": "autorizar as despesas e ordenar os empenhos na gestão da PGM;"
+   },
+   {
+    "artigo": "18",
+    "trecho": "aprovar a lista de antiguidade dos membros da PGM e decidir sobre as reclamações a ela concernentes;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-058",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Difícil",
+  "enunciado": "Sobre a atuação do Conselho Superior da PGM em matéria disciplinar, analise as assertivas, nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Pode recomendar ao Procurador-Geral a instauração de processo disciplinar contra membros da Procuradoria, mas não contra os demais servidores dela.\nII- Conhece e se manifesta sobre recurso contra decisão em processo administrativo disciplinar contra membro da PGM.\nIII- Manifesta-se sobre pedido de revisão de processo administrativo disciplinar.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, apenas.",
+   "II, apenas.",
+   "II e III, apenas.",
+   "I e III, apenas.",
+   "I, II e III."
+  ],
+  "correta": "C",
+  "explicacao": "A I está errada porque a recomendação alcança membros e servidores da Procuradoria (art. 18, VII). As outras reproduzem os incisos VIII e IX.",
+  "trecho": "recomendar ao Procurador-Geral a instauração de processo disciplinar contra membros e servidores da Procuradoria;",
+  "apoio": [
+   {
+    "artigo": "18",
+    "trecho": "conhecer e manifestar sobre recurso contra decisão em processo administrativo disciplinar contra membro da PGM;"
+   },
+   {
+    "artigo": "18",
+    "trecho": "manifestar sobre pedido de revisão de processo administrativo disciplinar;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-059",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Médio",
+  "enunciado": "Renata, Procuradora do Município de Santa Luzia, foi ofendida por um particular durante audiência em que atuava no exercício do cargo, mas nada requereu à PGM. De acordo com a Lei Complementar nº 4.397/2022, o desagravo",
+  "alternativas": [
+   "pode ser promovido de ofício pelo Conselho Superior, que também oficiará às autoridades competentes.",
+   "depende de requerimento escrito da Procuradora, sem o qual o Conselho Superior não pode agir em seu favor.",
+   "compete ao Prefeito, mediante proposta do Procurador-Geral aprovada pelo Conselho Superior.",
+   "compete à Coordenação Jurídica Contenciosa, por se tratar de ofensa ocorrida em juízo.",
+   "é incabível, pois a lei só o prevê quando a ofensa parte de outro agente público."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 18, XV, encarrega o Conselho Superior de desagravar o Procurador ofendido no exercício do cargo, a pedido ou de ofício. A falta de requerimento não impede a medida.",
+  "trecho": "tutelar as prerrogativas funcionais, desagravando, a pedido ou de ofício, o Procurador do Município ofendido no exercício de seu cargo e oficiando as autoridades competentes;"
+ },
+ {
+  "id": "procuradoria-060",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Conselho Superior",
+  "nivel": "Difícil",
+  "enunciado": "Paulo, Procurador Municipal de Santa Luzia, pediu afastamento do cargo. Quanto às manifestações previstas na Lei Complementar nº 4.397/2022 sobre esse pedido, é CORRETO afirmar que",
+  "alternativas": [
+   "o Subprocurador-Geral se manifesta previamente, e o Conselho Superior, somente se houver recurso do interessado.",
+   "o Conselho Superior se manifesta somente depois de concedido o afastamento, para fins de registro.",
+   "o Conselho Superior se manifesta previamente, e o Procurador-Geral, sobre a oportunidade e a conveniência.",
+   "o Procurador-Geral está dispensado de manifestação, pois a matéria é exclusiva do Conselho Superior.",
+   "o Coordenador se manifesta sobre a oportunidade e a conveniência, e o Diretor Administrativo, previamente."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 18, XXII, prevê a manifestação prévia do Conselho Superior. O art. 6º, V, atribui ao Procurador-Geral manifestar sua posição sobre a oportunidade e a conveniência do afastamento.",
+  "trecho": "manifestar-se previamente sobre os pedidos de afastamento e licença dos Procuradores Municipais.",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "manifestar administrativamente sua posição acerca da oportunidade e conveniência dos afastamentos de quaisquer dos membros pertencentes à estrutura organizacional da Procuradoria;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-061",
+  "lei": "procuradoria",
+  "artigo": "18",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Difícil",
+  "enunciado": "O Município de Santa Luzia pretende realizar concurso para Procurador Municipal. Conforme a Lei Complementar nº 4.397/2022, analise as assertivas:\nI- Cabe ao Procurador-Geral propor ao Chefe do Poder Executivo a abertura do concurso.\nII- Cabe ao Conselho Superior indicar representantes da PGM para integrar a Comissão de Concurso.\nIII- A participação da OAB/MG no concurso é obrigatória.\nIV- O concurso pode limitar-se a uma prova objetiva e à avaliação de títulos.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I e II, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A III está errada porque a OAB/MG apenas poderá participar (art. 23-A, § 2º); a participação obrigatória é regra da Constituição para os Procuradores dos Estados e do Distrito Federal (art. 132). A IV está errada porque a fase discursiva também é obrigatória (art. 23-A, § 3º). A I está no art. 6º, IX, e a II, no art. 18, X.",
+  "trecho": "opinar sobre a organização de concurso para ingresso na carreira e indicar representantes da PGM para integrar a Comissão de Concurso;",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "propor ao Chefe do Poder Executivo a abertura de concursos para provimento de cargos de Procurador Municipal"
+   },
+   {
+    "artigo": "23-A",
+    "trecho": "poderá contar com a participação da respectiva Entidade de Classe – OAB/MG."
+   },
+   {
+    "artigo": "23-A",
+    "trecho": "O concurso deverá contar no mínimo com as seguintes fases: I – objetiva; II – discursiva; e III – avaliação de títulos."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-062",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Difícil",
+  "enunciado": "O parecer de Carla, Procuradora Municipal de Santa Luzia, foi ratificado pelo Coordenador da área, que considerou o entendimento útil para casos futuros. De acordo com a Lei Complementar nº 4.397/2022, a manifestação ratificada será remetida",
+  "alternativas": [
+   "ao Subprocurador-Geral, para que edite a súmula administrativa, com ciência posterior ao Conselho Superior e ao Prefeito.",
+   "ao Conselho Superior, para análise sobre sugestão de súmula administrativa ou entendimento vinculante pelo Procurador-Geral.",
+   "ao Prefeito, para que edite decreto com efeito vinculante para as Secretarias e para as entidades da Administração Indireta.",
+   "às demais Coordenações, cuja aprovação unânime converte o parecer em súmula administrativa, sem ato do Procurador-Geral.",
+   "à Diretoria Administrativa, para publicação imediata como tese institucional, independentemente de outra aprovação."
+  ],
+  "correta": "B",
+  "explicacao": "É o caminho do art. 21, § 1º: Coordenador ratifica, Conselho Superior analisa a sugestão e o Procurador-Geral edita. O art. 20 confirma que a tese depende da aprovação do Procurador-Geral.",
+  "trecho": "A manifestação do Procurador Municipal poderá ser ratificada pelo respectivo Coordenador, quando será remetida ao Conselho Superior da Procuradoria-Geral do Município, para que analise sobre sugestão de edição de súmula administrativa ou entendimento vinculante pelo Procurador-Geral.",
+  "apoio": [
+   {
+    "artigo": "20",
+    "trecho": "mediante aprovação de seu texto pelo Procurador-Geral e sugestão do Conselho Superior da Procuradoria-Geral."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-063",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Difícil",
+  "enunciado": "Por discordar da tese do parecer de um Procurador Municipal, o Coordenador designou outro Procurador para o caso. O segundo parecer, porém, adotou a mesma tese do primeiro, e a discordância do Coordenador permaneceu. Nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia, o Coordenador poderá",
+  "alternativas": [
+   "emitir parecer próprio e encaminhá-lo para análise da Diretoria Administrativa.",
+   "emitir parecer próprio e encaminhá-lo para análise do Procurador-Geral.",
+   "determinar que o segundo Procurador reformule o parecer, conforme a orientação da chefia.",
+   "anular os dois pareceres e submeter a questão à decisão do Prefeito.",
+   "representar contra os dois Procuradores, por descumprimento de ordem superior."
+  ],
+  "correta": "B",
+  "explicacao": "Depois da nova designação, se a discordância permanece, aplica-se o art. 21, § 4º: parecer próprio, enviado ao Procurador-Geral. O envio ao Subprocurador-Geral é da etapa anterior (§ 3º), e nenhum Procurador é obrigado a mudar a tese.",
+  "trecho": "Diante da nova designação, permanecendo discordância quanto à tese jurídica adotada, poderá o Coordenador manifestar seu entendimento em parecer próprio, encaminhando-o para análise do Procurador-Geral.",
+  "apoio": [
+   {
+    "artigo": "21",
+    "trecho": "O Procurador Municipal tem independência funcional em seus pareceres e demais peças de conteúdo jurídico."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-064",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Médio",
+  "enunciado": "Marcos, Procurador Municipal de Santa Luzia, percebeu que a mesma questão jurídica se repete em dezenas de processos da PGM e deseja que seja proposta uma tese uniforme. Conforme o art. 21 da Lei Complementar nº 4.397/2022, ele poderá",
+  "alternativas": [
+   "provocar a Coordenação respectiva, para que analise o encaminhamento da proposta.",
+   "fixar ele próprio a tese, que vinculará os demais Procuradores.",
+   "submeter a proposta à votação de todos os Procuradores Municipais, em assembleia.",
+   "requerer ao Prefeito a edição de decreto que uniformize a matéria.",
+   "suspender os processos repetidos até que o Conselho Superior delibere."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 21, § 5º, permite ao Procurador provocar a Coordenação respectiva nas demandas repetidas. A independência funcional não lhe dá poder de fixar tese para os colegas.",
+  "trecho": "Em demandas que se repetem na PGM, poderá o Procurador Municipal provocar a Coordenação respectiva para que analise sobre encaminhamento de proposta de tese jurídica uniforme."
+ },
+ {
+  "id": "procuradoria-065",
+  "lei": "procuradoria",
+  "artigo": "21",
+  "assunto": "Pareceres e independência técnica",
+  "nivel": "Difícil",
+  "enunciado": "Sobre a obtenção de informações junto aos órgãos municipais, analise as assertivas, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Em caso de urgência, a requisição da PGM a órgão da Administração Municipal pode ser feita por meio digital.\nII- Para obter de órgão do Poder Executivo informações que instruam processo, o Procurador Municipal depende de pedido assinado pelo Coordenador.\nIII- O desatendimento injustificado do pedido do Procurador, no prazo legal, pode gerar penalidades administrativas e cíveis.\nIV- As penalidades são aplicadas de imediato, com defesa apenas posterior.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "III e IV, apenas.",
+   "I e III, apenas.",
+   "I, II e III, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A II erra porque o Procurador pode requerer as informações diretamente (art. 21, § 6º). A IV erra porque o § 7º exige procedimento regular, com contraditório e ampla defesa. A I está no art. 5º, XVI, e a III, no art. 21, § 7º.",
+  "trecho": "O Procurador Municipal poderá requerer diretamente aos demais órgãos municipais do Poder Executivo a apresentação de informações",
+  "apoio": [
+   {
+    "artigo": "21",
+    "trecho": "ensejará penalidades administrativas e/ou cíveis previstas na legislação decorrentes de danos resultantes de sua omissão, respeitado regular procedimento administrativo que assegure o contraditório e a ampla defesa."
+   },
+   {
+    "artigo": "5",
+    "trecho": "podendo a requisição, em caso de urgência, ser feita por meio digital;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-066",
+  "lei": "procuradoria",
+  "artigo": "7",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Médio",
+  "enunciado": "De acordo com a Lei Complementar nº 4.397/2022, de Santa Luzia, compete ao Subprocurador-Geral, EXCETO:",
+  "alternativas": [
+   "Supervisionar os serviços das coordenações e setores integrantes da PGM.",
+   "Apresentar temas controvertidos ao Conselho, para a elaboração de súmulas administrativas.",
+   "Acompanhar e cobrar o cumprimento das obrigações assumidas junto aos órgãos de controle externo.",
+   "Uniformizar o posicionamento jurídico na Subprocuradoria-Geral.",
+   "Homologar as teses institucionais aprovadas com o auxílio do Conselho."
+  ],
+  "correta": "E",
+  "explicacao": "Homologar teses institucionais compete ao Procurador-Geral (art. 6º, X). As demais estão no art. 7º, incisos I, IV, XIII e X.",
+  "trecho": "supervisionar os serviços das coordenações e setores integrantes da PGM;",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "homologar as teses institucionais aprovadas com o auxilio do Conselho de Procuradores;"
+   },
+   {
+    "artigo": "7",
+    "trecho": "acompanhar e cobrar o cumprimento das obrigações assumidas junto aos órgãos de controle externo;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-067",
+  "lei": "procuradoria",
+  "artigo": "6",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Médio",
+  "enunciado": "Compete ao Procurador-Geral do Município, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia, EXCETO:",
+  "alternativas": [
+   "Decidir sobre a propositura de ação rescisória, segundo a conveniência do interesse público.",
+   "Avocar a competência dos Procuradores Municipais, em casos específicos.",
+   "Elaborar a lista tríplice destinada à promoção por merecimento.",
+   "Autorizar as despesas e ordenar os empenhos na gestão da PGM.",
+   "Revisar, quando necessário, os pareceres emitidos pelos Procuradores Municipais."
+  ],
+  "correta": "C",
+  "explicacao": "A lista tríplice é elaborada pelo Conselho Superior (art. 18, V). As demais competências estão no art. 6º, incisos VII, XII, XIX e XI.",
+  "trecho": "avocar a competência dos procuradores municipais, em casos específicos;",
+  "apoio": [
+   {
+    "artigo": "18",
+    "trecho": "elaborar lista tríplice destinada à promoção por merecimento;"
+   },
+   {
+    "artigo": "6",
+    "trecho": "revisar, sempre que se fizer necessário, os pareceres emitidos pelos procuradores municipais;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-068",
+  "lei": "procuradoria",
+  "artigo": "6",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Difícil",
+  "enunciado": "Na PGM de Santa Luzia, sem que houvesse delegação ou substituição, foram praticados os seguintes atos:\nI. O Coordenador Jurídico Fiscal avocou demanda distribuída a Procurador integrante de sua Coordenação.\nII. O Subprocurador-Geral homologou tese institucional.\nIII. O Conselho Superior expediu ato de lotação de um servidor da Procuradoria.\nIV. O Procurador-Geral avocou, em caso específico, a competência de um Procurador Municipal.\nConforme a Lei Complementar nº 4.397/2022, houve usurpação de competência nos atos descritos em:",
+  "alternativas": [
+   "I e II, apenas.",
+   "I e IV, apenas.",
+   "III e IV, apenas.",
+   "II e III, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "Homologar teses e expedir atos de lotação competem ao Procurador-Geral (art. 6º, X e XV). O Coordenador pode avocar demandas de sua Coordenação (art. 9º, XV), e o Procurador-Geral, a competência dos Procuradores (art. 6º, XII).",
+  "trecho": "expedir atos de lotação e de designação dos Procuradores do Município e demais servidores lotados na Procuradoria;",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "homologar as teses institucionais aprovadas com o auxilio do Conselho de Procuradores;"
+   },
+   {
+    "artigo": "6",
+    "trecho": "avocar a competência dos procuradores municipais, em casos específicos;"
+   },
+   {
+    "artigo": "9",
+    "trecho": "avocar todas as competências e demandas dos integrantes da Coordenação a ele subordinada."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-069",
+  "lei": "procuradoria",
+  "artigo": "7",
+  "assunto": "Procurador-Geral e Subprocurador-Geral",
+  "nivel": "Difícil",
+  "enunciado": "O Procurador-Geral do Município de Santa Luzia ausentou-se duas vezes no ano. Na primeira, por 6 dias úteis, solicitou por escrito que o Subprocurador-Geral o substituísse. Na segunda, por 12 dias úteis, nada solicitou. De acordo com a Lei Complementar nº 4.397/2022, a substituição pelo Subprocurador-Geral é cabível",
+  "alternativas": [
+   "apenas na primeira ausência.",
+   "apenas na segunda ausência.",
+   "em nenhuma das ausências, pois exige ato do Prefeito.",
+   "em nenhuma das ausências, pois cabe ao Conselho Superior escolher o substituto.",
+   "nas duas ausências."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 7º, XVII, prevê duas hipóteses: ausência superior a 10 dias úteis, sem necessidade de pedido, e ausência eventual, quando o Procurador-Geral a solicita por escrito. Cada ausência se encaixa em uma delas.",
+  "trecho": "substituir o Procurador-Geral do Município em suas atribuições em caso de ausências e impedimentos temporários superiores a 10 (dez) dias úteis ou eventuais quando solicitado por escrito pelo próprio Procurador-Geral."
+ },
+ {
+  "id": "procuradoria-070",
+  "lei": "procuradoria",
+  "artigo": "8",
+  "assunto": "Coordenações",
+  "nivel": "Difícil",
+  "enunciado": "Lívia tomou posse como Procuradora Municipal de Santa Luzia, completou 14 meses de efetivo exercício e ainda está em estágio probatório, com jornada de 30 horas semanais. Cogita-se sua designação para Coordenadora Jurídica. Nos termos da Lei Complementar nº 4.397/2022, ela",
+  "alternativas": [
+   "pode exercer a função e, nela, manterá a jornada de 30 horas semanais.",
+   "não pode exercer a função, por ainda não ter adquirido estabilidade.",
+   "não pode exercer a função, por não ter completado dois anos de efetivo exercício.",
+   "só pode exercer a função se nenhum Procurador estável aceitar a designação.",
+   "pode exercer a função e, nela, cumprirá 40 horas semanais."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 8º exige o cargo de Procurador Municipal e mais de 1 ano de efetivo exercício, sem falar em estabilidade. A jornada do Coordenador é de 40 horas (§ 2º), diferente da jornada regular de 30 horas do art. 23-W.",
+  "trecho": "ser ocupante do cargo de Procurador Municipal e contar com mais de 1 (um) ano de efetivo exercício.",
+  "apoio": [
+   {
+    "artigo": "8",
+    "trecho": "O Coordenador Jurídico exercerá carga horária de 40 (quarenta) horas semanais."
+   },
+   {
+    "artigo": "23-W",
+    "trecho": "O Procurador Municipal está submetido à jornada de trabalho de 30 (trinta) horas semanais"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-071",
+  "lei": "procuradoria",
+  "artigo": "13",
+  "assunto": "Coordenações",
+  "nivel": "Difícil",
+  "enunciado": "Considere as correspondências entre atividades e Coordenações da PGM, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Coordenar pesquisas para medidas de suspensão de liminares, em caso de grave lesão à ordem pública: Coordenação Contenciosa.\nII- Coordenar a cobrança administrativa da dívida ativa tributária: Coordenação Contenciosa.\nIII- Analisar e responder os ofícios encaminhados pela Câmara de Vereadores: Coordenação Consultiva e Legislativa.\nIV- Exarar pareceres nas dispensas e inexigibilidades de licitação: Coordenação Consultiva e Legislativa.\nV- Determinar a distribuição de novas execuções fiscais: Coordenação Fiscal.\nEstão CORRETAS as correspondências:",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "I, III e V, apenas.",
+   "II, IV e V, apenas.",
+   "III, IV e V, apenas.",
+   "I, II, III e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A cobrança administrativa e judicial da dívida ativa tributária é da Coordenação Fiscal (art. 13, V), o que torna a II errada. Os pareceres em dispensas e inexigibilidades são da Coordenação de Licitação e Contratos (art. 11, II), o que torna a IV errada. As certas são a I (art. 12, XXI), a III (art. 10, § 2º, VII) e a V (art. 13, VI).",
+  "trecho": "coordenar a cobrança administrativa e judicial da dívida ativa tributária;",
+  "apoio": [
+   {
+    "artigo": "11",
+    "trecho": "nas dispensas e inexigibilidades"
+   },
+   {
+    "artigo": "10",
+    "trecho": "analisar e responder os ofícios e demais comunicações encaminhadas pela Câmara de Vereadores;"
+   },
+   {
+    "artigo": "12",
+    "trecho": "coordenar pesquisa e estudos para ingresso de ações específicas e medidas atinentes à suspensão de liminares"
+   },
+   {
+    "artigo": "13",
+    "trecho": "determinar a distribuição de novas execuções fiscais;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-072",
+  "lei": "procuradoria",
+  "artigo": "12",
+  "assunto": "Coordenações",
+  "nivel": "Médio",
+  "enunciado": "O Prefeito de Santa Luzia declarou um terreno de utilidade pública, e o proprietário não aceitou acordo. Conforme a Lei Complementar nº 4.397/2022, avaliar a viabilidade e o direcionamento da ação expropriatória compete à Coordenação Jurídica",
+  "alternativas": [
+   "Fiscal.",
+   "Contenciosa.",
+   "Consultiva e Legislativa.",
+   "de Licitação e Contratos.",
+   "de Acompanhamento do Controle Externo."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 12, XII, entrega à Coordenação Contenciosa a viabilidade, o direcionamento e o acompanhamento das ações expropriatórias. A Consultiva cuida de assessoramento e da atividade legislativa (art. 10).",
+  "trecho": "avaliar a viabilidade, direcionamento, bem como acompanhamento das ações expropriatórias, atendendo às declarações de utilidade pública do Chefe do Poder Executivo;"
+ },
+ {
+  "id": "procuradoria-073",
+  "lei": "procuradoria",
+  "artigo": "13",
+  "assunto": "Coordenações",
+  "nivel": "Médio",
+  "enunciado": "Comprovou-se devidamente que é inexigível um crédito tributário cuja execução fiscal já havia sido ajuizada pelo Município de Santa Luzia. De acordo com a Lei Complementar nº 4.397/2022, a sustação da cobrança",
+  "alternativas": [
+   "compete à Coordenação Fiscal, mesmo depois do ajuizamento.",
+   "compete à Coordenação Fiscal, mas só antes do ajuizamento.",
+   "compete à Coordenação Contenciosa, por já existir processo judicial.",
+   "compete ao Conselho Superior, por envolver renúncia de receita.",
+   "é vedada, restando ao Município aguardar a sentença."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 13, XV, permite à Coordenação Fiscal sustar a cobrança da dívida ativa antes ou depois de ajuizada, quando a inexigibilidade for devidamente comprovada.",
+  "trecho": "sustar a cobrança da dívida ativa, antes ou depois de ajuizada, ou o seu cancelamento, nos casos de inexigibilidade devidamente comprovada;"
+ },
+ {
+  "id": "procuradoria-074",
+  "lei": "procuradoria",
+  "artigo": "13-A",
+  "assunto": "Coordenações",
+  "nivel": "Difícil",
+  "enunciado": "O Tribunal de Contas solicitou esclarecimentos ao Município sobre uma licitação. A respeito da atuação da PGM perante os órgãos de controle externo, analise as assertivas, nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- A resposta compete exclusivamente à Coordenação de Licitação e Contratos, por ser o tema de sua área.\nII- A Coordenação de Acompanhamento do Controle Externo pode elaborar a resposta com o auxílio da Coordenação afeta ao tema.\nIII- Podem ser requisitadas informações às Secretarias envolvidas com a matéria.\nIV- As obrigações assumidas com os órgãos de controle devem ser informadas aos demais setores da PGM.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A I está errada: a resposta é competência da Coordenação de Acompanhamento do Controle Externo (art. 13-A, I) e também do Subprocurador-Geral (art. 7º, XI). A Coordenação do tema apenas auxilia ou subsidia. A II, a III e a IV estão no art. 13-A, incisos I, IV e V.",
+  "trecho": "elaborar resposta aos órgãos de controle externo, podendo valer-se do auxílio da Coordenação afeta ao tema;",
+  "apoio": [
+   {
+    "artigo": "13-A",
+    "trecho": "podendo requisitar informações e demais posicionamentos necessários das secretarias envolvidas com as matérias demandadas;"
+   },
+   {
+    "artigo": "13-A",
+    "trecho": "manter controle das obrigações assumidas com os órgãos de controle externo, publicizando-as e informando aos demais setores da PGM."
+   },
+   {
+    "artigo": "7",
+    "trecho": "elaborar resposta aos órgãos de controle externo, podendo valer-se do auxílio da Coordenação afeta ao tema;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-075",
+  "lei": "procuradoria",
+  "artigo": "5",
+  "assunto": "Natureza e competências",
+  "nivel": "Médio",
+  "enunciado": "Em relação às competências da PGM previstas na Lei Complementar nº 4.397/2022, de Santa Luzia, NÃO é correto afirmar:",
+  "alternativas": [
+   "A análise da juridicidade de convênios e contratos administrativos é feita após a sua assinatura.",
+   "A PGM pode avocar o exame de processo administrativo em que haja interesse de órgão municipal.",
+   "A PGM exerce a função de órgão central de Consultoria Jurídica do Município.",
+   "A PGM promove, de forma amigável ou judicial, as desapropriações de interesse público definidas pelo Município.",
+   "A PGM mantém coletânea atualizada de legislação, que serve também à informação da população."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 5º, VI, exige que a análise de convênios, contratos, parcerias e aditivos seja prévia à assinatura. As demais frases correspondem aos incisos XVII, XVIII, III e X.",
+  "trecho": "analisar a juridicidade dos convênios, contratos administrativos e parcerias, bem como pedidos de apostilas e aditivos, previamente à sua assinatura;",
+  "apoio": [
+   {
+    "artigo": "5",
+    "trecho": "avocar o exame de qualquer processo, administrativo ou judicial, em que haja interesse de órgão da Administração Pública Municipal;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-076",
+  "lei": "procuradoria",
+  "artigo": "14",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "Compete à Diretoria de Administração da PGM, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia, EXCETO:",
+  "alternativas": [
+   "Realizar o controle patrimonial do órgão.",
+   "Solicitar, acompanhar e gerir o Fundo Rotativo.",
+   "Levantar as necessidades de materiais e definir a programação de compras.",
+   "Acompanhar a execução e o vencimento de contratos e convênios.",
+   "Supervisionar os serviços das Coordenações Jurídicas."
+  ],
+  "correta": "E",
+  "explicacao": "Supervisionar os serviços das coordenações é tarefa do Subprocurador-Geral (art. 7º, I). As demais estão no art. 14, incisos VI, XVII, X e VIII.",
+  "trecho": "realizar o controle patrimonial do órgão",
+  "apoio": [
+   {
+    "artigo": "7",
+    "trecho": "supervisionar os serviços das coordenações e setores integrantes da PGM;"
+   },
+   {
+    "artigo": "14",
+    "trecho": "solicitar, acompanhar e gerir o Fundo Rotativo;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-077",
+  "lei": "procuradoria",
+  "artigo": "32",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Médio",
+  "enunciado": "A Lei Complementar nº 4.397/2022, de Santa Luzia, fixa uma distribuição mínima de Assessores de Procurador entre as Coordenações. Quanto aos demais ocupantes desse cargo, a lotação será feita",
+  "alternativas": [
+   "em partes iguais entre as Coordenações, por sorteio.",
+   "conforme a escolha do próprio Assessor, por ordem de antiguidade no cargo.",
+   "de acordo com a necessidade do serviço, a critério do Procurador-Geral.",
+   "nas Secretarias Municipais, a critério do Chefe do Poder Executivo.",
+   "exclusivamente no Gabinete do Procurador-Geral, vedada a vinculação a Procurador."
+  ],
+  "correta": "C",
+  "explicacao": "É a regra do art. 32, § 2º. O Assessor ficará vinculado a Procurador Municipal efetivo, ao Subprocurador-Geral ou ao Procurador-Geral.",
+  "trecho": "Os demais ocupantes do cargo de Assessor de Procurador serão lotados de acordo com a necessidade do serviço, a critério do Procurador-Geral"
+ },
+ {
+  "id": "procuradoria-078",
+  "lei": "procuradoria",
+  "artigo": "5-A",
+  "assunto": "Estrutura e pessoal",
+  "nivel": "Difícil",
+  "enunciado": "Henrique, Procurador Municipal de Santa Luzia, foi designado para ter exercício no Instituto Municipal de Previdência e Assistência Social (IMPAS). Analise as assertivas, conforme a Lei Complementar nº 4.397/2022:\nI- A designação para o IMPAS transfere a sua lotação para a autarquia.\nII- No plano técnico, ele se subordina aos Coordenadores Jurídicos da PGM, conforme a área de atuação.\nIII- Ele perde o direito à Gratificação de Metas Jurídicas (GMJ), restrita a quem atua na sede da PGM.\nIV- Ele conserva os direitos e as vantagens do seu cargo.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e IV, apenas.",
+   "II e III, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A I erra porque a lotação permanece na PGM (arts. 5º-A e 23-B). A III erra porque o art. 23-Q, II, estende a GMJ aos Procuradores em exercício em outros órgãos e entidades da Administração Municipal. A II está no art. 5º-A, § 1º, e a IV, no caput do mesmo artigo.",
+  "trecho": "permanecendo o seu local de lotação na PGM e todos os direitos e vantagens devidas ao seu cargo.",
+  "apoio": [
+   {
+    "artigo": "5-A",
+    "trecho": "tecnicamente, conforme a área de atuação, aos Coordenadores Jurídicos."
+   },
+   {
+    "artigo": "23-B",
+    "trecho": "Os Procuradores Municipais serão lotados exclusivamente na Procuradoria-Geral do Município."
+   },
+   {
+    "artigo": "23-Q",
+    "trecho": "aos Procuradores Municipais em efetivo exercício na Procuradoria-Geral do Município ou em outros órgãos e entidades da Administração Municipal"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-079",
+  "lei": "procuradoria",
+  "artigo": "23-T",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Médio",
+  "enunciado": "São garantias e prerrogativas dos Procuradores Municipais expressas no art. 23-T da Lei Complementar nº 4.397/2022, de Santa Luzia, EXCETO:",
+  "alternativas": [
+   "Intimação pessoal em qualquer processo e grau de jurisdição.",
+   "Inamovibilidade, salvo por motivo de interesse público.",
+   "Irredutibilidade de vencimentos, nos termos da Constituição Federal.",
+   "Inviolabilidade pelo teor de seus pareceres, nos limites da independência técnica.",
+   "Uso dos meios de comunicação municipais, quando o interesse do serviço o exigir."
+  ],
+  "correta": "B",
+  "explicacao": "A inamovibilidade não consta do art. 23-T. As demais estão nos incisos V, XI, II e X.",
+  "trecho": "receber intimação pessoal em qualquer processo e grau de jurisdição ou instância administrativa;",
+  "apoio": [
+   {
+    "artigo": "23-T",
+    "trecho": "ter garantida a irredutibilidade de vencimentos, nos termos da Constituição Federal;"
+   },
+   {
+    "artigo": "23-T",
+    "trecho": "utilizar-se dos meios de comunicação municipais quando o interesse do serviço o exigir;"
+   },
+   {
+    "artigo": "23-T",
+    "trecho": "gozar de inviolabilidade pelas opiniões e teses jurídicas que externar"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-080",
+  "lei": "procuradoria",
+  "artigo": "23-T",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Difícil",
+  "enunciado": "Após vitória do Município de Santa Luzia em uma ação, quatro pessoas que trabalharam no caso pediram participação nos honorários advocatícios: Sílvia, Procuradora Municipal; Otávio, Subprocurador-Geral; Diego, Assessor de Procurador; e Márcia, Diretora Administrativa da Procuradoria. Conforme a Lei Complementar nº 4.397/2022, podem receber honorários",
+  "alternativas": [
+   "Sílvia, apenas.",
+   "Sílvia e Diego, apenas.",
+   "Sílvia, Otávio e Diego, apenas.",
+   "Sílvia e Otávio, apenas.",
+   "Sílvia, Otávio, Diego e Márcia."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 23-T, XIV, reserva os honorários aos Procuradores Municipais, ao Subprocurador-Geral e ao Procurador-Geral. Os arts. 32, § 1º, e 33, parágrafo único, vedam o recebimento pelo Assessor e pelo Diretor Administrativo.",
+  "trecho": "é exclusiva e privativa dos integrantes da carreira de Procurador Municipal, do Subprocurador-Geral e do Procurador-Geral",
+  "apoio": [
+   {
+    "artigo": "32",
+    "trecho": "Aos Assessores de Procurador fica vedado recebimento de honorários advocatícios."
+   },
+   {
+    "artigo": "33",
+    "trecho": "Ao Diretor Administrativo fica vedado recebimento de honorários advocatícios."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-081",
+  "lei": "procuradoria",
+  "artigo": "23-T",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Médio",
+  "enunciado": "Fábio, Assessor de Procurador na PGM de Santa Luzia e bacharel em Direito, passou a se identificar em ofícios como “Procurador Municipal”, com a concordância de seu Coordenador. Segundo a Lei Complementar nº 4.397/2022, o uso dessa nomenclatura por Fábio é",
+  "alternativas": [
+   "regular, pois a concordância do Coordenador supre a falta de vínculo efetivo com a carreira.",
+   "regular, pois a lei exige do Assessor formação em Direito, o que o equipara aos membros da PGM.",
+   "irregular apenas em peças judiciais, sendo livre em documentos administrativos internos.",
+   "irregular apenas enquanto Fábio não comprovar dois anos de atividade jurídica.",
+   "irregular, pois ela é privativa de quem a lei indica, e o Assessor não está entre eles."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 23-T, XIV, torna a nomenclatura privativa dos integrantes da carreira, do Subprocurador-Geral e do Procurador-Geral. O Assessor é servidor de apoio (art. 4º-A, II), e a chefia não pode afastar a regra.",
+  "trecho": "assim como a nomenclatura “Procurador Municipal”, é exclusiva e privativa dos integrantes da carreira de Procurador Municipal, do Subprocurador-Geral e do Procurador-Geral",
+  "apoio": [
+   {
+    "artigo": "4-A",
+    "trecho": "II – servidores de apoio: a) Assessor de Procurador;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-082",
+  "lei": "procuradoria",
+  "artigo": "26",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Procuradores Municipais de Santa Luzia praticaram as seguintes condutas:\nI. Um advogou contra o Município em procedimento extrajudicial.\nII. Outro advogou, fora do expediente, em ação de cobrança entre particulares, sem interesse do Município.\nIII. Uma Coordenadora manteve a própria sobrinha sob sua chefia imediata.\nIV. Outro retirou documento da repartição, com prévia anuência da autoridade competente.\nSão vedadas pela Lei Complementar nº 4.397/2022 as condutas descritas em:",
+  "alternativas": [
+   "I, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas.",
+   "I e III, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "A vedação de advogar contra o Município inclui a via extrajudicial (art. 26, I), e a sobrinha é parente de terceiro grau (inciso XVI). A advocacia privada é permitida pelo art. 23, e a retirada de documento só é vedada sem anuência prévia (inciso IX).",
+  "trecho": "exercer a advocacia em processos judiciais e procedimentos extrajudiciais contra o Município de Santa Luzia;",
+  "apoio": [
+   {
+    "artigo": "26",
+    "trecho": "manter, sob sua chefia imediata, cônjuge, companheiro ou parente até o terceiro grau civil;"
+   },
+   {
+    "artigo": "26",
+    "trecho": "retirar, sem prévia anuência da autoridade competente, qualquer documento ou objeto da repartição;"
+   },
+   {
+    "artigo": "23",
+    "trecho": "O Procurador Municipal poderá exercer a advocacia privada"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-083",
+  "lei": "procuradoria",
+  "artigo": "26",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Joana, Procuradora Municipal de Santa Luzia, foi convidada para integrar a banca de um concurso em que está inscrita a irmã de seu marido. De acordo com a Lei Complementar nº 4.397/2022, a participação de Joana na banca é",
+  "alternativas": [
+   "vedada, pois a proibição alcança os parentes por afinidade até o terceiro grau.",
+   "permitida, pois a proibição alcança apenas os parentes consanguíneos.",
+   "permitida, desde que ela não corrija a prova da cunhada e comunique o fato ao Conselho Superior.",
+   "permitida, pois a proibição por afinidade se limita à linha reta.",
+   "vedada apenas se o concurso for para cargo da própria Procuradoria-Geral."
+  ],
+  "correta": "A",
+  "explicacao": "A cunhada é parente por afinidade, em linha colateral, no segundo grau. O art. 26, XIX, proíbe tanto participar da banca quanto intervir no julgamento quando concorre parente consanguíneo ou afim até o terceiro grau.",
+  "trecho": "participar de comissão ou banca de concurso, bem como intervir no seu julgamento, quando concorrer parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau, cônjuge ou companheiro."
+ },
+ {
+  "id": "procuradoria-084",
+  "lei": "procuradoria",
+  "artigo": "28",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Rafael, Procurador Municipal de Santa Luzia, recebeu processo em que há interesse de um primo, filho de seu tio. Os dois foram criados juntos, e Rafael entende que esse vínculo o inibe de atuar. Conforme a Lei Complementar nº 4.397/2022,",
+  "alternativas": [
+   "o parentesco não atinge o limite da vedação legal, mas ele deve declarar-se suspeito por foro íntimo.",
+   "ele está proibido de atuar pelo parentesco, pois a vedação alcança os colaterais até o quarto grau.",
+   "ele deve atuar normalmente, pois a lei só admite o afastamento por parentesco até o terceiro grau.",
+   "ele só pode deixar o processo se o Conselho Superior reconhecer antes o vínculo afetivo com o primo.",
+   "ele deve atuar normalmente, pois o foro íntimo só vale para o Procurador-Geral e o Subprocurador-Geral."
+  ],
+  "correta": "A",
+  "explicacao": "O primo é parente de quarto grau, fora do limite do art. 26, VI. Ainda assim, o art. 28, II, manda o membro da PGM declarar-se suspeito quando houver motivo de foro íntimo que o iniba de atuar.",
+  "trecho": "houver motivo de foro íntimo, ético e profissional que o iniba de atuar;",
+  "apoio": [
+   {
+    "artigo": "26",
+    "trecho": "quando houver interesse de cônjuge, parente consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-085",
+  "lei": "procuradoria",
+  "artigo": "26",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Médio",
+  "enunciado": "Gustavo, Procurador Municipal de Santa Luzia, administra uma empresa privada de informática e, nessa qualidade, pretende vender equipamentos ao Município. De acordo com a Lei Complementar nº 4.397/2022, a conduta é",
+  "alternativas": [
+   "vedada, ainda que não haja uso do cargo para obter vantagem.",
+   "permitida, desde que a empresa vença licitação regular.",
+   "permitida, desde que Gustavo não atue no processo de contratação.",
+   "permitida, desde que autorizada pelo Conselho Superior.",
+   "vedada apenas se o contrato for assinado durante o estágio probatório."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 26, XIV, proíbe participar da administração de empresa privada e, nessa qualidade, transacionar com o Município, sem prever exceção. O uso do cargo para vantagem pessoal é outra proibição, a do inciso IV.",
+  "trecho": "participar de gerência ou administração de qualquer empresa privada de sociedade civil ou exercer comércio e, nessa qualidade, transacionar com o Município;"
+ },
+ {
+  "id": "procuradoria-086",
+  "lei": "procuradoria",
+  "artigo": "25",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Beatriz, Procuradora Municipal de Santa Luzia, viveu duas situações: recebeu de seu Coordenador ordem manifestamente ilegal e constatou que servidor de uma Secretaria praticava ato prejudicial ao serviço público em geral. Nos termos da Lei Complementar nº 4.397/2022, ela deve representar, respectivamente,",
+  "alternativas": [
+   "ao Conselho Superior e ao Procurador-Geral.",
+   "ao Subprocurador-Geral e ao Prefeito.",
+   "ao Procurador-Geral e ao Conselho Superior.",
+   "ao Procurador-Geral, nas duas situações.",
+   "ao Conselho Superior, nas duas situações."
+  ],
+  "correta": "C",
+  "explicacao": "A ordem manifestamente abusiva ou ilegal não é cumprida e gera representação ao Procurador-Geral (art. 25, XVII). Contra atos do funcionalismo municipal prejudiciais ao serviço, a representação é ao Conselho Superior (art. 24).",
+  "trecho": "cumprir ordens superiores, salvo quando manifestamente abusivas ou ilegais, caso em que deverá representar ao Procurador-Geral;",
+  "apoio": [
+   {
+    "artigo": "24",
+    "trecho": "Compete aos membros da PGM representar ao Conselho Superior da Procuradoria-Geral do Município contra atos ou atividades do funcionalismo municipal que entenda prejudiciais ao serviço público em geral."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-087",
+  "lei": "procuradoria",
+  "artigo": "25",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Sobre a interposição de recursos e outras medidas judiciais no âmbito da PGM, analise as assertivas, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Interpor os recursos cabíveis é dever do Procurador Municipal, mas esse dever admite exceções.\nII- A fixação de tese vinculante pode dispensar a interposição de recurso.\nIII- Compete ao Procurador-Geral decidir sobre a interposição ou não de recursos aos tribunais superiores.\nIV- Compete ao Conselho Superior decidir sobre a propositura de ação rescisória.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A I e a II estão certas pelo art. 25, III: o dever de recorrer cede diante de dispensa em ato declaratório fundamentado ou de tese vinculante que dispense o recurso. A III repete o art. 6º, VII. A IV está errada porque o mesmo inciso entrega ao Procurador-Geral, e não ao Conselho Superior, a decisão sobre ação rescisória.",
+  "trecho": "interpor os recursos cabíveis, exceto as dispensas constantes em atos declaratórios devidamente fundamentados, ou nas hipóteses de fixação de teses vinculantes que dispensem a interposição;",
+  "apoio": [
+   {
+    "artigo": "6",
+    "trecho": "decidir, dentro do princípio da conveniência do interesse público, sobre propositura de ação rescisória, bem como sobre interposição ou não de recursos aos tribunais superiores;"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-088",
+  "lei": "procuradoria",
+  "artigo": "29",
+  "assunto": "Deveres, vedações e suspeição",
+  "nivel": "Difícil",
+  "enunciado": "Um ex-Secretário Municipal de Santa Luzia, agente político que já deixou o cargo, responde a duas ações: uma ação popular sobre contrato que assinou como Secretário e uma ação de indenização por acidente de trânsito ocorrido em suas férias. Não há conflito com o interesse do Município, e ele pede que a PGM o defenda em ambas. De acordo com a Lei Complementar nº 4.397/2022, o patrocínio é permitido",
+  "alternativas": [
+   "nas duas ações, pois a condição de ex-agente político basta para a defesa.",
+   "apenas na ação de indenização, pois nela não há interesse do Município em conflito.",
+   "apenas na ação popular, pois ela se relaciona às atribuições do cargo.",
+   "em nenhuma das ações, pois a defesa pressupõe que o agente esteja em exercício.",
+   "em nenhuma das ações, pois a PGM só pode representar o próprio Município."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 29 permite defender agente político, em exercício ou não, mas só em conflito ligado às atribuições do cargo. A ação sobre o acidente tutela interesse particular, o que o art. 22 veda.",
+  "trecho": "É permitido aos membros da Procuradoria-Geral o patrocínio de agentes políticos municipais, em exercício ou não, em conflitos judiciais ou extrajudiciais relacionados ao desempenho das atribuições do seu respectivo cargo",
+  "apoio": [
+   {
+    "artigo": "22",
+    "trecho": "sendo expressamente vedada sua designação para patrocinar, judicial ou extrajudicialmente, ações individuais que visem tutelar interesses particulares de agentes públicos do Município."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-089",
+  "lei": "procuradoria",
+  "artigo": "30",
+  "assunto": "Garantias e prerrogativas",
+  "nivel": "Médio",
+  "enunciado": "Eduardo, membro da PGM de Santa Luzia e integrante de entidade de classe, representará a classe em evento oficial em um dia útil. Conforme a Lei Complementar nº 4.397/2022, ele fica dispensado de comparecer ao local de trabalho nesse dia, desde que",
+  "alternativas": [
+   "comunique a ausência ao Conselho Superior em até cinco dias depois do evento.",
+   "compense as horas na mesma semana, conforme escala definida pelo Coordenador.",
+   "o evento aconteça no Município de Santa Luzia e trate de tema ligado à advocacia pública.",
+   "haja autorização prévia do Procurador-Geral ou, subsidiariamente, do Subprocurador-Geral.",
+   "haja autorização prévia do Prefeito, ouvida a Secretaria Municipal de Administração."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 30 condiciona a dispensa à autorização prévia do Procurador-Geral ou, subsidiariamente, do Subprocurador-Geral. Não exige compensação nem limita o local do evento.",
+  "trecho": "desde que previamente autorizado pelo Procurador-Geral ou subsidiariamente pelo Subprocurador-Geral do Município."
+ },
+ {
+  "id": "procuradoria-090",
+  "lei": "procuradoria",
+  "artigo": "23-A",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Difícil",
+  "enunciado": "Sobre o ingresso na carreira de Procurador Municipal, analise as assertivas, nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- O ingresso ocorre no cargo de Procurador Municipal Grau I.\nII- A existência de ação penal em andamento, sem trânsito em julgado, caracteriza antecedente criminal que impede o ingresso.\nIII- A quitação com as obrigações militares é exigida do candidato do sexo masculino.\nIV- O provimento do cargo é privativo de advogado regularmente inscrito na OAB.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "II e III, apenas.",
+   "I, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II, III e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A II está errada porque o art. 23-A, § 1º, VI, faz o registro de antecedentes depender de decisão judicial transitada em julgado. A I e a IV estão no caput do art. 23-A, e a III, no § 1º, III.",
+  "trecho": "não registrar antecedentes criminais, o que dependerá de decisão judicial transitada em julgado;",
+  "apoio": [
+   {
+    "artigo": "23-A",
+    "trecho": "dar-se-á no cargo de Procurador Municipal Grau I"
+   },
+   {
+    "artigo": "23-A",
+    "trecho": "em caso de candidato do sexo masculino, também com as militares;"
+   },
+   {
+    "artigo": "23-A",
+    "trecho": "sendo seu provimento privativo de advogado regularmente inscrito na Ordem dos Advogados do Brasil – OAB"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-091",
+  "lei": "procuradoria",
+  "artigo": "23-G",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Difícil",
+  "enunciado": "A respeito da progressão horizontal do Procurador Municipal, analise as assertivas, conforme a Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- Seus efeitos contam da data em que forem concluídos os atos administrativos de avaliação.\nII- Se o Poder Executivo não concluir o processamento da avaliação em 30 dias, a progressão ocorrerá.\nIII- Podem ser fixados critérios mais rigorosos para quem está em estágio probatório.\nIV- A ADPH é o somatório da Avaliação para Progressão Horizontal (APH) e da Avaliação de Desempenho Objetiva (ADO).\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e II, apenas.",
+   "I e III, apenas.",
+   "III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II e IV, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "A I erra porque os efeitos retroagem ao aniversário da posse (art. 23-G, I). A III erra porque é vedado distinguir os critérios entre servidores estáveis e em estágio probatório (parágrafo único). A II está no art. 23-G, II, e a IV, no art. 23-F, parágrafo único.",
+  "trecho": "o Poder Executivo disporá de 30 (trinta) dias para findar o processamento da ADPH, em caso de descumprimento, ocorrerá a progressão.",
+  "apoio": [
+   {
+    "artigo": "23-G",
+    "trecho": "os efeitos da progressão horizontal retroagirão à data do aniversário da posse, independente da data de finalização dos atos administrativos relativos;"
+   },
+   {
+    "artigo": "23-G",
+    "trecho": "É vedado o estabelecimento de critérios de avaliação distintos entre os servidores em estágio probatório e os servidores estáveis."
+   },
+   {
+    "artigo": "23-F",
+    "trecho": "é o somatório da Avaliação para Progressão Horizontal – APH e da Avaliação de Desempenho Objetiva – ADO."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-092",
+  "lei": "procuradoria",
+  "artigo": "23-I",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Difícil",
+  "enunciado": "No triênio em análise, Teresa, Procuradora Municipal de Santa Luzia, obteve 48, 54 e 57 pontos nas três avaliações anuais da Avaliação para Progressão Horizontal (APH) e 18 pontos na Avaliação de Desempenho Objetiva (ADO). Quanto à pontuação exigida para a progressão horizontal, Teresa, segundo a Lei Complementar nº 4.397/2022,",
+  "alternativas": [
+   "alcança a pontuação, com 75 pontos, pois se usa a nota mais recente da APH.",
+   "não alcança a pontuação, com 66 pontos, pois se usa a menor nota anual da APH.",
+   "não alcança a pontuação, com 53 pontos, pois a ADO não integra a soma.",
+   "alcança a pontuação, com 71 pontos, pois se usa a média das notas anuais da APH.",
+   "não alcança a pontuação, com 71 pontos, pois a lei exige no mínimo 80 pontos na soma das notas."
+  ],
+  "correta": "D",
+  "explicacao": "A nota final da APH é a média dos três anos (art. 23-I, § 2º): 48, 54 e 57 dão média 53. A ADPH soma APH e ADO (art. 23-F, parágrafo único): 53 + 18 = 71. O mínimo exigido é de 70 pontos (art. 23-F).",
+  "trecho": "A nota final da APH será a média da avaliação dos 03 (três) anos referente ao triênio em análise.",
+  "apoio": [
+   {
+    "artigo": "23-F",
+    "trecho": "por meio da obtenção de pontuação de 70 (setenta) pontos ou mais"
+   },
+   {
+    "artigo": "23-F",
+    "trecho": "é o somatório da Avaliação para Progressão Horizontal – APH e da Avaliação de Desempenho Objetiva – ADO."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-093",
+  "lei": "procuradoria",
+  "artigo": "23-H",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Difícil",
+  "enunciado": "Caio, Procurador Municipal de Santa Luzia, foi designado pelo superior hierárquico para cinco cursos. Um deles era pago, e o Poder Executivo não arcou com o custo, razão pela qual Caio não compareceu. Ele frequentou os outros quatro. Conforme a Lei Complementar nº 4.397/2022, no item Participação em Cursos,",
+  "alternativas": [
+   "o curso não custeado fica fora do cálculo, e o comparecimento é de 100%.",
+   "o curso não custeado conta como falta, e o comparecimento é de 80%.",
+   "o curso não custeado conta pela metade, e o comparecimento é de 90%.",
+   "o item inteiro é desconsiderado, e Caio não recebe pontuação por cursos.",
+   "a falta só é relevada se Caio tiver pago o curso e pedido o reembolso."
+  ],
+  "correta": "A",
+  "explicacao": "O Executivo deve custear o curso que não seja gratuito (art. 23-H, § 3º). Se não o faz, o curso não entra no cômputo da percentagem (§ 5º), restando quatro cursos, todos frequentados.",
+  "trecho": "o curso em questão não entrará no cômputo da percentagem",
+  "apoio": [
+   {
+    "artigo": "23-H",
+    "trecho": "Caso o curso designado não seja gratuito, o Poder Executivo arcará com os custos relativos."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-094",
+  "lei": "procuradoria",
+  "artigo": "23-K",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Médio",
+  "enunciado": "Sobre a Autoavaliação (AV) prevista na Lei Complementar nº 4.397/2022, de Santa Luzia, NÃO é correto afirmar:",
+  "alternativas": [
+   "Seus resultados servem para subsidiar a Avaliação Gerencial do servidor.",
+   "O servidor pode se autoavaliar livremente, sem prejuízo ou represálias.",
+   "Deve abranger tanto as competências quanto as áreas de desenvolvimento do servidor.",
+   "Pode ser feita por colega de trabalho, mediante outorga do servidor avaliado.",
+   "Considera critérios como produtividade, trabalho em equipe e cumprimento de prazos."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 23-K, § 1º, determina que a AV seja feita pelo próprio servidor e veda a outorga. As demais frases estão no caput e nos §§ 2º a 4º.",
+  "trecho": "A AV será realizada pelo próprio servidor, sendo vedada qualquer modo diverso ou outorga.",
+  "apoio": [
+   {
+    "artigo": "23-K",
+    "trecho": "Os resultados da AV serão utilizados para subsidiar a AG do servidor"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-095",
+  "lei": "procuradoria",
+  "artigo": "23-N",
+  "assunto": "Ingresso e progressão na carreira",
+  "nivel": "Médio",
+  "enunciado": "Sandra, Procuradora Municipal de Santa Luzia, ficou um ano cedida a órgão do Estado, mediante convênio de cooperação técnica. De acordo com a Lei Complementar nº 4.397/2022, para fins de progressão, esse período",
+  "alternativas": [
+   "suspende o período aquisitivo, que volta a correr no retorno.",
+   "interrompe o período aquisitivo, que recomeça do zero no retorno.",
+   "é contado pela metade, por ter sido prestado fora do Município.",
+   "só seria contado se a cessão fosse para outro órgão municipal.",
+   "incorpora-se ao período aquisitivo."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 23-N, parágrafo único, incorpora ao período aquisitivo o tempo de cessão a órgão federal, estadual e municipal, mediante convênio. O mesmo vale para cargo em comissão e função gratificada na Prefeitura.",
+  "trecho": "Incorpora-se ao período aquisitivo o tempo em que o servidor exercer cargo em comissão e função gratificada na Prefeitura Municipal de Santa Luzia, ou em caso de cessão a órgão federal, estadual e municipal, mediante convênio de cooperação técnica."
+ },
+ {
+  "id": "procuradoria-096",
+  "lei": "procuradoria",
+  "artigo": "23-W",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Difícil",
+  "enunciado": "Por decisão motivada, o Procurador-Geral do Município de Santa Luzia reverteu de ofício a jornada ampliada de dois Procuradores Municipais: Ana, mãe de uma criança de 5 anos, e Bruno, responsável pelos cuidados da mãe idosa. Conforme a Lei Complementar nº 4.397/2022, o retorno à jornada regular deverá observar",
+  "alternativas": [
+   "o prazo de 30 dias, para Ana, e a conclusão do semestre letivo, para Bruno.",
+   "a conclusão do semestre letivo, tanto para Ana quanto para Bruno.",
+   "o prazo de 30 dias, para Bruno, e nenhum prazo especial para Ana, pois a criança tem mais de 4 anos.",
+   "nenhum prazo especial, pois a decisão motivada produz efeitos imediatos para ambos.",
+   "a conclusão do semestre letivo, para Ana, e o prazo de 30 dias, para Bruno."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 23-W, § 4º, fixa prazos para o retorno de ofício: conclusão do semestre letivo para quem tem filho de até 6 anos e 30 dias para quem cuida de pessoa idosa, doente ou com deficiência.",
+  "trecho": "a conclusão do semestre letivo para o Procurador Municipal com filho de até 6 (seis) anos de idade; e II – o prazo de 30 (trinta) dias para o Procurador Municipal responsável pela assistência e pelos cuidados de pessoa idosa, doente ou com deficiência."
+ },
+ {
+  "id": "procuradoria-097",
+  "lei": "procuradoria",
+  "artigo": "23-W",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Médio",
+  "enunciado": "Diante do acúmulo de processos, o Procurador-Geral do Município de Santa Luzia ampliou de ofício, para 40 horas semanais, a jornada de um Procurador Municipal que não havia pedido a mudança. Segundo a Lei Complementar nº 4.397/2022, a ampliação é",
+  "alternativas": [
+   "regular, pois a necessidade do serviço dispensa a concordância do Procurador.",
+   "irregular, pois depende de requerimento do próprio Procurador Municipal.",
+   "regular, desde que haja o acréscimo remuneratório proporcional.",
+   "irregular, pois a lei não admite jornada superior a 30 horas.",
+   "irregular, pois a ampliação de ofício compete ao Conselho Superior."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 23-W, § 2º, exige requerimento do Procurador e anuência do Procurador-Geral. Só a reversão da jornada ampliada pode ser feita de ofício (§ 3º).",
+  "trecho": "Faculta-se a ampliação da jornada para 40 (quarenta) horas semanais, com proporcional acréscimo remuneratório, mediante requerimento do Procurador Municipal e anuência do Procurador-Geral do Município"
+ },
+ {
+  "id": "procuradoria-098",
+  "lei": "procuradoria",
+  "artigo": "23-S",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Difícil",
+  "enunciado": "Leandro, Procurador Municipal de Santa Luzia, exerce a função de confiança de Coordenador Jurídico. Em uma semana de muito trabalho, ultrapassou a jornada semanal, com autorização expressa da chefia e registro no controle interno. Quanto à retribuição por serviço extraordinário, a Lei Complementar nº 4.397/2022 estabelece que Leandro",
+  "alternativas": [
+   "não tem direito a ela, por ocupar função de confiança.",
+   "tem direito a ela, porque houve autorização expressa e registro.",
+   "tem direito a ela, porque ultrapassou o limite de 40 horas semanais.",
+   "não tem direito a ela, porque a lei não prevê essa vantagem para nenhum servidor da PGM.",
+   "só tem direito a ela se o Conselho Superior ratificar a autorização da chefia."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 23-S, IV, exclui da retribuição por serviço extraordinário o ocupante de cargo em comissão ou função de confiança. O Coordenador recebe Função de Confiança (art. 8º, § 1º), e a autorização da chefia não afasta a exclusão.",
+  "trecho": "exceto se ocupante de cargo em comissão ou função de confiança",
+  "apoio": [
+   {
+    "artigo": "8",
+    "trecho": "acrescido da Função de Confiança nível 3"
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-099",
+  "lei": "procuradoria",
+  "artigo": "23-Q",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Difícil",
+  "enunciado": "Priscila, Assessora de Procurador na PGM de Santa Luzia, pergunta quais destas parcelas a Lei Complementar nº 4.397/2022 permite que ela receba: Gratificação por Auxílio à Atividade Jurídica (GAAJ), Gratificação de Metas Jurídicas (GMJ) e honorários advocatícios. A resposta CORRETA é:",
+  "alternativas": [
+   "A GMJ, apenas.",
+   "A GAAJ e a GMJ, apenas.",
+   "A GMJ e os honorários, apenas.",
+   "A GAAJ e os honorários, apenas.",
+   "A GAAJ, apenas."
+  ],
+  "correta": "E",
+  "explicacao": "O Assessor é servidor de apoio (art. 4º-A, II), grupo a que se destina a GAAJ (art. 23-Q, I). A GMJ é do Procurador-Geral, do Subprocurador-Geral e dos Procuradores Municipais, e os honorários são vedados ao Assessor (art. 32, § 1º).",
+  "trecho": "Gratificação por Auxílio à Atividade Jurídica – GAAJ, paga aos servidores de apoio da Procuradoria Geral",
+  "apoio": [
+   {
+    "artigo": "4-A",
+    "trecho": "II – servidores de apoio: a) Assessor de Procurador;"
+   },
+   {
+    "artigo": "23-Q",
+    "trecho": "a ser paga ao Procurador-Geral, ao Subprocurador-Geral e aos Procuradores Municipais"
+   },
+   {
+    "artigo": "32",
+    "trecho": "Aos Assessores de Procurador fica vedado recebimento de honorários advocatícios."
+   }
+  ]
+ },
+ {
+  "id": "procuradoria-100",
+  "lei": "procuradoria",
+  "artigo": "23-P",
+  "assunto": "Jornada, remuneração e gratificações",
+  "nivel": "Difícil",
+  "enunciado": "Sobre a substituição de servidor na PGM, analise as assertivas, nos termos da Lei Complementar nº 4.397/2022, de Santa Luzia:\nI- O substituto fica dispensado de suas funções originais enquanto durar a substituição.\nII- A substituição depende de autorização expressa do Procurador-Geral.\nIII- O pagamento ao substituto é feito na proporção dos dias de efetiva substituição.\nIV- Ao servidor designado em substituição é assegurado o retorno ao seu cargo efetivo.\nV- A substituição se aplica à vacância definitiva do cargo do titular.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, IV e V, apenas.",
+   "II, III e V, apenas.",
+   "II, III, IV e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "A I erra porque o substituto acumula as funções originais (art. 23-P, § 1º). A V erra porque o caput trata de titular afastado temporariamente. A II, a III e a IV estão no art. 23-P, §§ 2º, 3º e 4º.",
+  "trecho": "Substituição é o provimento e exercício temporário de cargo efetivo ou função gratificada por servidor do qual o titular esteja afastado temporariamente.",
+  "apoio": [
+   {
+    "artigo": "23-P",
+    "trecho": "O servidor substituto assumirá cumulativamente com suas funções originais."
+   },
+   {
+    "artigo": "23-P",
+    "trecho": "depende de autorização expressa do Procurador-Geral"
+   },
+   {
+    "artigo": "23-P",
+    "trecho": "paga na proporção dos dias de efetiva substituição"
+   },
+   {
+    "artigo": "23-P",
+    "trecho": "fica assegurado o retorno ao seu cargo efetivo."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1942 @@
+[
+ {
+  "id": "organica-001",
+  "lei": "organica",
+  "artigo": "4",
+  "assunto": "Organização do Município",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, são símbolos do Município",
+  "alternativas": [
+   "a Bandeira e o Brasão.",
+   "o Hino e o Selo.",
+   "a Bandeira e o Hino.",
+   "o Brasão e o Hino.",
+   "a Bandeira e o Selo."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 4º cita só dois símbolos. O brasão não aparece na lista.",
+  "trecho": "São símbolos do Município a Bandeira e o Hino"
+ },
+ {
+  "id": "organica-002",
+  "lei": "organica",
+  "artigo": "4",
+  "assunto": "Organização do Município",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o dia do Município, data cívica, é comemorado anualmente em",
+  "alternativas": [
+   "18 de março.",
+   "13 de dezembro.",
+   "1º de setembro.",
+   "8 de dezembro.",
+   "21 de abril."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 4º, parágrafo único. O dia 18 de março é a data da lei de emancipação (art. 5º), e 1º de setembro é a data da própria Lei Orgânica.",
+  "trecho": "Comemorar-se-á, anualmente, em 13 de Dezembro"
+ },
+ {
+  "id": "organica-003",
+  "lei": "organica",
+  "artigo": "8",
+  "assunto": "Organização do Município",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, o Plano Diretor, que demarcará as áreas urbanas e rurais, será",
+  "alternativas": [
+   "votado pela Câmara, vedadas as emendas.",
+   "votado pela Câmara e poderá receber emendas.",
+   "aprovado por decreto do Prefeito, ouvida a Câmara.",
+   "votado pela Câmara e submetido a referendo.",
+   "aprovado por resolução da Mesa da Câmara."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 8º, com a redação da Emenda 2/2025: a Câmara vota o Plano Diretor e pode emendá-lo. Ele é lei complementar (art. 49, IV), e não decreto nem resolução, e a Lei Orgânica não exige referendo.",
+  "trecho": "devendo ser votado pela Câmara de Vereadores podendo receber emendas"
+ },
+ {
+  "id": "organica-004",
+  "lei": "organica",
+  "artigo": "10",
+  "assunto": "Organização do Município",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a criação de distrito exige, entre outros requisitos, eleitorado não inferior a",
+  "alternativas": [
+   "200 eleitores e povoado com pelo menos 100 moradias e escola pública.",
+   "500 eleitores e povoado com pelo menos 50 moradias e posto de saúde.",
+   "200 eleitores e povoado com pelo menos 50 moradias e escola pública.",
+   "1.000 eleitores e povoado com pelo menos 200 moradias e escola pública.",
+   "100 eleitores e povoado com pelo menos 50 moradias e posto de saúde."
+  ],
+  "correta": "C",
+  "explicacao": "São os requisitos do art. 10, § 1º, I e II. Falta somar a demarcação dos limites (inciso III).",
+  "trecho": "eleitorado não inferior a 200 (duzentos) eleitores"
+ },
+ {
+  "id": "organica-005",
+  "lei": "organica",
+  "artigo": "12",
+  "assunto": "Organização do Município",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a criação e a supressão de distritos e subdistritos dependem de aprovação da Câmara por",
+  "alternativas": [
+   "um terço de seus membros.",
+   "maioria simples dos presentes.",
+   "dois terços de seus membros.",
+   "maioria absoluta de seus membros.",
+   "três quintos de seus membros."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 12. Não confunda com a revisão da divisão administrativa (art. 7º), que pede maioria absoluta.",
+  "trecho": "por 2/3 (dois terços) de seus membros"
+ },
+ {
+  "id": "organica-006",
+  "lei": "organica",
+  "artigo": "16",
+  "assunto": "Competências e vedações",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, é competência privativa do Município",
+  "alternativas": [
+   "preservar as florestas, a fauna e a flora.",
+   "proteger os sítios arqueológicos.",
+   "fomentar a produção agropecuária.",
+   "dispor sobre os serviços funerários.",
+   "cuidar da saúde e da assistência pública."
+  ],
+  "correta": "D",
+  "explicacao": "Os serviços funerários estão no art. 16, XI. As outras quatro são competências comuns com a União e o Estado (art. 17).",
+  "trecho": "dispor sobre os serviços funerários do Município"
+ },
+ {
+  "id": "organica-007",
+  "lei": "organica",
+  "artigo": "17",
+  "assunto": "Competências e vedações",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, é competência administrativa comum do Município, da União e do Estado",
+  "alternativas": [
+   "fixar os locais de estacionamento de táxi e demais veículos.",
+   "impedir a evasão e a descaracterização de obras de arte.",
+   "sinalizar as vias urbanas e as estradas municipais.",
+   "fixar, fiscalizar e cobrar tarifas ou preços públicos.",
+   "organizar o quadro de pessoal e o seu regime jurídico."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 17, IV. As demais são competências privativas do art. 16 (incisos XII, XVI, XXXIV e IX).",
+  "trecho": "impedir a evasão, a destruição e a descaracterização de obras de arte"
+ },
+ {
+  "id": "organica-008",
+  "lei": "organica",
+  "artigo": "16",
+  "assunto": "Competências e vedações",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a Guarda Municipal",
+  "alternativas": [
+   "não pode ser transformada em Órgão de Segurança Pública Municipal, e sua organização é matéria de lei complementar.",
+   "pode ser transformada em Órgão de Segurança Pública Municipal, e sua organização é matéria de decreto do Prefeito.",
+   "pode ser transformada em Órgão de Segurança Pública Municipal, e sua organização é matéria de lei ordinária.",
+   "pode ser transformada em Órgão de Segurança Pública Municipal, e sua organização é matéria de lei complementar.",
+   "não pode ser transformada em Órgão de Segurança Pública Municipal, e sua organização é matéria de lei ordinária."
+  ],
+  "correta": "D",
+  "explicacao": "A transformação foi permitida pela Emenda 2/2025 (art. 16, XXXV), observadas as leis nacionais. A organização e a competência da Guarda são definidas em lei complementar (art. 16, § 2º, e art. 95), que exige maioria absoluta (art. 49).",
+  "trecho": "podendo transformá-la em Órgão de Segurança Pública Municipal, observadas as leis nacionais"
+ },
+ {
+  "id": "organica-009",
+  "lei": "organica",
+  "artigo": "19",
+  "assunto": "Competências e vedações",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a instalação de reatores nucleares no território municipal é",
+  "alternativas": [
+   "proibida, exceto os destinados à pesquisa científica e ao uso terapêutico.",
+   "proibida em qualquer hipótese, inclusive para pesquisa científica.",
+   "permitida, desde que haja plebiscito e licença do órgão ambiental.",
+   "proibida, exceto os destinados à geração de energia elétrica.",
+   "permitida somente em área rural, com autorização da Câmara."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 19, § 5º. A localização e a especificação dos permitidos dependem de lei própria.",
+  "trecho": "exceto aqueles destinados à pesquisa científica e ao uso terapêutico"
+ },
+ {
+  "id": "organica-010",
+  "lei": "organica",
+  "artigo": "21",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a Câmara Municipal é composta de",
+  "alternativas": [
+   "21 Vereadores.",
+   "15 Vereadores.",
+   "17 Vereadores.",
+   "19 Vereadores.",
+   "23 Vereadores."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 21, § 2º. A Constituição Federal só fixa o limite máximo, conforme a população (art. 29, IV); o número exato vem da Lei Orgânica.",
+  "trecho": "A Câmara Municipal é composta de 21 (vinte e um) Vereadores"
+ },
+ {
+  "id": "organica-011",
+  "lei": "organica",
+  "artigo": "22",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a Câmara Municipal reúne-se anualmente de",
+  "alternativas": [
+   "2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.",
+   "1º de fevereiro a 15 de julho e de 1º de agosto a 15 de dezembro.",
+   "15 de fevereiro a 30 de junho e de 15 de agosto a 15 de dezembro.",
+   "1º de março a 30 de junho e de 1º de agosto a 30 de novembro.",
+   "1º de fevereiro a 30 de junho e de 1º de agosto a 31 de dezembro."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 22. O período de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro é o do Congresso Nacional (Constituição, art. 57).",
+  "trecho": "de 1º de fevereiro a 30 de junho e de 1º de agosto a 31 de dezembro"
+ },
+ {
+  "id": "organica-012",
+  "lei": "organica",
+  "artigo": "23",
+  "assunto": "Câmara Municipal",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, salvo disposição em contrário, as deliberações da Câmara são tomadas por",
+  "alternativas": [
+   "maioria absoluta de votos, presentes dois terços de seus membros.",
+   "maioria de votos, presente um terço de seus membros.",
+   "maioria de votos, presente a maioria absoluta de seus membros.",
+   "dois terços dos votos, presente a maioria absoluta de seus membros.",
+   "maioria absoluta de votos, presente qualquer número de membros."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 23: a maioria absoluta é o mínimo de presentes; a decisão sai pela maioria dos votos.",
+  "trecho": "tomadas por maioria de votos, presente a maioria absoluta de seus membros"
+ },
+ {
+  "id": "organica-013",
+  "lei": "organica",
+  "artigo": "23",
+  "assunto": "Câmara Municipal",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a votação em bloco de projetos de leis e de vetos pelo Plenário da Câmara é",
+  "alternativas": [
+   "permitida para os projetos de leis, mas vedada para os vetos.",
+   "vedada, pois cada proposição exige votação em separado.",
+   "permitida somente quando houver pedido de urgência do Prefeito.",
+   "permitida, assim como a das demais proposições legislativas.",
+   "permitida para os vetos, mas vedada para os projetos de leis."
+  ],
+  "correta": "D",
+  "explicacao": "É o parágrafo único do art. 23, incluído pela Emenda 3/2025.",
+  "trecho": "O Plenário da Câmara poderá votar em bloco projetos de leis, vetos a projetos de leis e demais proposições legislativas"
+ },
+ {
+  "id": "organica-014",
+  "lei": "organica",
+  "artigo": "26",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, as sessões da Câmara são públicas, salvo deliberação em contrário, por motivo relevante de preservação do decoro parlamentar, de",
+  "alternativas": [
+   "um terço dos Vereadores.",
+   "dois terços dos Vereadores.",
+   "metade dos Vereadores.",
+   "três quintos dos Vereadores.",
+   "quatro quintos dos Vereadores."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 26: a regra é a sessão pública, e fechá-la exige dois terços e motivo ligado ao decoro. Não confunda com a sessão fora do recinto da Câmara, que pede só a maioria dos presentes (art. 25).",
+  "trecho": "salvo a deliberação em contrário de 2/3(dois terços) dos vereadores"
+ },
+ {
+  "id": "organica-015",
+  "lei": "organica",
+  "artigo": "27",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, as sessões da Câmara somente podem ser abertas com a presença",
+  "alternativas": [
+   "de um terço dos membros da Câmara.",
+   "de um quarto dos membros da Câmara.",
+   "da maioria dos membros da Câmara.",
+   "de dois terços dos membros da Câmara.",
+   "de qualquer número de Vereadores."
+  ],
+  "correta": "C",
+  "explicacao": "A Emenda 1/2023 mudou o art. 27. Antes bastava um terço dos membros.",
+  "trecho": "somente poderão ser abertas com a presença da maioria dos membros da Câmara"
+ },
+ {
+  "id": "organica-016",
+  "lei": "organica",
+  "artigo": "28",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a sessão solene de posse dos Vereadores, em 1º de janeiro, é presidida pelo",
+  "alternativas": [
+   "Vereador mais idoso entre os presentes.",
+   "Vereador mais votado entre os presentes.",
+   "Juiz de Direito da Comarca.",
+   "Presidente da Câmara da legislatura anterior.",
+   "Vereador com maior número de mandatos."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 28, § 1º. Ele também preside a eleição da Mesa logo após a posse (§ 3º).",
+  "trecho": "sob a Presidência do Vereador mais idoso entre os presentes"
+ },
+ {
+  "id": "organica-017",
+  "lei": "organica",
+  "artigo": "28",
+  "assunto": "Vereadores",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Vereador que não tomar posse na sessão de instalação deve fazê-lo, sob pena de perda do mandato e salvo motivo justo aceito pela Câmara, no prazo de",
+  "alternativas": [
+   "5 dias.",
+   "15 dias.",
+   "10 dias.",
+   "20 dias.",
+   "30 dias."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 28, § 2º. Para o Prefeito e o Vice o prazo é menor: 10 dias (art. 63, parágrafo único).",
+  "trecho": "deverá fazê-lo dentro do prazo de 15 (quinze) dias"
+ },
+ {
+  "id": "organica-018",
+  "lei": "organica",
+  "artigo": "29",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, o mandato da Mesa da Câmara é de",
+  "alternativas": [
+   "uma sessão legislativa, permitida a recondução por igual período.",
+   "duas sessões legislativas, vedada a recondução para o mesmo cargo.",
+   "quatro sessões legislativas, vedada a recondução para qualquer cargo.",
+   "uma sessão legislativa, vedada a recondução para o mesmo cargo.",
+   "duas sessões legislativas, permitida a recondução por igual período."
+  ],
+  "correta": "E",
+  "explicacao": "É a redação da Emenda 3/2025. A redação de 2023 vedava a recondução ao mesmo cargo, o que não vale mais.",
+  "trecho": "O mandato da Mesa será de 02 (duas) Sessões Legislativas, permitida a recondução por igual período"
+ },
+ {
+  "id": "organica-019",
+  "lei": "organica",
+  "artigo": "90",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, invalidada por sentença judicial a demissão de servidor estável, ele será",
+  "alternativas": [
+   "reintegrado, e o ocupante da vaga, se estável, será reconduzido ao cargo de origem, com direito a indenização.",
+   "reintegrado, e o ocupante da vaga, se estável, será reconduzido ao cargo de origem, sem direito a indenização.",
+   "reconduzido, e o ocupante da vaga, se estável, será reintegrado ao cargo de origem, sem direito a indenização.",
+   "aproveitado em outro cargo, e o ocupante da vaga, se estável, permanecerá nela, sem direito a indenização.",
+   "posto em disponibilidade, e o ocupante da vaga, se estável, permanecerá nela até a realização de novo concurso."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 90, § 2º. Quem volta por ter a demissão invalidada é reintegrado; quem deixa a vaga e retorna ao cargo anterior é reconduzido, sem indenização. O ocupante estável também pode ser aproveitado em outro cargo ou posto em disponibilidade.",
+  "trecho": "Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado e outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço."
+ },
+ {
+  "id": "organica-020",
+  "lei": "organica",
+  "artigo": "29",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, havendo empate também na segunda votação para cargo da Mesa da Câmara no primeiro biênio, considera-se eleito o candidato",
+  "alternativas": [
+   "mais votado nas eleições municipais.",
+   "com mais mandatos.",
+   "do maior partido.",
+   "sorteado em Plenário.",
+   "mais idoso."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 29, § 1º, X. A idade só desempata a segunda votação; ela não substitui a segunda votação quando ninguém se elege na primeira (inciso IX).",
+  "trecho": "Em caso de empate, também na segunda votação, será considerado eleito o candidato mais idoso"
+ },
+ {
+  "id": "organica-021",
+  "lei": "organica",
+  "artigo": "29",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, na eleição da Mesa da Câmara para o segundo biênio, a reunião é convocada, e a inscrição do candidato é protocolada, com antecedência mínima, respectivamente, de",
+  "alternativas": [
+   "24 horas e 48 horas.",
+   "72 horas e 48 horas.",
+   "72 horas e 24 horas.",
+   "48 horas e 12 horas.",
+   "48 horas e 24 horas."
+  ],
+  "correta": "E",
+  "explicacao": "Convocação: 48 horas (art. 29, § 4º). Inscrição na Secretaria Geral: até 24 horas antes da eleição (§ 5º). Na eleição do primeiro biênio, no dia da posse, a inscrição vai até 1 hora antes (§ 1º, I).",
+  "trecho": "até 24 (vinte e quatro) horas antes da realização da eleição"
+ },
+ {
+  "id": "organica-022",
+  "lei": "organica",
+  "artigo": "29",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, não pode candidatar-se a cargo da Mesa da Câmara o Vereador",
+  "alternativas": [
+   "em primeiro mandato.",
+   "de partido com um só representante.",
+   "sem filiação partidária.",
+   "que já integrou a Mesa.",
+   "líder de bancada."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 29, § 7º, incluído pela Emenda 3/2025.",
+  "trecho": "O vereador sem filiação partidária não poderá candidatar-se a cargo da Mesa Diretora"
+ },
+ {
+  "id": "organica-023",
+  "lei": "organica",
+  "artigo": "30",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o integrante da Mesa da Câmara faltoso, omisso ou ineficiente pode ser destituído, assegurada ampla defesa, pelo voto de",
+  "alternativas": [
+   "um terço dos membros da Câmara.",
+   "maioria absoluta dos membros da Câmara.",
+   "maioria simples dos presentes.",
+   "dois terços dos membros da Câmara.",
+   "três quintos dos membros da Câmara."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 30, § 3º. Destituído o membro, elege-se outro para completar o mandato.",
+  "trecho": "poderá ser destituído da mesma pelo voto de 2/3 (dois terços) dos membros da Câmara"
+ },
+ {
+  "id": "organica-024",
+  "lei": "organica",
+  "artigo": "31",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a Comissão Parlamentar de Inquérito é criada para apurar fato determinado, por prazo certo, mediante requerimento de",
+  "alternativas": [
+   "um terço dos membros da Câmara.",
+   "um quinto dos membros da Câmara.",
+   "maioria absoluta dos membros da Câmara.",
+   "dois terços dos membros da Câmara.",
+   "metade dos membros da Câmara."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 31, § 4º (e, no mesmo sentido, no art. 40, XV).",
+  "trecho": "mediante requerimento de 1/3(um terço) de seus membros"
+ },
+ {
+  "id": "organica-025",
+  "lei": "organica",
+  "artigo": "34",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a Câmara poderá convocar Secretário Municipal para, pessoalmente, prestar informações sobre assuntos previamente estabelecidos, por deliberação",
+  "alternativas": [
+   "de um terço dos seus membros.",
+   "de dois terços dos seus membros.",
+   "da maioria dos membros da Mesa.",
+   "da maioria dos seus membros.",
+   "de três quintos dos seus membros."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 34, que também alcança Diretor e Assessor. O comparecimento a pedido do próprio Secretário é outra hipótese, tratada no art. 35.",
+  "trecho": "Por deliberação da maioria dos seus membros, a Câmara poderá convocar Secretário Municipal"
+ },
+ {
+  "id": "organica-026",
+  "lei": "organica",
+  "artigo": "37",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, para o exercício das atribuições da Mesa Diretora da Câmara, basta a assinatura",
+  "alternativas": [
+   "da maioria simples de seus membros.",
+   "do Presidente, isoladamente.",
+   "da totalidade de seus membros.",
+   "de dois terços de seus membros.",
+   "do Presidente e do 1º Secretário."
+  ],
+  "correta": "A",
+  "explicacao": "É o parágrafo único do art. 37, incluído pela Emenda 3/2025.",
+  "trecho": "bastará assinatura da maioria simples de seus membros"
+ },
+ {
+  "id": "organica-027",
+  "lei": "organica",
+  "artigo": "40",
+  "assunto": "Câmara Municipal",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, é competência privativa da Câmara, exercida por ato próprio e sem sanção do Prefeito,",
+  "alternativas": [
+   "instituir os tributos do Município.",
+   "aprovar o plano diretor do Município.",
+   "criar cargos na administração direta do Município.",
+   "conceder licença ao Prefeito e aos Vereadores.",
+   "aprovar o estatuto dos servidores municipais."
+  ],
+  "correta": "D",
+  "explicacao": "A licença está no art. 40, V. As demais matérias estão no art. 39 (incisos I, XI, V e IX): dependem de lei e, por isso, de sanção do Prefeito.",
+  "trecho": "Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores"
+ },
+ {
+  "id": "organica-028",
+  "lei": "organica",
+  "artigo": "40",
+  "assunto": "Câmara Municipal",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o título de cidadão honorário é concedido mediante proposta aprovada pelo voto de",
+  "alternativas": [
+   "um terço dos membros da Câmara.",
+   "maioria simples dos presentes.",
+   "maioria absoluta dos membros da Câmara.",
+   "três quintos dos membros da Câmara.",
+   "dois terços dos membros da Câmara."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 40, XVI. A homenagem pede dois terços dos membros, e não maioria absoluta, e é ato privativo da Câmara, sem sanção do Prefeito.",
+  "trecho": "mediante proposta aprovada pelo voto de 2/3 (dois terços) dos membros da Câmara"
+ },
+ {
+  "id": "organica-029",
+  "lei": "organica",
+  "artigo": "42",
+  "assunto": "Vereadores",
+  "nivel": "Difícil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a proibição que atinge o Vereador já desde a expedição do diploma é a de",
+  "alternativas": [
+   "exercer outro cargo eletivo federal, estadual ou municipal.",
+   "ser diretor de empresa que goze de favor de contrato municipal.",
+   "manter contrato com o Município, salvo o de cláusulas uniformes.",
+   "patrocinar causa em que seja interessada autarquia municipal.",
+   "ocupar cargo municipal exonerável “ad nutum”, sem se licenciar."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 42, I, “a”. As outras quatro só valem desde a posse (inciso II).",
+  "trecho": "firmar ou manter contrato com o Município"
+ },
+ {
+  "id": "organica-030",
+  "lei": "organica",
+  "artigo": "43",
+  "assunto": "Vereadores",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a perda do mandato do Vereador por procedimento incompatível com o decoro parlamentar é",
+  "alternativas": [
+   "declarada pela Câmara, por voto secreto e maioria absoluta.",
+   "declarada pela Mesa da Câmara, de ofício.",
+   "declarada pela Câmara, por voto nominal e maioria absoluta.",
+   "declarada pela Câmara, por voto nominal e dois terços.",
+   "declarada pelo Presidente da Câmara, de ofício."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 43, § 2º. A Emenda 1/2022 trocou o voto secreto pelo voto nominal.",
+  "trecho": "a perda do mandato será declarada pela Câmara por voto nominal e maioria absoluta"
+ },
+ {
+  "id": "organica-031",
+  "lei": "organica",
+  "artigo": "43",
+  "assunto": "Vereadores",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a perda do mandato do Vereador que fixar residência fora do Município é declarada",
+  "alternativas": [
+   "pelo Plenário da Câmara, por voto nominal e maioria absoluta.",
+   "pelo Plenário da Câmara, por voto nominal de dois terços.",
+   "pelo Juiz Eleitoral, mediante provocação da Câmara.",
+   "pelo Prefeito, mediante representação de partido político.",
+   "pela Mesa da Câmara, de ofício ou mediante provocação."
+  ],
+  "correta": "E",
+  "explicacao": "É o caso do inciso V do art. 43. Nos incisos III a VI, quem declara é a Mesa (§ 3º), assegurada ampla defesa.",
+  "trecho": "a perda será declarada pela Mesa da Câmara, de ofício ou mediante provocação"
+ },
+ {
+  "id": "organica-032",
+  "lei": "organica",
+  "artigo": "44",
+  "assunto": "Vereadores",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a licença do Vereador para tratar de interesse particular é",
+  "alternativas": [
+   "sem remuneração, de no mínimo 15 e no máximo 90 dias por sessão legislativa.",
+   "remunerada, de no mínimo 30 e no máximo 120 dias por sessão legislativa.",
+   "sem remuneração, de no mínimo 60 e no máximo 180 dias por sessão legislativa.",
+   "sem remuneração, de no mínimo 30 e no máximo 120 dias por sessão legislativa.",
+   "remunerada, de no mínimo 15 e no máximo 60 dias por sessão legislativa."
+  ],
+  "correta": "D",
+  "explicacao": "Junta o art. 44, II (sem remuneração, até 120 dias) com o § 3º (não inferior a 30 dias).",
+  "trecho": "A licença para tratar de interesse particular não será inferior a trinta dias"
+ },
+ {
+  "id": "organica-033",
+  "lei": "organica",
+  "artigo": "45",
+  "assunto": "Vereadores",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o suplente convocado deve tomar posse no prazo de",
+  "alternativas": [
+   "dez dias, prorrogável por, no máximo, igual período.",
+   "quinze dias, vedada qualquer prorrogação.",
+   "trinta dias, prorrogável por mais quinze dias.",
+   "quinze dias, prorrogável por, no máximo, igual período.",
+   "trinta dias, vedada qualquer prorrogação."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 45, § 1º. A prorrogação exige justo motivo aceito pela Câmara.",
+  "trecho": "O suplente convocado deverá tomar posse no prazo de quinze dias"
+ },
+ {
+  "id": "organica-034",
+  "lei": "organica",
+  "artigo": "47",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a proposta de emenda à Lei Orgânica é votada em",
+  "alternativas": [
+   "dois turnos, com intervalo mínimo de dez dias, e aprovada por três quintos da Câmara.",
+   "dois turnos, com intervalo mínimo de cinco dias, e aprovada por dois terços da Câmara.",
+   "dois turnos, com intervalo mínimo de dez dias, e aprovada por dois terços da Câmara.",
+   "um só turno, após dez dias da apresentação, e aprovada por dois terços da Câmara.",
+   "dois turnos, com intervalo mínimo de quinze dias, e aprovada pela maioria absoluta."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 47, § 1º, e repete a regra do art. 29 da Constituição Federal.",
+  "trecho": "votada em dois turnos, com interstício mínimo de dez dias, e aprovada por 2/3 (dois terços)"
+ },
+ {
+  "id": "organica-035",
+  "lei": "organica",
+  "artigo": "47",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a proposta de emenda à Lei Orgânica pode ser apresentada",
+  "alternativas": [
+   "pelo Prefeito ou por qualquer Vereador, isoladamente.",
+   "somente por, no mínimo, um terço dos membros da Câmara.",
+   "pelo Prefeito ou por, no mínimo, um terço dos membros da Câmara.",
+   "pelo Prefeito ou por, no mínimo, dois terços dos membros da Câmara.",
+   "somente pela Mesa da Câmara ou por comissão permanente."
+  ],
+  "correta": "C",
+  "explicacao": "São os dois autores do art. 47, I e II. A emenda aprovada é promulgada pela Mesa da Câmara (§ 2º).",
+  "trecho": "de 1/3 (um terço), no mínimo, dos membros da Câmara Municipal"
+ },
+ {
+  "id": "organica-036",
+  "lei": "organica",
+  "artigo": "48",
+  "assunto": "Processo legislativo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a iniciativa popular de leis exige a subscrição de, no mínimo,",
+  "alternativas": [
+   "1% do total de eleitores do Município.",
+   "5% do total de eleitores do Município.",
+   "3% do total de eleitores do Município.",
+   "10% do total de eleitores do Município.",
+   "5% dos votantes da última eleição municipal."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 48. A base é o total de eleitores, e não quem votou.",
+  "trecho": "por 5% (cinco por cento) do total do número de eleitores do Município"
+ },
+ {
+  "id": "organica-037",
+  "lei": "organica",
+  "artigo": "49",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, deve ser aprovado por lei complementar, com maioria absoluta dos votos dos membros da Câmara,",
+  "alternativas": [
+   "o plano plurianual.",
+   "a lei orçamentária anual.",
+   "a lei de diretrizes orçamentárias.",
+   "o subsídio dos Vereadores.",
+   "o Plano Diretor do Município."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 49 lista o Plano Diretor (inciso IV), ao lado do Código Tributário, do Código de Obras, do Código de Posturas e do Estatuto dos Servidores, entre outros.",
+  "trecho": "Plano Diretor do Município"
+ },
+ {
+  "id": "organica-038",
+  "lei": "organica",
+  "artigo": "50",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, é de iniciativa exclusiva do Prefeito a lei que disponha sobre",
+  "alternativas": [
+   "organização dos serviços administrativos da Câmara Municipal.",
+   "fixação do subsídio dos Vereadores para a legislatura seguinte.",
+   "fixação do subsídio dos Secretários Municipais.",
+   "aumento da remuneração de cargos da administração direta e autárquica.",
+   "criação de cargos nos serviços da Câmara Municipal."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 50, I. A organização da Câmara é da Mesa (art. 51, II), e os subsídios são de iniciativa da Câmara (art. 59).",
+  "trecho": "na administração direta e autárquica ou aumento de sua remuneração"
+ },
+ {
+  "id": "organica-039",
+  "lei": "organica",
+  "artigo": "52",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, solicitada urgência pelo Prefeito em projeto de lei ordinária de sua iniciativa, a Câmara deve manifestar-se em até",
+  "alternativas": [
+   "45 dias, prazo que não corre no recesso.",
+   "45 dias, prazo que corre também no recesso.",
+   "30 dias, prazo que não corre no recesso.",
+   "30 dias, prazo que corre também no recesso.",
+   "60 dias, prazo que não corre no recesso."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 52, §§ 1º e 3º. O prazo também não se aplica a projeto de lei complementar.",
+  "trecho": "a Câmara deverá se manifestar em até 45 (quarenta e cinco) dias sobre a proposição"
+ },
+ {
+  "id": "organica-040",
+  "lei": "organica",
+  "artigo": "53",
+  "assunto": "Processo legislativo",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Prefeito pode vetar o projeto de lei no prazo de",
+  "alternativas": [
+   "15 dias corridos, comunicando os motivos à Câmara em 24 horas.",
+   "15 dias úteis, comunicando os motivos à Câmara em 48 horas.",
+   "10 dias úteis, comunicando os motivos à Câmara em 48 horas.",
+   "30 dias corridos, comunicando os motivos à Câmara em 72 horas.",
+   "20 dias úteis, comunicando os motivos à Câmara em 24 horas."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 53, § 1º. Passado o prazo, o silêncio do Prefeito vale como sanção tácita (§ 3º).",
+  "trecho": "no prazo de 15 (quinze) dias úteis, contados da data do seu recebimento"
+ },
+ {
+  "id": "organica-041",
+  "lei": "organica",
+  "artigo": "53",
+  "assunto": "Processo legislativo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o veto é apreciado pela Câmara dentro de trinta dias do recebimento e considera-se rejeitado pelo voto",
+  "alternativas": [
+   "da maioria simples dos presentes.",
+   "de um terço dos Vereadores.",
+   "da maioria absoluta dos Vereadores.",
+   "de três quintos dos Vereadores.",
+   "de dois terços dos Vereadores."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 53, § 4º. Rejeitado o veto, o projeto volta ao Prefeito para promulgação (§ 5º).",
+  "trecho": "considerando-se rejeitado pelo voto da maioria absoluta dos vereadores"
+ },
+ {
+  "id": "organica-042",
+  "lei": "organica",
+  "artigo": "56",
+  "assunto": "Processo legislativo",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a matéria de projeto de lei rejeitado pode ser objeto de novo projeto na mesma sessão legislativa",
+  "alternativas": [
+   "mediante proposta de um terço dos membros da Câmara.",
+   "mediante proposta de dois terços dos membros da Câmara.",
+   "somente se o novo projeto for de iniciativa do Prefeito.",
+   "mediante proposta da maioria absoluta dos membros da Câmara.",
+   "em nenhuma hipótese, ainda que por proposta do Plenário."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 56, que segue a regra do art. 67 da Constituição Federal.",
+  "trecho": "mediante proposta da maioria absoluta dos membros da Câmara"
+ },
+ {
+  "id": "organica-043",
+  "lei": "organica",
+  "artigo": "57",
+  "assunto": "Fiscalização e subsídios",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer por decisão de",
+  "alternativas": [
+   "dois terços dos membros da Câmara.",
+   "um terço dos membros da Câmara.",
+   "maioria simples dos presentes.",
+   "maioria absoluta dos membros da Câmara.",
+   "três quintos dos membros da Câmara."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 57, § 3º, igual ao art. 31, § 2º, da Constituição Federal.",
+  "trecho": "Somente por decisão de 2/3 (dois terços) dos membros da Câmara Municipal"
+ },
+ {
+  "id": "organica-044",
+  "lei": "organica",
+  "artigo": "57",
+  "assunto": "Fiscalização e subsídios",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, as contas do Município ficam anualmente à disposição de qualquer contribuinte, para exame e apreciação, durante",
+  "alternativas": [
+   "60 dias.",
+   "15 dias.",
+   "30 dias.",
+   "90 dias.",
+   "120 dias."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 57, § 6º, e se repete no art. 71, XXXVI.",
+  "trecho": "ficarão durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuinte"
+ },
+ {
+  "id": "organica-045",
+  "lei": "organica",
+  "artigo": "60",
+  "assunto": "Fiscalização e subsídios",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, o subsídio dos Vereadores é fixado por lei de iniciativa da Câmara até o dia",
+  "alternativas": [
+   "30 de agosto do último ano da legislatura.",
+   "30 de junho do último ano da legislatura.",
+   "30 de setembro do último ano da legislatura.",
+   "31 de dezembro do último ano da legislatura.",
+   "30 de agosto do primeiro ano da legislatura."
+  ],
+  "correta": "A",
+  "explicacao": "É a redação dada ao art. 60 pela Emenda 1/2022. O valor vale a partir de 1º de janeiro da legislatura seguinte.",
+  "trecho": "até o dia 30 (trinta) do mês de agosto do último ano de cada legislatura"
+ },
+ {
+  "id": "organica-046",
+  "lei": "organica",
+  "artigo": "63",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Prefeito ou o Vice-Prefeito que, sem motivo de força maior, não assumir o cargo terá este declarado vago depois de decorridos, da data fixada para a posse,",
+  "alternativas": [
+   "5 dias.",
+   "15 dias.",
+   "10 dias.",
+   "20 dias.",
+   "30 dias."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 63, parágrafo único. Para o Vereador, o prazo é de 15 dias (art. 28, § 2º).",
+  "trecho": "Decorridos dez dias da data fixada para posse"
+ },
+ {
+  "id": "organica-047",
+  "lei": "organica",
+  "artigo": "65",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, no impedimento do Prefeito e do Vice-Prefeito, assume a Administração Municipal",
+  "alternativas": [
+   "o Juiz de Direito da Comarca.",
+   "o Procurador-Geral do Município.",
+   "o Vereador mais idoso.",
+   "o Secretário indicado pelo Prefeito.",
+   "o Presidente da Câmara."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 65. Se ele se recusar, renuncia à presidência da Câmara (parágrafo único).",
+  "trecho": "assumirá a Administração Municipal o Presidente da Câmara"
+ },
+ {
+  "id": "organica-048",
+  "lei": "organica",
+  "artigo": "66",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, vago o cargo de Prefeito nos três primeiros anos do mandato e inexistindo Vice-Prefeito,",
+  "alternativas": [
+   "faz-se eleição trinta dias após a abertura da vaga.",
+   "a Câmara elege o sucessor em até trinta dias.",
+   "o Presidente da Câmara completa o mandato.",
+   "faz-se eleição cento e vinte dias após a abertura da vaga.",
+   "faz-se eleição noventa dias após a abertura da vaga."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 66, I. Se a vaga ocorrer no último ano, o Presidente da Câmara completa o período (inciso II).",
+  "trecho": "far-se-á eleição noventa dias após a sua abertura"
+ },
+ {
+  "id": "organica-049",
+  "lei": "organica",
+  "artigo": "68",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, o Prefeito precisa de autorização da Câmara, sob pena de perder o cargo, para ausentar-se do Município ou do Estado por mais de",
+  "alternativas": [
+   "5 dias consecutivos.",
+   "10 dias consecutivos.",
+   "20 dias consecutivos.",
+   "15 dias consecutivos.",
+   "30 dias consecutivos."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 68, e vale também para o Vice-Prefeito.",
+  "trecho": "por mais de 15 (quinze) dias consecutivos, sem autorização da Câmara Municipal"
+ },
+ {
+  "id": "organica-050",
+  "lei": "organica",
+  "artigo": "71",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, conforme os prazos do art. 71, o Prefeito deve enviar à Câmara os projetos da lei de diretrizes orçamentárias e da lei orçamentária anual, respectivamente, até",
+  "alternativas": [
+   "15 de abril e 31 de agosto.",
+   "15 de maio e 30 de setembro.",
+   "30 de setembro e 15 de maio.",
+   "15 de maio e 31 de agosto.",
+   "30 de junho e 30 de setembro."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 71, X, com a redação da Emenda 1/2021. O plano plurianual também vai até 30 de setembro.",
+  "trecho": "Lei de Diretrizes Orçamentárias - LDO: até o dia 15 de maio"
+ },
+ {
+  "id": "organica-051",
+  "lei": "organica",
+  "artigo": "72",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Difícil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Prefeito pode delegar a seus auxiliares, por decreto, a função de",
+  "alternativas": [
+   "prover os serviços e obras da administração pública.",
+   "vetar os projetos de lei aprovados pela Câmara.",
+   "celebrar convênio com entidade de direito público.",
+   "decretar a desapropriação por utilidade pública.",
+   "conceder auxílios, prêmios e subvenções."
+  ],
+  "correta": "A",
+  "explicacao": "O art. 72 só permite delegar os incisos XV (serviços e obras) e XXIV (serviços internos das repartições) do art. 71.",
+  "trecho": "as funções administrativas previstas nos incisos XV e XXIV do art.71"
+ },
+ {
+  "id": "organica-052",
+  "lei": "organica",
+  "artigo": "73",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, pode licenciar-se do cargo, com autorização da Câmara, para assumir temporariamente mandato eletivo estadual ou federal,",
+  "alternativas": [
+   "o Prefeito, mas não o Vice-Prefeito.",
+   "o Prefeito e também o Vice-Prefeito.",
+   "o Vice-Prefeito, se tiver mais de dois anos de mandato.",
+   "o Prefeito, se houver compatibilidade de horários.",
+   "o Vice-Prefeito, mas não o Prefeito."
+  ],
+  "correta": "E",
+  "explicacao": "É o § 1º do art. 73, na redação da Emenda 3/2025. A vedação do caput continua valendo para o Prefeito.",
+  "trecho": "não se aplica ao Vice-Prefeito, o qual poderá licenciar-se do cargo, mediante autorização da Câmara Municipal"
+ },
+ {
+  "id": "organica-053",
+  "lei": "organica",
+  "artigo": "76",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Prefeito é julgado, por crime de responsabilidade e por infração político-administrativa, respectivamente, perante",
+  "alternativas": [
+   "a Câmara Municipal e o Tribunal de Justiça.",
+   "o Tribunal de Justiça e o Tribunal de Contas.",
+   "o Tribunal de Justiça e a Câmara Municipal.",
+   "o Juiz de Direito da Comarca e a Câmara Municipal.",
+   "a Câmara Municipal e o Tribunal de Contas."
+  ],
+  "correta": "C",
+  "explicacao": "Crime de responsabilidade: Tribunal de Justiça (art. 75, parágrafo único). Infração político-administrativa: Câmara (art. 76, parágrafo único).",
+  "trecho": "O Prefeito será julgado perante a Câmara, pela prática de infrações político-administrativas"
+ },
+ {
+  "id": "organica-054",
+  "lei": "organica",
+  "artigo": "92",
+  "assunto": "Procuradoria",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a Procuradoria do Município é instituição permanente, diretamente subordinada",
+  "alternativas": [
+   "ao Prefeito, e executa privativamente a dívida ativa tributária.",
+   "ao Secretário de Governo, e executa privativamente a dívida ativa tributária.",
+   "ao Prefeito, e julga em última instância os recursos tributários.",
+   "à Câmara Municipal, e presta consultoria aos dois Poderes.",
+   "ao Secretário de Finanças, e lança os tributos municipais."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 92, que também lhe dá a representação judicial do Município e a consultoria do Poder Executivo.",
+  "trecho": "privativamente a execução da dívida ativa de natureza tributária"
+ },
+ {
+  "id": "organica-055",
+  "lei": "organica",
+  "artigo": "93",
+  "assunto": "Procuradoria",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o ingresso na classe inicial da carreira de Procurador Municipal faz-se por concurso público de",
+  "alternativas": [
+   "provas ou de provas e títulos, com a participação do Ministério Público.",
+   "provas e títulos, com a participação da OAB, Seção de Minas Gerais.",
+   "provas, com a participação da OAB, Seção de Minas Gerais.",
+   "provas e títulos, com a participação do Tribunal de Justiça.",
+   "provas ou de provas e títulos, sem participação de entidade externa."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 93, parágrafo único. O concurso é sempre de provas e títulos, não só de provas, e a entidade que participa é a OAB, e não o Ministério Público nem o Tribunal de Justiça.",
+  "trecho": "mediante concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil, Seção de Minas Gerais"
+ },
+ {
+  "id": "organica-056",
+  "lei": "organica",
+  "artigo": "94",
+  "assunto": "Procuradoria",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o Procurador-Geral do Município é",
+  "alternativas": [
+   "escolhido pelo Prefeito em lista tríplice formada pelos Procuradores de carreira do Município.",
+   "de livre designação pelo Prefeito, dentre os Procuradores estáveis integrantes da classe final da carreira.",
+   "nomeado pelo Prefeito, após aprovação do nome por dois terços dos membros da Câmara.",
+   "de livre designação pelo Prefeito, dentre advogados de reconhecido saber jurídico e reputação ilibada.",
+   "eleito pelos Procuradores de carreira, para mandato de dois anos, permitida uma recondução."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 94. A Lei Orgânica não exige que ele seja da carreira.",
+  "trecho": "de livre designação pelo Prefeito dentre advogado de reconhecido saber jurídico e de reputação ilibada"
+ },
+ {
+  "id": "organica-057",
+  "lei": "organica",
+  "artigo": "101",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, o provimento e a vacância dos cargos públicos são formalizados pelo Prefeito, respectivamente, por",
+  "alternativas": [
+   "portaria e decreto.",
+   "decreto e portaria.",
+   "decreto e contrato.",
+   "portaria e resolução.",
+   "resolução e portaria."
+  ],
+  "correta": "B",
+  "explicacao": "Provimento é por decreto (art. 101, I, “a”); vacância, por portaria (art. 101, II, “a”).",
+  "trecho": "vacância dos cargos públicos e demais atos de efeitos individuais"
+ },
+ {
+  "id": "organica-058",
+  "lei": "organica",
+  "artigo": "105",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a Prefeitura e a Câmara devem fornecer certidões requeridas para fim de direito determinado no prazo máximo de",
+  "alternativas": [
+   "5 dias.",
+   "15 dias.",
+   "10 dias.",
+   "20 dias.",
+   "30 dias."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 105. Quem negar ou retardar a certidão responde por isso.",
+  "trecho": "no prazo máximo de 15 (quinze) dias, certidões dos atos, contratos e decisões"
+ },
+ {
+  "id": "organica-059",
+  "lei": "organica",
+  "artigo": "111",
+  "assunto": "Bens municipais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a aquisição de bens imóveis pelo Município, por compra ou permuta, depende de",
+  "alternativas": [
+   "prévia avaliação, dispensada a autorização legislativa.",
+   "autorização legislativa, dispensada a avaliação.",
+   "prévia avaliação e autorização legislativa.",
+   "decreto do Prefeito e parecer do Tribunal de Contas.",
+   "prévia avaliação e homologação judicial."
+  ],
+  "correta": "C",
+  "explicacao": "Está no art. 111: na compra e na permuta, as duas exigências se somam. A aquisição por doação com encargo é tratada à parte e depende de lei complementar (art. 49, XI).",
+  "trecho": "dependerá de prévia avaliação e autorização legislativa"
+ },
+ {
+  "id": "organica-060",
+  "lei": "organica",
+  "artigo": "112",
+  "assunto": "Bens municipais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a doação, a venda ou a concessão de uso de fração de parques, praças, jardins, lagos públicos e áreas verdes estabelecidos nos projetos de loteamento é",
+  "alternativas": [
+   "permitida, mediante lei específica.",
+   "permitida, mediante licitação.",
+   "proibida, salvo para fins de interesse social.",
+   "proibida, salvo com autorização legislativa.",
+   "proibida, sem ressalva alguma."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 112 proíbe a doação, a venda e a concessão de uso dessas áreas e não abre exceção. Não confunda com o art. 108, § 2º, em que imóveis de lazer, esporte e cultura podem ter outro uso com interesse público e autorização legislativa.",
+  "trecho": "São proibidas a doação, venda ou concessão de uso de qualquer fração dos parques, praças, jardins, lagos públicos"
+ },
+ {
+  "id": "organica-061",
+  "lei": "organica",
+  "artigo": "113",
+  "assunto": "Bens municipais",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a permissão de uso de bem público municipal é feita a título precário, por",
+  "alternativas": [
+   "ato unilateral do Prefeito, através de decreto.",
+   "portaria do órgão responsável, por até 180 dias.",
+   "contrato por prazo determinado, após concorrência.",
+   "resolução da Câmara, por proposta do Prefeito.",
+   "lei específica, com termo assinado pelas partes."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 113, § 4º. A portaria por até 180 dias é da autorização de uso (§ 5º), e a concessão pede lei, concorrência e contrato (§ 3º).",
+  "trecho": "por ato unilateral do Prefeito, através de decreto"
+ },
+ {
+  "id": "organica-062",
+  "lei": "organica",
+  "artigo": "113",
+  "assunto": "Bens municipais",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a autorização de uso de bem público municipal, para atividades específicas e transitórias, tem prazo máximo de",
+  "alternativas": [
+   "180 dias, prorrogável por igual período.",
+   "90 dias, prorrogável por igual período.",
+   "180 dias, vedada a prorrogação.",
+   "120 dias, prorrogável por igual período.",
+   "1 ano, vedada a prorrogação."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 113, § 5º, incluído pela Emenda 1/2021. Ela é feita por portaria do órgão responsável.",
+  "trecho": "máximo de 180 (cento e oitenta) dias, podendo ser prorrogado por igual período"
+ },
+ {
+  "id": "organica-063",
+  "lei": "organica",
+  "artigo": "110",
+  "assunto": "Bens municipais",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, preferencialmente à venda ou à doação de seus bens imóveis, o Município outorgará",
+  "alternativas": [
+   "concessão de direito real de uso, com autorização legislativa e concorrência.",
+   "permissão de uso, por decreto do Prefeito e a título precário.",
+   "concessão de direito real de uso, por decreto do Prefeito e sem concorrência.",
+   "autorização de uso, por portaria do órgão responsável e por até 180 dias.",
+   "cessão de uso, com autorização legislativa e termo administrativo próprio."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 110. A concorrência só pode ser dispensada por lei, quando o uso se destinar a outro órgão ou entidade da Administração Pública (§ 1º). Permissão e autorização de uso são atos precários (art. 113, §§ 4º e 5º) e não têm essa preferência.",
+  "trecho": "O Município, preferencialmente à venda ou doação, de seus bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência pública."
+ },
+ {
+  "id": "organica-064",
+  "lei": "organica",
+  "artigo": "116",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a concessão de serviço público municipal só será feita com",
+  "alternativas": [
+   "autorização legislativa e termo precário, precedido de edital de chamamento.",
+   "decreto do Prefeito e contrato, precedido de edital de chamamento.",
+   "decreto do Prefeito e termo precário, precedido de concorrência pública.",
+   "autorização legislativa e contrato, precedido de concorrência pública.",
+   "autorização legislativa e contrato, precedido de consulta aos usuários."
+  ],
+  "correta": "D",
+  "explicacao": "Está no art. 116. O edital de chamamento e o caráter precário são da permissão de serviço público, e não da concessão. O ajuste feito em desacordo com essas regras é nulo de pleno direito (§ 1º).",
+  "trecho": "A permissão de serviço público a título precário, será feita após edital de chamamento de interessados para escolha do melhor pretendente, sendo que a concessão só será feita com autorização legislativa, mediante contrato, precedido de concorrência pública."
+ },
+ {
+  "id": "organica-065",
+  "lei": "organica",
+  "artigo": "137-A",
+  "assunto": "Orçamento",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, a execução das emendas individuais à lei orçamentária é obrigatória no montante de",
+  "alternativas": [
+   "1,2% da receita corrente líquida do exercício anterior.",
+   "1,55% da receita corrente líquida do exercício anterior.",
+   "1,4% da receita corrente líquida do exercício anterior.",
+   "2% da receita corrente líquida do exercício anterior.",
+   "0,1% da receita corrente líquida do exercício anterior."
+  ],
+  "correta": "B",
+  "explicacao": "O percentual do art. 137-A já foi 1,2% (2020) e 1,4% (2025). A Emenda 1/2026 passou para 1,55%. O 0,1% é das emendas de bancada (§ 8º).",
+  "trecho": "1,55% (um inteiro e cinquenta e cinco centésimos por cento) da receita corrente líquida realizada no exercício anterior"
+ },
+ {
+  "id": "organica-066",
+  "lei": "organica",
+  "artigo": "137-A",
+  "assunto": "Orçamento",
+  "nivel": "Fácil",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, do percentual das emendas individuais ao projeto de lei orçamentária, deve ser destinada a ações e serviços públicos de saúde",
+  "alternativas": [
+   "a metade.",
+   "um quarto.",
+   "um terço.",
+   "dois terços.",
+   "a totalidade."
+  ],
+  "correta": "A",
+  "explicacao": "Está no art. 137-A, § 2º, regra mantida pela Emenda 1/2026.",
+  "trecho": "a metade deste percentual será destinada a ações e serviços públicos de saúde"
+ },
+ {
+  "id": "organica-067",
+  "lei": "organica",
+  "artigo": "137-A",
+  "assunto": "Orçamento",
+  "nivel": "Médio",
+  "enunciado": "Na redação vigente da Lei Orgânica de Santa Luzia, havendo impedimento de ordem técnica na execução de emenda individual, o Poder Executivo enviará as justificativas ao Poder Legislativo em até",
+  "alternativas": [
+   "30 dias após a publicação da lei orçamentária.",
+   "90 dias após a publicação da lei orçamentária.",
+   "60 dias após a publicação da lei orçamentária.",
+   "120 dias após a publicação da lei orçamentária.",
+   "180 dias após a publicação da lei orçamentária."
+  ],
+  "correta": "B",
+  "explicacao": "Está no art. 137-A, § 3º, I, com a redação da Emenda 2/2021. As etapas seguintes têm 30 dias cada.",
+  "trecho": "após a publicação da lei orçamentária, o Poder Executivo enviará ao Poder Legislativo"
+ },
+ {
+  "id": "organica-068",
+  "lei": "organica",
+  "artigo": "139",
+  "assunto": "Orçamento",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, rejeitado pela Câmara o projeto de lei orçamentária anual, prevalecerá para o ano seguinte",
+  "alternativas": [
+   "o projeto original do Executivo, promulgado pelo Prefeito.",
+   "o orçamento elaborado pela Mesa da Câmara, por resolução.",
+   "o orçamento do exercício em curso, sem atualização de valores.",
+   "o projeto original do Executivo, com redução de um terço.",
+   "o orçamento do exercício em curso, com os valores atualizados."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 139. O projeto original só é promulgado quando a Câmara não o envia à sanção no prazo (art. 138).",
+  "trecho": "o orçamento do exercício em curso, aplicando-se-lhe a atualização dos valores"
+ },
+ {
+  "id": "organica-069",
+  "lei": "organica",
+  "artigo": "189",
+  "assunto": "Política urbana e ordem social",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, ao proprietário de solo urbano não edificado que descumprir a exigência de adequado aproveitamento aplica-se, em primeiro lugar,",
+  "alternativas": [
+   "imposto progressivo no tempo.",
+   "desapropriação com pagamento em títulos.",
+   "desapropriação com pagamento em dinheiro.",
+   "multa diária e embargo da área.",
+   "parcelamento ou edificação compulsória."
+  ],
+  "correta": "E",
+  "explicacao": "O art. 189, § 1º, segue a ordem da Constituição (art. 182, § 4º): parcelamento ou edificação, imposto progressivo e, por fim, desapropriação com títulos.",
+  "trecho": "parcelamento ou edificação compulsória"
+ },
+ {
+  "id": "organica-070",
+  "lei": "organica",
+  "artigo": "195",
+  "assunto": "Política urbana e ordem social",
+  "nivel": "Médio",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, a gratuidade no transporte coletivo urbano só pode ser fixada mediante",
+  "alternativas": [
+   "decreto que indique a fonte de recursos para custeá-la.",
+   "lei aprovada por dois terços dos membros da Câmara.",
+   "acordo entre o Município e as empresas operadoras.",
+   "lei precedida de consulta aos usuários do serviço.",
+   "lei que indique a fonte de recursos para custeá-la."
+  ],
+  "correta": "E",
+  "explicacao": "Está no art. 195, § 2º. A própria Lei Orgânica já garante a gratuidade aos maiores de 65 anos (art. 198).",
+  "trecho": "mediante lei que indique a fonte de recursos para custeá-la"
+ },
+ {
+  "id": "organica-071",
+  "lei": "organica",
+  "artigo": "219",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Fácil",
+  "enunciado": "Segundo a Lei Orgânica de Santa Luzia, dar nome de pessoa viva a bem ou serviço público municipal é",
+  "alternativas": [
+   "permitido, por lei aprovada por dois terços.",
+   "vedado, exceto para cidadão honorário.",
+   "permitido, por decreto do Prefeito.",
+   "vedado, qualquer que seja a natureza do bem.",
+   "vedado, exceto para escolas e praças."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 219 não prevê exceção.",
+  "trecho": "O Município não poderá dar nomes de pessoas vivas a bens e serviços públicos de qualquer natureza"
+ },
+ {
+  "id": "organica-072",
+  "lei": "organica",
+  "artigo": "47",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "A Câmara Municipal de Santa Luzia tem 21 Vereadores. De acordo com a Lei Orgânica, analise as assertivas sobre os seus quóruns:\nI- A proposta de emenda à Lei Orgânica que recebe 13 votos favoráveis em cada turno não é aprovada.\nII- O veto do Prefeito é rejeitado pelo voto de 11 Vereadores.\nIII- O parecer prévio do Tribunal de Contas sobre as contas do Prefeito deixa de prevalecer pelo voto de 11 Vereadores.\nIV- A Comissão Parlamentar de Inquérito pode ser requerida por 7 Vereadores.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "II, III e IV, apenas.",
+   "I, II e IV, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "Em 21 Vereadores, um terço são 7, a maioria absoluta são 11 e dois terços são 14. A assertiva III está errada: afastar o parecer prévio exige dois terços (art. 57, § 3º), e não maioria absoluta.",
+  "trecho": "aprovada por 2/3 (dois terços) dos membros da Câmara Municipal",
+  "apoio": [
+   {
+    "artigo": "21",
+    "trecho": "A Câmara Municipal é composta de 21 (vinte e um) Vereadores"
+   },
+   {
+    "artigo": "53",
+    "trecho": "considerando-se rejeitado pelo voto da maioria absoluta dos vereadores"
+   },
+   {
+    "artigo": "57",
+    "trecho": "Somente por decisão de 2/3 (dois terços) dos membros da Câmara Municipal"
+   },
+   {
+    "artigo": "31",
+    "trecho": "mediante requerimento de 1/3(um terço) de seus membros"
+   }
+  ]
+ },
+ {
+  "id": "organica-073",
+  "lei": "organica",
+  "artigo": "47",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "Sete dos 21 Vereadores de Santa Luzia apresentaram proposta de emenda à Lei Orgânica. A Câmara deu-lhe 15 votos favoráveis no primeiro turno e, oito dias depois, 16 votos favoráveis no segundo. De acordo com a Lei Orgânica de Santa Luzia, a proposta",
+  "alternativas": [
+   "não foi validamente aprovada, pois a iniciativa exigia a maioria absoluta da Câmara.",
+   "não foi validamente aprovada, pois faltou o intervalo mínimo entre os turnos.",
+   "não foi validamente aprovada, pois cada turno exigia o voto de quatro quintos da Câmara.",
+   "foi validamente aprovada e deve ser enviada ao Prefeito, para sanção ou veto.",
+   "foi validamente aprovada e deve ser promulgada pela Mesa da Câmara."
+  ],
+  "correta": "B",
+  "explicacao": "O art. 47, § 1º, exige intervalo mínimo de dez dias entre os turnos, e só houve oito. A iniciativa de um terço (7 de 21) e o quórum de dois terços (14 votos) foram cumpridos.",
+  "trecho": "votada em dois turnos, com interstício mínimo de dez dias",
+  "apoio": [
+   {
+    "artigo": "21",
+    "trecho": "A Câmara Municipal é composta de 21 (vinte e um) Vereadores"
+   }
+  ]
+ },
+ {
+  "id": "organica-074",
+  "lei": "organica",
+  "artigo": "40",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Difícil",
+  "enunciado": "O Prefeito de Santa Luzia praticou os seguintes atos:\nI. Convocou extraordinariamente a Câmara, por exigência do interesse da administração.\nII. Nomeou candidato aprovado em concurso para cargo do quadro de servidores da Câmara.\nIII. Alterou, por decreto, o Regimento Interno da Câmara.\nIV. Expediu decreto para regulamentar uma lei municipal.\nV. Concedeu, por decreto, título de cidadão honorário.\nDe acordo com a Lei Orgânica, houve usurpação de competência da Câmara ou de seu Presidente nos atos descritos em:",
+  "alternativas": [
+   "I e III, apenas.",
+   "II e V, apenas.",
+   "II, III e V, apenas.",
+   "I, III e IV, apenas.",
+   "II, IV e V, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "O provimento dos cargos da Câmara cabe ao seu Presidente (arts. 38, XIV, e 71, VIII); o Regimento Interno e o título honorário são da Câmara (art. 40, II e XVI). Convocar a Câmara e regulamentar leis são atos do próprio Prefeito (art. 71, III e XXI).",
+  "trecho": "Conceder título de cidadão honorário ou conferir homenagem",
+  "apoio": [
+   {
+    "artigo": "71",
+    "trecho": "exceto daqueles pertencentes ao quadro da Câmara Municipal, cuja competência é do Presidente da Câmara"
+   },
+   {
+    "artigo": "38",
+    "trecho": "nomear, exonerar, promover e conceder licença aos servidores da Câmara na forma da lei"
+   }
+  ]
+ },
+ {
+  "id": "organica-075",
+  "lei": "organica",
+  "artigo": "37",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Difícil",
+  "enunciado": "O Presidente da Câmara Municipal de Santa Luzia, sem a participação dos demais membros da Mesa, praticou os seguintes atos:\nI. Representou a Câmara em juízo.\nII. Propôs projeto de resolução para criar cargos nos serviços da Câmara.\nIII. Ordenou despesas de administração da Câmara.\nIV. Promulgou emenda à Lei Orgânica.\nV. Promulgou uma resolução aprovada pelo Plenário.\nDe acordo com a Lei Orgânica, houve usurpação de competência da Mesa nos atos descritos em:",
+  "alternativas": [
+   "I e III, apenas.",
+   "II, IV e V, apenas.",
+   "IV e V, apenas.",
+   "II e IV, apenas.",
+   "I, II e III, apenas."
+  ],
+  "correta": "D",
+  "explicacao": "Propor a criação de cargos da Câmara e promulgar emenda à Lei Orgânica cabem à Mesa (art. 37, II e III). Representar a Câmara, ordenar despesas e promulgar resoluções são atribuições do Presidente (art. 38, I, IV e VII).",
+  "trecho": "propor projetos de resoluções que criem ou extingam cargos nos serviços da Câmara",
+  "apoio": [
+   {
+    "artigo": "38",
+    "trecho": "promulgar as Resoluções e Decretos Legislativos"
+   },
+   {
+    "artigo": "47",
+    "trecho": "será promulgada pela Mesa da Câmara com o respectivo número de ordem"
+   }
+  ]
+ },
+ {
+  "id": "organica-076",
+  "lei": "organica",
+  "artigo": "50",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "A Vereadora Lúcia apresentou, sozinha, à Câmara Municipal de Santa Luzia projetos de lei com os seguintes objetos:\nI. Criação de uma Secretaria Municipal de Turismo.\nII. Aumento da remuneração dos cargos de uma autarquia municipal.\nIII. Regras sobre a limpeza de lotes vagos particulares.\nIV. Autorização para abertura de crédito suplementar no orçamento da Prefeitura.\nV. Declaração de utilidade pública de uma entidade assistencial.\nDe acordo com a Lei Orgânica, houve usurpação da iniciativa exclusiva do Prefeito nos projetos descritos em:",
+  "alternativas": [
+   "I e II, apenas.",
+   "III e V, apenas.",
+   "I, II e IV, apenas.",
+   "I, II e III, apenas.",
+   "II, IV e V, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "Criação de Secretarias, remuneração na administração direta e autárquica e abertura de créditos são de iniciativa exclusiva do Prefeito (art. 50, I, III e IV). Nos demais temas vale a regra geral: qualquer Vereador pode propor a lei (art. 48).",
+  "trecho": "criação, estruturação e atribuições das Secretarias ou Departamentos e órgãos da Administração Pública",
+  "apoio": [
+   {
+    "artigo": "48",
+    "trecho": "A iniciativa das leis cabe a qualquer Vereador"
+   }
+  ]
+ },
+ {
+  "id": "organica-077",
+  "lei": "organica",
+  "artigo": "50",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "O Prefeito de Santa Luzia enviou à Câmara projeto de lei que aumenta em 4% a remuneração dos servidores da administração direta. Um Vereador apresentou emenda para elevar o índice a 6%, com aumento da despesa prevista. De acordo com a Lei Orgânica de Santa Luzia, a emenda é",
+  "alternativas": [
+   "inadmissível, porque projeto de iniciativa exclusiva do Prefeito não pode receber emenda alguma de Vereador.",
+   "admissível, desde que seja assinada pela metade dos Vereadores.",
+   "inadmissível, por aumentar a despesa prevista em projeto de iniciativa exclusiva do Prefeito.",
+   "admissível, desde que seja aprovada pela maioria absoluta dos membros da Câmara.",
+   "admissível, desde que indique recursos provenientes da anulação de outras despesas."
+  ],
+  "correta": "C",
+  "explicacao": "O art. 50, parágrafo único, veda o aumento da despesa prevista, e não toda e qualquer emenda. A ressalva alcança a matéria orçamentária, que não é o caso, e a assinatura da metade dos Vereadores só aparece nos projetos da Mesa da Câmara (art. 51, parágrafo único).",
+  "trecho": "Não será admitido aumento de despesa prevista nos projetos de iniciativa exclusiva do Prefeito Municipal",
+  "apoio": [
+   {
+    "artigo": "51",
+    "trecho": "se assinada pela metade dos Vereadores"
+   }
+  ]
+ },
+ {
+  "id": "organica-078",
+  "lei": "organica",
+  "artigo": "52",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "Em 10 de junho, o Prefeito de Santa Luzia solicitou urgência para dois projetos de sua iniciativa: um de lei ordinária e outro que institui o novo Código de Obras. Não houve convocação extraordinária em julho e, em 15 de setembro, nenhum deles havia sido votado. De acordo com a Lei Orgânica de Santa Luzia, nessa data",
+  "alternativas": [
+   "os dois projetos sobrestam as demais proposições, pois o prazo de urgência se esgotou para ambos.",
+   "nenhum dos projetos sobresta as demais proposições, pois o recesso de julho faz o prazo recomeçar do início.",
+   "só o projeto do Código de Obras sobresta as demais proposições, por exigir maioria absoluta para a aprovação.",
+   "o projeto de lei ordinária está aprovado por decurso de prazo, e o do Código de Obras segue o rito comum.",
+   "só o projeto de lei ordinária sobresta as demais proposições, pois o prazo de urgência não se aplica ao outro."
+  ],
+  "correta": "E",
+  "explicacao": "O Código de Obras é lei complementar (art. 49), e o prazo de 45 dias não se aplica a ela (art. 52, § 3º). Para a lei ordinária, o prazo apenas não corre no recesso de julho e já terminou em 15 de setembro; a consequência é o sobrestamento, não a aprovação automática.",
+  "trecho": "nem se aplica aos projetos de leis complementares",
+  "apoio": [
+   {
+    "artigo": "49",
+    "trecho": "Código de Obras"
+   },
+   {
+    "artigo": "22",
+    "trecho": "de 1º de fevereiro a 30 de junho e de 1º de agosto a 31 de dezembro"
+   }
+  ]
+ },
+ {
+  "id": "organica-079",
+  "lei": "organica",
+  "artigo": "53",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "O Prefeito de Santa Luzia recebeu projeto de lei aprovado pela Câmara e deixou passar o prazo de veto em silêncio. Nas 48 horas seguintes, também não promulgou a lei. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "o Presidente da Câmara deve promulgar a lei em 48 horas e, se não o fizer, caberá ao Vice-Presidente da Câmara.",
+   "o Vice-Prefeito deve promulgar a lei em 48 horas e, se não o fizer, caberá ao Presidente da Câmara fazê-lo.",
+   "a Mesa da Câmara deve promulgar a lei em 48 horas e, se não o fizer, caberá ao Plenário decidir sobre ela.",
+   "o projeto é tido como vetado e volta à Câmara, que deve apreciar o veto dentro de trinta dias do recebimento.",
+   "o projeto volta ao Plenário, que deve confirmá-lo por maioria absoluta antes de qualquer promulgação."
+  ],
+  "correta": "A",
+  "explicacao": "O silêncio vale como sanção tácita (art. 53, § 3º). Sem promulgação pelo Prefeito em 48 horas, a obrigação passa ao Presidente da Câmara, em igual prazo, e depois ao Vice-Presidente da Câmara (§ 7º).",
+  "trecho": "Se este não o fizer no citado prazo, a lei será promulgada pelo Vice-Presidente da Câmara"
+ },
+ {
+  "id": "organica-080",
+  "lei": "organica",
+  "artigo": "53",
+  "assunto": "Processo legislativo",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre o veto, de acordo com a Lei Orgânica de Santa Luzia:\nI- O Prefeito pode vetar apenas uma expressão contida no texto de um inciso.\nII- Os motivos do veto devem ser comunicados ao Presidente da Câmara dentro de 48 horas.\nIII- O veto não apreciado pela Câmara no prazo de trinta dias considera-se mantido.\nIV- O veto pode ser apreciado pelo Plenário mesmo sem parecer das Comissões.\nV- Rejeitado o veto, o projeto é enviado ao Prefeito para promulgação.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e V, apenas.",
+   "II e III, apenas.",
+   "II, IV e V, apenas.",
+   "III, IV e V, apenas.",
+   "I e IV, apenas."
+  ],
+  "correta": "C",
+  "explicacao": "A assertiva I está errada porque o veto parcial abrange o texto integral de artigo, parágrafo, inciso ou alínea (art. 53, § 2º). A III erra porque o veto não apreciado vai para a Ordem do Dia da sessão imediata, sobrestadas as demais proposições (§ 6º).",
+  "trecho": "O veto parcial somente abrangerá texto integral do artigo, do parágrafo, de inciso ou de alínea"
+ },
+ {
+  "id": "organica-081",
+  "lei": "organica",
+  "artigo": "31",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Médio",
+  "enunciado": "De acordo com a Lei Orgânica de Santa Luzia, cabe às comissões permanentes da Câmara, EXCETO:",
+  "alternativas": [
+   "realizar audiências públicas com entidades da sociedade civil.",
+   "julgar as contas do Prefeito e da Mesa Diretora.",
+   "convocar Secretários Municipais para prestarem informações.",
+   "receber reclamações contra omissões de autoridades públicas.",
+   "solicitar depoimento de qualquer autoridade ou cidadão."
+  ],
+  "correta": "B",
+  "explicacao": "Julgar as contas do Prefeito e da Mesa é competência privativa da Câmara (art. 40, VII); a Comissão de Finanças só examina e emite parecer (art. 135, I). As outras quatro atribuições estão no art. 31, § 1º, II a V.",
+  "trecho": "solicitar depoimento de qualquer autoridade ou cidadão",
+  "apoio": [
+   {
+    "artigo": "40",
+    "trecho": "Decretar a perda do mandato do Prefeito e dos Vereadores"
+   }
+  ]
+ },
+ {
+  "id": "organica-082",
+  "lei": "organica",
+  "artigo": "22",
+  "assunto": "Câmara Municipal",
+  "nivel": "Médio",
+  "enunciado": "Em julho, durante o recesso, o Prefeito de Santa Luzia convocou extraordinariamente a Câmara para votar um projeto sobre contratação temporária. Aberta a sessão, a maioria dos Vereadores quis votar também um projeto sobre o comércio local, estranho à convocação. De acordo com a Lei Orgânica de Santa Luzia, a Câmara",
+  "alternativas": [
+   "pode votar os dois projetos, por decisão da maioria de seus membros.",
+   "pode votar os dois projetos, desde que o Prefeito esteja de acordo.",
+   "só pode deliberar sobre o projeto da contratação temporária.",
+   "não pode votar nenhum deles, pois só o seu Presidente a convoca.",
+   "não pode votar nenhum deles, pois o recesso impede deliberações."
+  ],
+  "correta": "C",
+  "explicacao": "Na sessão extraordinária, a Câmara só delibera sobre a matéria da convocação (art. 22, § 4º). O Prefeito pode convocá-la quando entender necessário (§ 3º, I).",
+  "trecho": "a Câmara Municipal somente deliberará sobre a matéria para a qual foi convocada"
+ },
+ {
+  "id": "organica-083",
+  "lei": "organica",
+  "artigo": "29",
+  "assunto": "Mesa e comissões da Câmara",
+  "nivel": "Difícil",
+  "enunciado": "Na eleição da Mesa da Câmara de Santa Luzia para o primeiro biênio da legislatura, estavam presentes 19 dos 21 Vereadores. Na primeira votação para Presidente, João recebeu 10 votos e Ana, 9. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "João está eleito, pois obteve a maioria dos votos dos presentes.",
+   "haverá segunda votação, em que se exige a maioria absoluta dos membros.",
+   "estará eleito, sem nova votação, o mais idoso dos dois candidatos.",
+   "a eleição será refeita em outra data, com a presença de todos os membros.",
+   "haverá segunda votação, decidida pela maioria simples dos presentes."
+  ],
+  "correta": "E",
+  "explicacao": "Na primeira votação exige-se a maioria absoluta dos membros da Câmara, isto é, 11 votos, e não a maioria dos presentes. Sem esse número, há segunda votação por maioria simples dos presentes (art. 29, § 1º, VIII e IX); a idade só desempata a segunda votação.",
+  "trecho": "decidindo-se a eleição, nesta fase, pelo voto da maioria simples dos presentes",
+  "apoio": [
+   {
+    "artigo": "21",
+    "trecho": "A Câmara Municipal é composta de 21 (vinte e um) Vereadores"
+   }
+  ]
+ },
+ {
+  "id": "organica-084",
+  "lei": "organica",
+  "artigo": "44",
+  "assunto": "Vereadores",
+  "nivel": "Médio",
+  "enunciado": "Paulo, Vereador de Santa Luzia, foi nomeado Secretário Municipal e quer assumir o novo cargo sem deixar definitivamente a vereança. De acordo com a Lei Orgânica de Santa Luzia, Paulo",
+  "alternativas": [
+   "fica automaticamente licenciado e pode optar pela remuneração do mandato.",
+   "fica automaticamente licenciado, mas só pode receber o subsídio de Secretário.",
+   "perde o mandato, pois não pode ocupar cargo de livre exoneração no Município.",
+   "depende de licença por interesse particular, de até 120 dias por sessão legislativa.",
+   "pode exercer os dois cargos e receber por ambos, se os horários forem compatíveis."
+  ],
+  "correta": "A",
+  "explicacao": "O Vereador investido no cargo de Secretário não perde o mandato e é considerado automaticamente licenciado (art. 44, § 1º), com direito de optar pela remuneração do mandato (§ 5º). O art. 42, II, “a”, ressalva esse cargo da proibição, desde que haja a licença.",
+  "trecho": "Na hipótese do parágrafo primeiro, o Vereador poderá optar pela remuneração do mandato",
+  "apoio": [
+   {
+    "artigo": "42",
+    "trecho": "salvo o cargo de Secretário Municipal, Diretor ou Assessor, desde que se licencie do exercício do mandato"
+   }
+  ]
+ },
+ {
+  "id": "organica-085",
+  "lei": "organica",
+  "artigo": "43",
+  "assunto": "Vereadores",
+  "nivel": "Difícil",
+  "enunciado": "Rita, advogada e Vereadora de Santa Luzia já empossada, passou a patrocinar, junto ao Município, causa em que é interessada uma autarquia municipal. De acordo com a Lei Orgânica de Santa Luzia, Rita",
+  "alternativas": [
+   "está sujeita à perda do mandato, declarada de ofício pela Mesa da Câmara, sem votação em Plenário.",
+   "está sujeita à perda do mandato, declarada pela Câmara por voto nominal e dois terços dos membros.",
+   "não comete infração, pois a proibição de patrocinar causas só vigora entre o diploma e a posse.",
+   "está sujeita à perda do mandato, declarada pela Câmara por voto nominal e maioria absoluta.",
+   "não comete infração, pois a proibição só alcança as causas em que a Câmara seja interessada."
+  ],
+  "correta": "D",
+  "explicacao": "A conduta é vedada desde a posse (art. 42, II, “d”). Infringir as proibições do art. 42 é o caso do art. 43, I, em que a perda é declarada pela Câmara, por provocação da Mesa ou de partido nela representado (§ 2º); a declaração pela Mesa fica para os incisos III a VI.",
+  "trecho": "Nos casos dos incisos I e II, a perda do mandato será declarada pela Câmara por voto nominal e maioria absoluta",
+  "apoio": [
+   {
+    "artigo": "42",
+    "trecho": "patrocinar causa junto ao Município"
+   }
+  ]
+ },
+ {
+  "id": "organica-086",
+  "lei": "organica",
+  "artigo": "87",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Difícil",
+  "enunciado": "Marcos, servidor efetivo da Prefeitura de Santa Luzia, foi eleito e empossado Vereador. O horário do seu cargo é incompatível com o do mandato. De acordo com a Lei Orgânica de Santa Luzia, Marcos",
+  "alternativas": [
+   "será afastado do cargo, podendo optar pela sua remuneração, e o tempo de serviço contará também para promoção por merecimento.",
+   "será afastado do cargo, podendo optar pela sua remuneração, e o tempo de serviço não contará para promoção por merecimento.",
+   "será afastado do cargo, recebendo só o subsídio de Vereador, e o tempo de serviço não contará para promoção por merecimento.",
+   "será afastado do cargo, acumulando a remuneração dele com o subsídio, e o tempo de serviço contará para todos os efeitos.",
+   "será exonerado do cargo, recebendo só o subsídio de Vereador, e poderá voltar ao serviço por novo concurso."
+  ],
+  "correta": "B",
+  "explicacao": "Sem compatibilidade de horários, aplica-se ao Vereador a regra do Prefeito: afastamento com opção pela remuneração do cargo (art. 87, II e III). O tempo conta para todos os efeitos legais, exceto promoção por merecimento (inciso IV).",
+  "trecho": "será contado para todos os efeitos legais, exceto para promoção por merecimento"
+ },
+ {
+  "id": "organica-087",
+  "lei": "organica",
+  "artigo": "65",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Difícil",
+  "enunciado": "O Prefeito de Santa Luzia ficou impedido de exercer o cargo. O Vice-Prefeito recusou-se a substituí-lo e, chamado em seguida, o Presidente da Câmara também se recusou a assumir. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "o Vice-Prefeito fica sujeito à extinção do mandato, e o Presidente da Câmara perde o mandato de Vereador.",
+   "o Vice-Prefeito conserva o mandato, e o Presidente da Câmara deixa a presidência da Casa.",
+   "os dois conservam suas funções, e assume a Prefeitura o 1º Vice-Presidente da Câmara.",
+   "os dois conservam suas funções, e assume a Prefeitura o Procurador-Geral do Município.",
+   "o Vice-Prefeito fica sujeito à extinção do mandato, e o Presidente da Câmara deixa a presidência da Casa."
+  ],
+  "correta": "E",
+  "explicacao": "A recusa do Vice-Prefeito leva à extinção do mandato (art. 64, § 1º). A do Presidente da Câmara importa renúncia à função de dirigente do Legislativo, e não ao mandato de Vereador; elege-se outro Presidente, que assume a Prefeitura (art. 65, parágrafo único).",
+  "trecho": "renunciará incontinente à sua função de dirigente do Legislativo",
+  "apoio": [
+   {
+    "artigo": "64",
+    "trecho": "não poderá se recusar a substituir ou suceder o Prefeito, sob pena de extinção do mandato"
+   }
+  ]
+ },
+ {
+  "id": "organica-088",
+  "lei": "organica",
+  "artigo": "68",
+  "assunto": "Prefeito e Vice-Prefeito",
+  "nivel": "Difícil",
+  "enunciado": "O Prefeito de Santa Luzia ficará 20 dias consecutivos em Brasília, a serviço do Município. De acordo com a Lei Orgânica de Santa Luzia, ele",
+  "alternativas": [
+   "precisa de autorização da Câmara e terá direito ao subsídio.",
+   "precisa de autorização da Câmara e não terá direito ao subsídio.",
+   "não precisa de autorização da Câmara, por estar a serviço, e terá direito ao subsídio.",
+   "não precisa de autorização da Câmara, se o Vice-Prefeito assumir, e perde o subsídio.",
+   "só precisa comunicar a viagem à Câmara, por escrito, e terá direito ao subsídio."
+  ],
+  "correta": "A",
+  "explicacao": "A ausência por mais de 15 dias consecutivos depende sempre de autorização da Câmara, sob pena de perda do cargo (art. 68). Estar a serviço do Município não dispensa a autorização, mas garante o subsídio (parágrafo único, II).",
+  "trecho": "a serviço ou em missão de representação do Município",
+  "apoio": [
+   {
+    "artigo": "71",
+    "trecho": "solicitar, obrigatoriamente, autorização à Câmara Municipal para se ausentar do Município"
+   }
+  ]
+ },
+ {
+  "id": "organica-089",
+  "lei": "organica",
+  "artigo": "40",
+  "assunto": "Fiscalização e subsídios",
+  "nivel": "Difícil",
+  "enunciado": "Passados 60 dias da abertura da sessão legislativa ordinária, o Prefeito de Santa Luzia não encaminhou à Câmara a prestação de contas do exercício findo. De acordo com a Lei Orgânica de Santa Luzia, cabe à Câmara",
+  "alternativas": [
+   "declarar rejeitadas as contas do Prefeito, por decurso do prazo.",
+   "aguardar as contas, que podem ser enviadas em até 120 dias.",
+   "transferir ao Tribunal de Contas o julgamento das contas do Prefeito.",
+   "tomar as contas do Prefeito, através de Comissão Especial.",
+   "autorizar o Procurador-Geral a prestar as contas em nome do Prefeito."
+  ],
+  "correta": "D",
+  "explicacao": "O prazo do Prefeito é de 60 dias da abertura da sessão legislativa (art. 71, XI). Se as contas não vierem em tempo hábil, a Câmara as toma por Comissão Especial (art. 40, X). O Tribunal de Contas emite parecer prévio, e quem julga é a Câmara.",
+  "trecho": "Tomar as contas do Prefeito, através de Comissão Especial, quando não apresentadas em tempo hábil",
+  "apoio": [
+   {
+    "artigo": "71",
+    "trecho": "dentro de 60 (sessenta) dias da abertura da sessão legislativa ordinária a prestação de contas do exercício findo"
+   }
+  ]
+ },
+ {
+  "id": "organica-090",
+  "lei": "organica",
+  "artigo": "92",
+  "assunto": "Procuradoria",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a Procuradoria do Município, de acordo com a Lei Orgânica de Santa Luzia:\nI- É instituição permanente e essencial à função jurisdicional.\nII- É regida por lei própria.\nIII- O Procurador-Geral deve ser escolhido entre os integrantes da carreira.\nIV- Cabem-lhe a consultoria e o assessoramento dos Poderes Executivo e Legislativo.\nV- O concurso para a classe inicial da carreira tem a participação da OAB, Seção de Minas Gerais.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, III e IV, apenas.",
+   "I, II e V, apenas.",
+   "II e V, apenas.",
+   "I, II e IV, apenas.",
+   "III e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "As assertivas I e II estão nos arts. 92 e 93, e a V, no art. 93, parágrafo único. A III está errada: o Procurador-Geral é de livre designação do Prefeito dentre advogados de reconhecido saber jurídico e reputação ilibada (art. 94). A IV erra ao incluir o Legislativo: a consultoria é do Poder Executivo (art. 92), e a Câmara tem Procuradoria própria (art. 20, § 1º, VI).",
+  "trecho": "as atividades de consultorias e assessoramento do Poder Executivo e privativamente a execução da dívida ativa de natureza tributária",
+  "apoio": [
+   {
+    "artigo": "93",
+    "trecho": "com a participação da Ordem dos Advogados do Brasil, Seção de Minas Gerais"
+   },
+   {
+    "artigo": "94",
+    "trecho": "de livre designação pelo Prefeito dentre advogado de reconhecido saber jurídico"
+   }
+  ]
+ },
+ {
+  "id": "organica-091",
+  "lei": "organica",
+  "artigo": "92",
+  "assunto": "Procuradoria",
+  "nivel": "Difícil",
+  "enunciado": "Em Santa Luzia, surgiram três demandas judiciais: a Câmara quer ajuizar ação em defesa de suas prerrogativas; o Município precisa contestar uma ação de indenização; e há crédito tributário inscrito em dívida ativa a executar. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "a Procuradoria do Município atua nas três, por ser a única representante judicial dos dois Poderes.",
+   "a Mesa representa a Câmara na primeira, e a Procuradoria do Município atua nas outras duas.",
+   "o Presidente representa a Câmara na primeira, e a Secretaria de Finanças executa o crédito tributário.",
+   "o Prefeito representa a Câmara na primeira, e a Procuradoria do Município atua nas outras duas.",
+   "o Presidente representa a Câmara na primeira, e a Procuradoria do Município atua nas outras duas."
+  ],
+  "correta": "E",
+  "explicacao": "Representar a Câmara em juízo cabe ao seu Presidente (art. 38, I), e não à Mesa. A Procuradoria tem a representação judicial do Município e, privativamente, a execução da dívida ativa tributária (art. 92).",
+  "trecho": "incumbida da representação judicial do Município",
+  "apoio": [
+   {
+    "artigo": "38",
+    "trecho": "representar a Câmara em juízo e fora dele"
+   }
+  ]
+ },
+ {
+  "id": "organica-092",
+  "lei": "organica",
+  "artigo": "101",
+  "assunto": "Administração e atos municipais",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre a forma dos atos administrativos de competência do Prefeito, de acordo com a Lei Orgânica de Santa Luzia:\nI- A regulamentação de lei é feita por decreto.\nII- A aplicação de penalidade a servidor é feita por decreto.\nIII- A abertura de processo administrativo é feita por portaria.\nIV- A relotação de servidor no quadro de pessoal é feita por decreto.\nV- A admissão de servidor para serviço temporário é feita por contrato.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I, II e III, apenas.",
+   "I, III e V, apenas.",
+   "II e IV, apenas.",
+   "I, IV e V, apenas.",
+   "III e V, apenas."
+  ],
+  "correta": "B",
+  "explicacao": "As assertivas II e IV trocam a forma do ato: a aplicação de penalidades e a lotação e a relotação são feitas por portaria (art. 101, II, \"c\" e \"b\"). A regulamentação de lei é por decreto (I, \"b\"), e a admissão para serviço temporário, por contrato (III, \"a\").",
+  "trecho": "lotação e relotação nos quadros de pessoal"
+ },
+ {
+  "id": "organica-093",
+  "lei": "organica",
+  "artigo": "109",
+  "assunto": "Bens municipais",
+  "nivel": "Difícil",
+  "enunciado": "Com interesse público justificado, a Prefeitura de Santa Luzia quer dar um imóvel seu em pagamento de uma dívida e vender a particulares computadores usados. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "o imóvel exige avaliação e licitação; os computadores, avaliação e autorização legislativa.",
+   "o imóvel exige só autorização legislativa; os computadores, só licitação.",
+   "os dois casos exigem avaliação, autorização legislativa e licitação.",
+   "o imóvel exige avaliação e autorização legislativa; os computadores, avaliação e licitação.",
+   "os dois casos exigem avaliação, dispensadas a autorização legislativa e a licitação."
+  ],
+  "correta": "D",
+  "explicacao": "Toda alienação é precedida de avaliação. Para o imóvel da administração direta exige-se autorização legislativa, mas a dação em pagamento dispensa a licitação (art. 109, I, “a”). Para os móveis bastam avaliação e licitação (inciso II).",
+  "trecho": "quando móveis dependerá de avaliação prévia e de licitação"
+ },
+ {
+  "id": "organica-094",
+  "lei": "organica",
+  "artigo": "113",
+  "assunto": "Bens municipais",
+  "nivel": "Difícil",
+  "enunciado": "Uma associação pediu para usar, por três dias, parte de uma praça prevista em projeto de loteamento, para uma feira de artesanato. Reconhecido o interesse público, a Lei Orgânica de Santa Luzia permite que o uso seja consentido por",
+  "alternativas": [
+   "autorização de uso, em portaria do órgão responsável.",
+   "concessão de uso, em contrato precedido de concorrência.",
+   "permissão de uso, em portaria do órgão responsável.",
+   "autorização de uso, em lei específica de iniciativa do Prefeito.",
+   "cessão de uso, em termo administrativo próprio."
+  ],
+  "correta": "A",
+  "explicacao": "A autorização de uso serve a usos específicos e transitórios e é dada por portaria (art. 113, § 5º). A concessão de uso de praça de loteamento é proibida (art. 112), a permissão se faz por decreto (art. 113, § 4º), e a cessão destina-se a entes públicos (art. 113-A).",
+  "trecho": "será feita a título precário, por portaria expedida pelo órgão responsável, para atividades ou usos específicos e transitórios",
+  "apoio": [
+   {
+    "artigo": "112",
+    "trecho": "São proibidas a doação, venda ou concessão de uso de qualquer fração dos parques, praças"
+   }
+  ]
+ },
+ {
+  "id": "organica-095",
+  "lei": "organica",
+  "artigo": "113-A",
+  "assunto": "Bens municipais",
+  "nivel": "Difícil",
+  "enunciado": "O Município de Santa Luzia, com interesse público demonstrado, quer ceder o uso de uma sala a uma autarquia municipal e o de um galpão a uma instituição estadual. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "as duas cessões dependem de autorização legislativa, e o Município pode retomar os dois bens a qualquer momento.",
+   "só a cessão da sala depende de autorização legislativa, e o Município pode retomar os dois bens a qualquer momento.",
+   "só a cessão do galpão depende de autorização legislativa, e o Município só pode retomar os bens no fim do prazo ajustado.",
+   "só a cessão do galpão depende de autorização legislativa, e o Município pode retomar os dois bens a qualquer momento.",
+   "nenhuma das cessões depende de autorização legislativa, e o Município só pode retomar os bens no fim do prazo ajustado."
+  ],
+  "correta": "D",
+  "explicacao": "A autorização legislativa é exigida na cessão a instituição federal, estadual ou a outro Município (art. 113-A, § 2º), e não na cessão a autarquia do próprio Município. A retomada pode ocorrer a qualquer momento (§ 3º).",
+  "trecho": "A administração pública municipal pode retomar, a qualquer momento, o bem cedido"
+ },
+ {
+  "id": "organica-096",
+  "lei": "organica",
+  "artigo": "144",
+  "assunto": "Orçamento",
+  "nivel": "Difícil",
+  "enunciado": "Uma enchente imprevisível causou calamidade pública em Santa Luzia, e a lei orçamentária não tem recursos para o socorro urgente. De acordo com a Lei Orgânica de Santa Luzia, o Prefeito pode",
+  "alternativas": [
+   "abrir crédito especial, por decreto, sem autorização legislativa.",
+   "abrir crédito extraordinário, por portaria.",
+   "abrir crédito suplementar, por decreto, sem indicar os recursos.",
+   "realizar a despesa sem crédito, para regularização posterior.",
+   "abrir crédito extraordinário, por decreto."
+  ],
+  "correta": "E",
+  "explicacao": "O crédito extraordinário atende a despesas imprevisíveis e urgentes, como as de calamidade pública (art. 144, § 3º), e é aberto por decreto (art. 101, I, “e”). Os créditos suplementares e especiais exigem autorização legislativa e indicação dos recursos (art. 144, V).",
+  "trecho": "A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes",
+  "apoio": [
+   {
+    "artigo": "101",
+    "trecho": "abertura de créditos especiais e suplementares até o limite autorizado por lei, como de créditos extraordinários"
+   },
+   {
+    "artigo": "131",
+    "trecho": "salvo a que correr por conta do crédito extraordinário"
+   }
+  ]
+ },
+ {
+  "id": "organica-097",
+  "lei": "organica",
+  "artigo": "144",
+  "assunto": "Orçamento",
+  "nivel": "Médio",
+  "enunciado": "São vedações orçamentárias previstas na Lei Orgânica de Santa Luzia, EXCETO:",
+  "alternativas": [
+   "a instituição de fundos de qualquer natureza sem autorização legislativa prévia.",
+   "o início de programas ou projetos não incluídos na lei orçamentária anual.",
+   "o remanejamento de recursos de um órgão para outro sem autorização legislativa prévia.",
+   "a abertura de crédito suplementar com autorização legislativa prévia e indicação dos recursos.",
+   "a concessão ou utilização de créditos ilimitados."
+  ],
+  "correta": "D",
+  "explicacao": "O art. 144, V, só veda o crédito suplementar ou especial aberto sem autorização legislativa e sem indicação dos recursos. As demais condutas estão proibidas nos incisos I, VI, VII e IX.",
+  "trecho": "a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes"
+ },
+ {
+  "id": "organica-098",
+  "lei": "organica",
+  "artigo": "135",
+  "assunto": "Orçamento",
+  "nivel": "Difícil",
+  "enunciado": "Uma Vereadora de Santa Luzia prepara emenda ao projeto de lei do orçamento anual para reformar uma escola, despesa compatível com o plano plurianual. De acordo com a Lei Orgânica de Santa Luzia, ela pode indicar como fonte dos recursos",
+  "alternativas": [
+   "a anulação de dotação para pessoal da Secretaria de Obras.",
+   "a anulação de dotação para a compra de veículos.",
+   "a anulação de dotação para o serviço da dívida municipal.",
+   "a anulação de dotação para encargos da folha de pessoal.",
+   "a previsão de arrecadar mais do que o estimado no projeto."
+  ],
+  "correta": "B",
+  "explicacao": "Só se admitem recursos vindos da anulação de despesas, e ficam de fora as dotações para pessoal, seus encargos e o serviço da dívida (art. 135, § 2º, II). Por isso também não serve a simples expectativa de arrecadação maior.",
+  "trecho": "indiquem os recursos necessários, admitidos apenas os provenientes de anulação de despesas"
+ },
+ {
+  "id": "organica-099",
+  "lei": "organica",
+  "artigo": "137-A",
+  "assunto": "Orçamento",
+  "nivel": "Difícil",
+  "enunciado": "Uma emenda individual ao orçamento de Santa Luzia teve impedimento técnico insuperável. Nos prazos legais, o Executivo enviou as justificativas, a Câmara indicou o remanejamento e o Executivo encaminhou o projeto de lei. Nos 30 dias seguintes ao término do prazo de envio do projeto, a Câmara não deliberou. De acordo com a Lei Orgânica de Santa Luzia,",
+  "alternativas": [
+   "o remanejamento será implementado por ato do Poder Executivo.",
+   "a emenda voltará a ser de execução obrigatória, na forma original.",
+   "o remanejamento será promulgado pelo Presidente da Câmara.",
+   "o projeto sobrestará a pauta da Câmara até a sua votação final.",
+   "o Executivo deverá enviar novo projeto de lei, em mais 30 dias."
+  ],
+  "correta": "A",
+  "explicacao": "É a última etapa do art. 137-A, § 3º, IV: sem deliberação da Câmara, o próprio Executivo implementa o remanejamento, nos termos da lei orçamentária. Depois desse prazo, a programação com impedimento justificado deixa de ser de execução obrigatória (§ 4º). Esse rito copia regra que a Constituição Federal deixou de prever em 2019 (EC 100); aqui vale o texto municipal.",
+  "trecho": "o remanejamento será implementado por ato do Poder Executivo, nos termos previstos na lei orçamentária"
+ },
+ {
+  "id": "organica-100",
+  "lei": "organica",
+  "artigo": "19",
+  "assunto": "Competências e vedações",
+  "nivel": "Difícil",
+  "enunciado": "Analise as assertivas sobre as vedações impostas ao Município pela Lei Orgânica de Santa Luzia:\nI- É vedada a publicidade de obra pública com imagem que caracterize promoção pessoal de autoridade.\nII- A vedação de instituir imposto sobre templos alcança até o patrimônio sem relação com as finalidades essenciais da entidade.\nIII- É vedado cobrar tributo no mesmo exercício financeiro em que foi publicada a lei que o aumentou.\nIV- É vedada a criação de cooperativa sem autorização do Município.\nAssinale a alternativa CORRETA.",
+  "alternativas": [
+   "I e III, apenas.",
+   "I, II e III, apenas.",
+   "II e IV, apenas.",
+   "III e IV, apenas.",
+   "I, III e IV, apenas."
+  ],
+  "correta": "A",
+  "explicacao": "A assertiva II está errada: a vedação só compreende patrimônio, renda e serviços ligados às finalidades essenciais (art. 19, § 3º). A IV também: a criação de associações e cooperativas independe de autorização (§ 6º).",
+  "trecho": "compreendem somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas"
+ }
+]
