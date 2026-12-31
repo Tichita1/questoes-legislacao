@@ -266,7 +266,7 @@ function telaConta() {
   mostrar(
     el('h1', {}, 'Minha conta'),
     conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel', true),
-    el('p', {}, `Você entrou como ${s.email}. O progresso é guardado sozinho a cada resposta. Em outro aparelho, entre com o mesmo e-mail e senha para continuar.`),
+    el('p', {}, `Você entrou como ${s.email}. O progresso é guardado sozinho a cada resposta. Em outro aparelho, entre com a mesma conta para continuar.`),
     el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta),
     el('p.suave', {}, AVISO_VISIVEL),
     botao('Guardar agora', () => { dizerConta('Guardando…'); sincronizarConta(); }),
@@ -303,6 +303,9 @@ const ERROS_ENTRAR = {
   email: 'Confira o e-mail digitado.',
   fechado: 'A criação de contas está fechada. Fale com quem mantém o app.',
   confirmar: 'Não foi possível concluir a conta. Fale com quem mantém o app.',
+  desligado: 'A entrada pelo Google ainda não foi ativada. Use e-mail e senha.',
+  cancelou: 'A entrada pelo Google foi cancelada.',
+  vencido: 'A entrada pelo Google não foi concluída a tempo. Tente de novo.',
 };
 
 // Tela de entrada: aparece ao abrir, até a pessoa entrar ou escolher seguir sem conta
@@ -317,44 +320,85 @@ function seguirSemConta() {
   rota();
 }
 
-function telaEntrar(criar = false, entrada = false) {
+// Símbolo oficial do Google, com as cores exigidas pela marca
+const G = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>';
+
+// Depois de entrar, por qualquer caminho. Devolve false se a pessoa não quis trocar o progresso do aparelho.
+async function assumirConta(s) {
+  if (conta.outroDono(armazenamento, s.id)) {
+    if (!window.confirm('O progresso deste aparelho é de outra conta e será trocado pelo desta. Continuar?')) {
+      await conta.sair(armazenamento, COMENTARIOS);
+      return false;
+    }
+    gravarAqui(n.novoProgresso());
+  }
+  conta.marcarDono(armazenamento, s.id);
+  avisar(null);
+  estadoConta = 'Guardando…';
+  return true;
+}
+
+// Volta do Google: troca o código pela sessão. Devolve true se entrou.
+async function voltarDoGoogle(volta) {
+  mostrar(el('h1', {}, 'Entrar na conta'), el('p', { role: 'status' }, 'Entrando…'));
+  try {
+    if (volta.erro) throw new conta.ErroConta(volta.erro);
+    if (await assumirConta(await conta.concluirGoogle(armazenamento, COMENTARIOS, volta.codigo))) return true;
+    telaEntrar({ entrada: true });
+  } catch (x) {
+    if (!x.tipo) console.error(x);
+    telaEntrar({ entrada: true, recado: ERROS_ENTRAR[x.tipo] ?? NAO_ENTROU });
+  }
+  return false;
+}
+
+const NAO_ENTROU = 'Não foi possível entrar agora. Tente de novo mais tarde.';
+
+function telaEntrar({ criar = false, entrada = false, comSenha = false, recado = '' } = {}) {
+  const situacao = el('p', { role: 'status' }, recado);
+  const google = el('button.botao.google', {
+    type: 'button',
+    onclick: async () => {
+      google.disabled = true;
+      situacao.textContent = 'Abrindo o Google…';
+      try {
+        location.assign(await conta.iniciarGoogle(armazenamento, COMENTARIOS, new URL('./', location.href).href));
+      } catch (x) {
+        if (!x.tipo) console.error(x);
+        situacao.textContent = ERROS_ENTRAR[x.tipo] ?? NAO_ENTROU;
+        google.disabled = false;
+      }
+    },
+  }, el('span', {}), 'Continuar com o Google');
+  google.firstChild.innerHTML = G;
   const [email, linhaEmail] = campo('email', 'E-mail', { type: 'email', autocomplete: 'username', inputmode: 'email' });
   const [senha, linhaSenha] = campo('senha', criar ? 'Crie uma senha (8 letras ou números, no mínimo)' : 'Senha', { type: 'password', autocomplete: criar ? 'new-password' : 'current-password', minlength: criar && 8 });
   const estado = el('p', { role: 'status' });
-  const enviar = el('button.botao.principal', { type: 'submit' }, criar ? 'Criar conta' : 'Entrar');
+  const enviar = el('button.botao', { type: 'submit' }, criar ? 'Criar conta' : 'Entrar');
   mostrar(
     el('h1', {}, criar ? 'Criar conta' : 'Entrar na conta'),
     el('p', {}, 'Com a conta, o progresso não se perde se você trocar de aparelho ou limpar o navegador. O que já respondeu aqui é levado junto.'),
-    el('form', {
+    google, situacao,
+    entrada && botao('Continuar sem conta', seguirSemConta),
+    el('p.suave', {}, AVISO_VISIVEL),
+    el('details', { open: comSenha }, el('summary', {}, 'Entrar com e-mail e senha'), el('form', {
       onsubmit: async (e) => {
         e.preventDefault();
         enviar.disabled = true;
         estado.textContent = criar ? 'Criando a conta…' : 'Entrando…';
         try {
           const s = await conta[criar ? 'criar' : 'entrar'](armazenamento, COMENTARIOS, email.value, senha.value);
-          if (conta.outroDono(armazenamento, s.id)) {
-            if (!window.confirm('O progresso deste aparelho é de outra conta e será trocado pelo desta. Continuar?')) {
-              await conta.sair(armazenamento, COMENTARIOS);
-              telaEntrar(false, entrada);
-              return;
-            }
-            gravarAqui(n.novoProgresso());
-          }
-          conta.marcarDono(armazenamento, s.id);
-          avisar(null);
-          estadoConta = 'Guardando…';
+          if (!await assumirConta(s)) { telaEntrar({ entrada, comSenha: true }); return; }
           if (entrada) rota(); else telaConta();
           await Promise.all([sincronizarConta(), conferirAdmin()]);
         } catch (x) {
-          estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' && !criar ? 'E-mail ou senha incorretos.' : 'Não foi possível entrar agora. Tente de novo mais tarde.');
+          estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' && !criar ? 'E-mail ou senha incorretos.' : NAO_ENTROU);
           enviar.disabled = false;
         }
       },
     }, linhaEmail, linhaSenha, enviar, estado),
-    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar(!criar, entrada)),
-    entrada && botao('Continuar sem conta', seguirSemConta),
-    criar && el('p.suave', {}, AVISO_VISIVEL),
-    el('p.suave', {}, criar ? 'Confira o e-mail e anote a senha: o app não envia e-mail para recuperar.' : 'Esqueceu a senha? Fale com quem mantém o app.'),
+    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar({ criar: !criar, entrada, comSenha: true })),
+    el('p.suave', {}, criar ? 'Confira o e-mail e anote a senha: o app não envia e-mail para recuperar.' : 'Esqueceu a senha? Fale com quem mantém o app.')),
   );
 }
 
@@ -433,7 +477,7 @@ function inicio() {
         !g ? 'sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas · ${percentual(g)}` : `${g.total} questões`)));
     })),
     lembrar && el('p', {}, 'Faz uma semana ou mais sem cópia do progresso. ', el('a', { href: '#/progresso/copia' }, 'Salvar uma cópia')),
-    !naConta && el('p', {}, el('a', { href: '#/conta' }, 'Entrar com e-mail'), ' para guardar o progresso e usar em outro aparelho.'),
+    !naConta && el('p', {}, el('a', { href: '#/conta' }, 'Entrar na conta'), ' para guardar o progresso e usar em outro aparelho.'),
     !instalado && !naConta && el('p.suave', {}, 'Para não perder o progresso, instale o app: no menu do navegador, escolha “Adicionar à tela de início”. Faça isso antes de começar a estudar.'),
   );
 }
@@ -713,7 +757,7 @@ function telaProgresso(secao) {
     el('h2', {}, 'Conta'),
     conta.sessao(armazenamento)
       ? [el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta), link('Minha conta', '#/conta')]
-      : [el('p.suave', {}, 'O progresso está só neste aparelho. Entre com seu e-mail para não perder.'), link('Entrar com e-mail', '#/conta')],
+      : [el('p.suave', {}, 'O progresso está só neste aparelho. Entre na sua conta para não perder.'), link('Entrar na conta', '#/conta')],
     el('h2', { id: 'copia' }, 'Cópia do progresso'),
     el('p.suave', {}, 'Um arquivo com suas respostas, para guardar onde quiser.'),
     botao('Salvar cópia', () => {
@@ -743,7 +787,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 function rota() {
-  if (/^(#\/?)?$/.test(location.hash) && pedirEntrada()) { telaEntrar(false, true); return; }
+  if (/^(#\/?)?$/.test(location.hash) && pedirEntrada()) { telaEntrar({ entrada: true }); return; }
   const [, nome, id] = location.hash.split('/');
   ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, painel: telaPainel, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.topo a')) {
@@ -762,8 +806,12 @@ try {
   catalogo = await ler('dados/catalogo.json');
   questoes = (await Promise.all(catalogo.leis.map((l) => ler(l.arquivo)))).flat();
   avisar(aviso);
+  const volta = conta.lerVolta(location.href);
+  if (volta) history.replaceState(null, '', location.pathname); // o código não fica no endereço nem no histórico
+  if (!volta || await voltarDoGoogle(volta)) rota();
   window.addEventListener('hashchange', rota);
-  rota();
+  // Voltou da tela do Google pelo botão "voltar" do navegador: solta o botão que ficou esperando
+  window.addEventListener('pageshow', (e) => { if (e.persisted && tela.querySelector('.google:disabled')) rota(); });
   window.addEventListener('online', sincronizar);
   document.addEventListener('visibilitychange', () => agendarConta(0));
   contarMensagens();

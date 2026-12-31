@@ -1,9 +1,10 @@
-// Conta por e-mail e senha: guarda o progresso no Supabase e junta com o deste aparelho.
+// Conta pelo Google ou por e-mail e senha: guarda o progresso no Supabase e junta com o deste aparelho.
 import { importar, juntar, iguais } from './nucleo.js';
 
 const SESSAO = 'questoes-conta';
 const DONO = 'questoes-conta-dono';
 const ADMIN = 'questoes-conta-admin';
+const GOOGLE = 'questoes-conta-google';
 
 const lerJson = (arm, chave) => { try { return JSON.parse(arm.getItem(chave)); } catch { return null; } };
 export const sessao = (arm) => lerJson(arm, SESSAO);
@@ -46,6 +47,43 @@ export async function criar(arm, config, email, senha, buscar = fetch) {
   if (r.ok) throw new ErroConta('confirmar'); // o projeto ainda exige confirmação por e-mail
   const tipo = { user_already_exists: 'existe', email_exists: 'existe', signup_disabled: 'fechado', weak_password: 'fraca', email_address_invalid: 'email', validation_failed: 'email' }[r.corpo?.error_code];
   throw tipo ? new ErroConta(tipo) : falha(r);
+}
+
+const base64url = (bytes) => btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '');
+
+// Entrada pelo Google (PKCE). O segredo fica neste aparelho e só o resumo dele viaja no endereço:
+// quem visse o código de volta não conseguiria usá-lo sem o segredo.
+export async function iniciarGoogle(arm, config, volta, buscar = fetch) {
+  const r = await pedir(buscar, config, '/auth/v1/settings');
+  if (!r.ok) throw falha(r);
+  if (!r.corpo?.external?.google) throw new ErroConta('desligado');
+  const segredo = base64url(crypto.getRandomValues(new Uint8Array(32)));
+  const resumo = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(segredo));
+  arm.setItem(GOOGLE, JSON.stringify(segredo));
+  return `${config.url}/auth/v1/authorize?${new URLSearchParams({
+    provider: 'google', redirect_to: volta, code_challenge: base64url(new Uint8Array(resumo)), code_challenge_method: 's256', prompt: 'select_account',
+  })}`;
+}
+
+// O que o endereço diz quando a pessoa volta do Google; null se não é uma volta
+export function lerVolta(endereco) {
+  const u = new URL(endereco);
+  const p = u.searchParams.has('error') ? u.searchParams : new URLSearchParams(u.hash.slice(1));
+  if (p.has('error')) {
+    if (p.get('error_code') === 'signup_disabled') return { erro: 'fechado' };
+    return { erro: p.get('error') === 'access_denied' ? 'cancelou' : 'google' };
+  }
+  const codigo = u.searchParams.get('code');
+  return codigo ? { codigo } : null;
+}
+
+export async function concluirGoogle(arm, config, codigo, buscar = fetch) {
+  const segredo = lerJson(arm, GOOGLE);
+  arm.removeItem(GOOGLE);
+  if (!segredo) throw new ErroConta('vencido');
+  const r = await pedir(buscar, config, '/auth/v1/token?grant_type=pkce', { method: 'POST', body: JSON.stringify({ auth_code: codigo, code_verifier: segredo }) });
+  if (r.ok) return gravar(arm, r.corpo);
+  throw r.status === 429 || r.status >= 500 ? falha(r) : new ErroConta('vencido');
 }
 
 async function valida(arm, config, buscar, forcar = false) {
