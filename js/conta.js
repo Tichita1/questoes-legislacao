@@ -41,14 +41,6 @@ export async function entrar(arm, config, email, senha, buscar = fetch) {
   return gravar(arm, r.corpo);
 }
 
-export async function criar(arm, config, email, senha, buscar = fetch) {
-  const r = await pedir(buscar, config, '/auth/v1/signup', { method: 'POST', body: JSON.stringify({ email: email.trim(), password: senha }) });
-  if (r.ok && r.corpo?.access_token) return gravar(arm, r.corpo);
-  if (r.ok) throw new ErroConta('confirmar'); // o projeto ainda exige confirmação por e-mail
-  const tipo = { user_already_exists: 'existe', email_exists: 'existe', signup_disabled: 'fechado', weak_password: 'fraca', email_address_invalid: 'email', validation_failed: 'email' }[r.corpo?.error_code];
-  throw tipo ? new ErroConta(tipo) : falha(r);
-}
-
 const base64url = (bytes) => btoa(String.fromCharCode(...bytes)).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '');
 
 // Entrada pelo Google (PKCE). O segredo fica neste aparelho e só o resumo dele viaja no endereço:

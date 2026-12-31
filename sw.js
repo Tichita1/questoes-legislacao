@@ -1,7 +1,7 @@
 // Cópia local primeiro, para abrir rápido e sem internet.
 // Toda mudança em app/ exige subir o número do CACHE: é ele que faz os aparelhos baixarem a versão nova.
-const CACHE = 'questoes-v15';
-const BASE = ['./', 'index.html', 'estilo.css', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'js/nucleo.js', 'js/telas.js', 'js/comentarios.js', 'js/config.js', 'js/conta.js', 'dados/catalogo.json'];
+const CACHE = 'questoes-v16';
+const BASE = ['./', 'index.html', 'estilo.css', 'fontes/hanken-grotesk.woff2', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'js/nucleo.js', 'js/telas.js', 'js/comentarios.js', 'js/config.js', 'js/conta.js', 'dados/catalogo.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {

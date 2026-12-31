@@ -95,6 +95,22 @@ export function erradas(progresso, questoes) {
   return agrupar(lista, 'lei').map((l) => ({ ...l, assuntos: agrupar(l.questoes, 'assunto') }));
 }
 
+const porResposta = (a, b) => (a.dia < b.dia ? -1 : a.dia > b.dia ? 1 : (a.hora ?? 0) - (b.hora ?? 0));
+
+// Uma peça por questão, na ordem em que foram respondidas; as novas ficam no fim
+export function piso(progresso, questoes) {
+  const feitas = questoes.map((q) => progresso.respostas[q.id]).filter(Boolean).sort(porResposta);
+  return questoes.map((_, i) => (!feitas[i] ? 'nova' : feitas[i].certa ? 'certa' : 'rever'));
+}
+
+// Onde seguir com questões novas: na última lei estudada; se ela acabou, na primeira que ainda tem
+export function leiDaVez(progresso, questoes) {
+  const comNovas = new Set(questoes.filter((q) => !progresso.respostas[q.id]).map((q) => q.lei));
+  const [ultima] = questoes.filter((q) => comNovas.has(q.lei) && progresso.respostas[q.id])
+    .sort((a, b) => porResposta(progresso.respostas[b.id], progresso.respostas[a.id]));
+  return ultima?.lei ?? [...comNovas][0] ?? null;
+}
+
 export function desempenho(progresso, questoes, campo) {
   const grupos = new Map();
   for (const q of questoes) {

@@ -5,7 +5,6 @@ import { COMENTARIOS } from './config.js';
 
 const tela = document.getElementById('tela');
 const LETRAS = 'ABCDE';
-const DIAS_ENTRE_COPIAS = 7;
 const BLOCO = 10;
 let armazenamento = null;
 try { armazenamento = window.localStorage; } catch { /* bloqueado: carregar() avisa */ }
@@ -35,6 +34,7 @@ function el(nome, atributos = {}, ...filhos) {
 
 function mostrar(...filhos) {
   tela.replaceChildren(...filhos.flat(Infinity).filter(Boolean));
+  document.body.classList.toggle('foco', Boolean(tela.querySelector('.barra'))); // respondendo: no celular, o menu dá lugar ao botão da vez
   const titulo = tela.querySelector('h1')?.textContent;
   document.title = titulo ? `${titulo} | Questões de Legislação` : 'Questões de Legislação';
   window.scrollTo(0, 0);
@@ -55,6 +55,20 @@ function guardar(novo) {
 function gravarAqui(novo) {
   progresso = novo;
   if (!n.salvar(armazenamento, progresso)) avisar('Não foi possível salvar o progresso neste aparelho. Ele será perdido ao fechar a página.');
+}
+
+// Piso de peças: 'certa', 'rever' ou 'nova'. O número escrito ao lado diz o mesmo, por isso fica fora da leitura de tela.
+function desenharPiso(pecas, colunas = 20, ajuste = '') {
+  const linhas = Math.ceil(pecas.length / colunas);
+  const usos = pecas.map((peca, i) => {
+    const x = i % colunas, y = Math.floor(i / colunas);
+    const cor = peca !== 'certa' ? peca : (Math.floor(x / 2) + Math.floor(y / 2)) % 2 ? 'salva' : 'anil';
+    const forma = peca !== 'certa' ? peca : (x + y) % 2 ? 'certa2' : 'certa';
+    return `<use href="#p-${forma}" class="${cor}" x="${x * 16}" y="${y * 16}"/>`;
+  });
+  const molde = document.createElement('template');
+  molde.innerHTML = `<svg class="piso" viewBox="0 0 ${colunas * 16} ${linhas * 16}" ${ajuste && `preserveAspectRatio="${ajuste}"`} aria-hidden="true">${usos.join('')}</svg>`;
+  return molde.content.firstChild;
 }
 
 const botao = (texto, onclick, principal = false) => el(principal ? 'button.botao.principal' : 'button.botao', { type: 'button', onclick }, texto);
@@ -181,7 +195,10 @@ async function sincronizarConta() {
       dizerConta(`Progresso guardado na conta às ${new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}.`);
     } catch (e) {
       dizerConta(ERROS_CONTA[e.tipo] ?? ERROS_CONTA.servidor);
-      if (e.tipo === 'sair') { avisar(ERROS_CONTA.sair); if (location.hash === '#/conta') telaConta(); } else if (!e.tipo) console.error(e);
+      if (e.tipo === 'sair') {
+        // No meio de uma questão só avisa: a entrada aparece quando a pessoa sair dela
+        if (tela.querySelector('.barra')) avisar(ERROS_CONTA.sair); else { avisar(null); pedirEntrada(ERROS_CONTA.sair); }
+      } else if (!e.tipo) console.error(e);
     }
   })();
   await ocupada;
@@ -231,7 +248,7 @@ async function telaPainel() {
     dados = await conta.painel(armazenamento, COMENTARIOS);
   } catch (e) {
     if (location.hash !== '#/painel') return;
-    if (e.tipo === 'sair') { avisar(null); telaEntrar(); return; }
+    if (e.tipo === 'sair') { avisar(null); pedirEntrada(ERROS_CONTA.sair); return; }
     mostrar(el('h1', {}, 'Painel'), el('p', {}, e.tipo === 'rede' ? 'Sem internet. O painel precisa de conexão.' : 'Não foi possível carregar o painel.'), botao('Tentar de novo', telaPainel, true));
     return;
   }
@@ -257,18 +274,44 @@ function campo(id, rotulo, atributos) {
   return [entrada, el('p', {}, el('label', { for: id }, rotulo), entrada)];
 }
 
+const TEMA = 'questoes-tema';
+const TEMAS = { '': 'Automático', claro: 'Claro', escuro: 'Escuro' };
+
+function escolhaDeTema() {
+  const { dataset } = document.documentElement;
+  const botoes = Object.entries(TEMAS).map(([valor, nome]) => el('button', {
+    type: 'button',
+    'aria-pressed': String((dataset.tema ?? '') === valor),
+    onclick: (e) => {
+      if (valor) dataset.tema = valor; else delete dataset.tema;
+      try { if (valor) armazenamento.setItem(TEMA, valor); else armazenamento.removeItem(TEMA); } catch { /* vale até recarregar */ }
+      for (const b of botoes) b.setAttribute('aria-pressed', String(b === e.currentTarget));
+      pintarBarraDoAparelho();
+    },
+  }, nome));
+  return [el('h2', { id: 'rotulo-tema' }, 'Tema'), el('div.niveis', { role: 'group', 'aria-labelledby': 'rotulo-tema' }, botoes)];
+}
+
+// A barra do navegador no celular acompanha o tema escolhido
+function pintarBarraDoAparelho() {
+  const { tema } = document.documentElement.dataset;
+  const cores = { claro: '#fbfcfc', escuro: '#1f2a27' };
+  for (const m of document.querySelectorAll('meta[name=theme-color]')) m.content = cores[tema] ?? cores[m.media.includes('dark') ? 'escuro' : 'claro'];
+}
+
 function telaConta() {
   const s = conta.sessao(armazenamento);
-  if (!s) { telaEntrar(); return; }
   const [senha, linha] = campo('senha-nova', 'Senha nova (8 letras ou números, no mínimo)', { type: 'password', autocomplete: 'new-password', minlength: 8 });
   const estado = el('p', { role: 'status' });
   const trocar = el('button.botao', { type: 'submit' }, 'Trocar senha');
   mostrar(
-    el('h1', {}, 'Minha conta'),
+    el('h1', {}, 'Conta'),
     conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel', true),
     el('p', {}, `Você entrou como ${s.email}. O progresso é guardado sozinho a cada resposta. Em outro aparelho, entre com a mesma conta para continuar.`),
     el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta),
     el('p.suave', {}, AVISO_VISIVEL),
+    escolhaDeTema(),
+    link('Comentários', '#/comentarios'),
     botao('Guardar agora', () => { dizerConta('Guardando…'); sincronizarConta(); }),
     el('details', {}, el('summary', {}, 'Trocar senha'), el('form', {
       onsubmit: async (e) => {
@@ -287,37 +330,25 @@ function telaConta() {
     botao('Sair da conta', async () => {
       await conta.sair(armazenamento, COMENTARIOS);
       estadoConta = '';
-      semConta = false;
-      try { sessionStorage.removeItem(SEM_CONTA); } catch { /* sem sessão */ }
-      telaConta();
+      avisar(null);
+      pedirEntrada();
     }),
-    el('p.suave', {}, 'Ao sair, o progresso continua neste aparelho, mas deixa de ser guardado na conta.'),
+    el('p.suave', {}, 'O progresso já guardado continua na sua conta.'),
   );
 }
 
 const ERROS_ENTRAR = {
   rede: 'Sem internet. Tente de novo.',
   espera: ERROS_CONTA.espera,
-  existe: 'Já existe uma conta com este e-mail. Use “Já tenho conta”.',
-  fraca: 'Senha fraca. Use uma mais longa, com letras e números.',
-  email: 'Confira o e-mail digitado.',
   fechado: 'A criação de contas está fechada. Fale com quem mantém o app.',
-  confirmar: 'Não foi possível concluir a conta. Fale com quem mantém o app.',
   desligado: 'A entrada pelo Google ainda não foi ativada. Use e-mail e senha.',
   cancelou: 'A entrada pelo Google foi cancelada.',
   vencido: 'A entrada pelo Google não foi concluída a tempo. Tente de novo.',
 };
 
-// Tela de entrada: aparece ao abrir, até a pessoa entrar ou escolher seguir sem conta
-const SEM_CONTA = 'questoes-sem-conta';
-let semConta = !armazenamento;
-try { semConta ||= Boolean(sessionStorage.getItem(SEM_CONTA)); } catch { /* vale só até recarregar */ }
-const pedirEntrada = () => !semConta && !conta.sessao(armazenamento);
-
-function seguirSemConta() {
-  semConta = true;
-  try { sessionStorage.setItem(SEM_CONTA, '1'); } catch { /* vale só até recarregar */ }
-  rota();
+// Sem conta, nada além da tela de entrada aparece
+function pedirEntrada(recado) {
+  telaEntrar({ recado });
 }
 
 // Símbolo oficial do Google, com as cores exigidas pela marca
@@ -340,21 +371,26 @@ async function assumirConta(s) {
 
 // Volta do Google: troca o código pela sessão. Devolve true se entrou.
 async function voltarDoGoogle(volta) {
-  mostrar(el('h1', {}, 'Entrar na conta'), el('p', { role: 'status' }, 'Entrando…'));
+  mostrar(el('div.entrada', {}, el('div.entrada-texto', {}, el('h1', {}, 'Questões de Legislação'), el('p', { role: 'status' }, 'Entrando…')), pisoDaEntrada()));
   try {
     if (volta.erro) throw new conta.ErroConta(volta.erro);
     if (await assumirConta(await conta.concluirGoogle(armazenamento, COMENTARIOS, volta.codigo))) return true;
-    telaEntrar({ entrada: true });
+    telaEntrar();
   } catch (x) {
     if (!x.tipo) console.error(x);
-    telaEntrar({ entrada: true, recado: ERROS_ENTRAR[x.tipo] ?? NAO_ENTROU });
+    telaEntrar({ recado: ERROS_ENTRAR[x.tipo] ?? NAO_ENTROU });
   }
   return false;
 }
 
 const NAO_ENTROU = 'Não foi possível entrar agora. Tente de novo mais tarde.';
 
-function telaEntrar({ criar = false, entrada = false, comSenha = false, recado = '' } = {}) {
+// Um piso quase pronto: mostra, antes de entrar, o que as respostas constroem
+const pisoDaEntrada = () => el('div.entrada-piso', {}, desenharPiso(
+  Array.from({ length: 480 }, (_, i) => (i > 452 && i % 3 !== 1 ? 'nova' : [73, 128, 246, 331, 415].includes(i) ? 'rever' : 'certa')), 20, 'xMidYMid slice'));
+
+function telaEntrar({ comSenha = false, recado = '' } = {}) {
+  document.body.classList.add('sem-menu');
   const situacao = el('p', { role: 'status' }, recado);
   const google = el('button.botao.google', {
     type: 'button',
@@ -372,34 +408,34 @@ function telaEntrar({ criar = false, entrada = false, comSenha = false, recado =
   }, el('span', {}), 'Continuar com o Google');
   google.firstChild.innerHTML = G;
   const [email, linhaEmail] = campo('email', 'E-mail', { type: 'email', autocomplete: 'username', inputmode: 'email' });
-  const [senha, linhaSenha] = campo('senha', criar ? 'Crie uma senha (8 letras ou números, no mínimo)' : 'Senha', { type: 'password', autocomplete: criar ? 'new-password' : 'current-password', minlength: criar && 8 });
+  const [senha, linhaSenha] = campo('senha', 'Senha', { type: 'password', autocomplete: 'current-password' });
   const estado = el('p', { role: 'status' });
-  const enviar = el('button.botao', { type: 'submit' }, criar ? 'Criar conta' : 'Entrar');
-  mostrar(
-    el('h1', {}, criar ? 'Criar conta' : 'Entrar na conta'),
-    el('p', {}, 'Com a conta, o progresso não se perde se você trocar de aparelho ou limpar o navegador. O que já respondeu aqui é levado junto.'),
-    google, situacao,
-    entrada && botao('Continuar sem conta', seguirSemConta),
-    el('p.suave', {}, AVISO_VISIVEL),
-    el('details', { open: comSenha }, el('summary', {}, 'Entrar com e-mail e senha'), el('form', {
-      onsubmit: async (e) => {
-        e.preventDefault();
-        enviar.disabled = true;
-        estado.textContent = criar ? 'Criando a conta…' : 'Entrando…';
-        try {
-          const s = await conta[criar ? 'criar' : 'entrar'](armazenamento, COMENTARIOS, email.value, senha.value);
-          if (!await assumirConta(s)) { telaEntrar({ entrada, comSenha: true }); return; }
-          if (entrada) rota(); else telaConta();
-          await Promise.all([sincronizarConta(), conferirAdmin()]);
-        } catch (x) {
-          estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' && !criar ? 'E-mail ou senha incorretos.' : NAO_ENTROU);
-          enviar.disabled = false;
-        }
-      },
-    }, linhaEmail, linhaSenha, enviar, estado),
-    botao(criar ? 'Já tenho conta' : 'Criar conta', () => telaEntrar({ criar: !criar, entrada, comSenha: true })),
-    el('p.suave', {}, criar ? 'Confira o e-mail e anote a senha: o app não envia e-mail para recuperar.' : 'Esqueceu a senha? Fale com quem mantém o app.')),
-  );
+  const enviar = el('button.botao', { type: 'submit' }, 'Entrar');
+  const comEmail = el('form', {
+    onsubmit: async (e) => {
+      e.preventDefault();
+      enviar.disabled = true;
+      estado.textContent = 'Entrando…';
+      try {
+        const s = await conta.entrar(armazenamento, COMENTARIOS, email.value, senha.value);
+        if (!await assumirConta(s)) { telaEntrar({ comSenha: true }); return; }
+        rota();
+        await Promise.all([sincronizarConta(), conferirAdmin()]);
+      } catch (x) {
+        estado.textContent = ERROS_ENTRAR[x.tipo] ?? (x.tipo === 'recusado' ? 'E-mail ou senha incorretos.' : NAO_ENTROU);
+        enviar.disabled = false;
+      }
+    },
+  }, linhaEmail, linhaSenha, enviar, estado);
+  mostrar(el('div.entrada', {},
+    el('div.entrada-texto', {},
+      el('h1', {}, 'Questões de Legislação'),
+      el('p', {}, 'Treine com questões no estilo da banca. A cada resposta, a explicação e o trecho da lei.'),
+      google, situacao,
+      el('p.suave', {}, 'Seu progresso fica guardado na conta e acompanha você em qualquer aparelho. ', AVISO_VISIVEL),
+      el('details', { open: comSenha }, el('summary', {}, 'Entrar com e-mail e senha'), comEmail,
+        el('p.suave', {}, 'Só para contas que já existem. Esqueceu a senha? Fale com quem mantém o app.'))),
+    pisoDaEntrada()));
 }
 
 async function sincronizar() {
@@ -447,39 +483,50 @@ function listaAtual() {
 }
 const emAndamento = (l) => l && !l.fim && l.pos < l.fila.length;
 
+const LEGENDA = [['Certas', ['certa', 'certa', 'certa', 'certa']], ['Para rever', ['rever']], ['Novas', ['nova']]];
+
+// O que fazer agora, em ordem: terminar o que está aberto, revisar o que venceu, seguir com questões novas
+function sugestoes() {
+  const lista = listaAtual();
+  const revisoes = n.revisoesDoDia(progresso, questoes, hoje());
+  const lei = n.leiDaVez(progresso, questoes);
+  const novas = lei ? escolher({ lei, nivel: 'Todos', tipo: 'novas' }).length : 0;
+  const bloco = Math.min(BLOCO, novas);
+  const { simulado } = progresso;
+  return [
+    emAndamento(lista) && { titulo: 'Continue de onde parou', texto: `${lista.titulo}, questão ${lista.pos + 1} de ${lista.fila.length}.`, acao: 'Continuar', curta: `Continuar ${lista.titulo}`, ir: () => { location.hash = '#/questao'; } },
+    revisoes.length > 0 && { titulo: `${plural(revisoes.length, 'questão', 'questões')} para revisar hoje`, texto: 'Questões que você errou e que voltam no dia certo para fixar.', acao: 'Começar revisão', curta: `Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, ir: () => comecar('Revisão', revisoes) },
+    simulado && { titulo: 'Você tem um simulado aberto', texto: 'As respostas marcadas estão guardadas.', acao: 'Continuar simulado', curta: 'Continuar simulado', ir: () => { location.hash = '#/simulado'; } },
+    novas > 0 && { titulo: `${curto(lei)}: ${plural(bloco, 'questão nova', 'questões novas')}`, texto: novas > bloco ? `Ainda há ${novas} novas nesta lei.` : 'São as últimas novas desta lei.', acao: 'Começar', curta: `${curto(lei)}: ${plural(bloco, 'nova', 'novas')}`, ir: () => treinar({ titulo: curto(lei), lei, nivel: 'Todos', tipo: 'novas' }) },
+    !simulado && { titulo: 'Você já respondeu a todas as questões', texto: 'Um simulado mostra como está o conjunto.', acao: 'Fazer simulado', curta: 'Fazer simulado', ir: () => { location.hash = '#/simulado'; } },
+  ].filter(Boolean);
+}
+
 function inicio() {
   const { concurso, leis } = catalogo;
   const dias = n.diasAte(hoje(), concurso.dataProva);
-  const revisoes = n.revisoesDoDia(progresso, questoes, hoje());
+  const [agora, ...outras] = sugestoes();
   const proxima = n.proximaRevisao(progresso, questoes, hoje());
-  const lista = listaAtual();
-  const continuar = emAndamento(lista);
-  const respondidas = Object.keys(progresso.respostas).length;
-  const referencia = progresso.ultimaCopia ?? Object.values(progresso.respostas).map((r) => r.dia).sort()[0];
-  const naConta = conta.sessao(armazenamento);
-  const lembrar = !naConta && respondidas > 0 && n.diasAte(referencia, hoje()) >= DIAS_ENTRE_COPIAS;
-  const instalado = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  mostrar(
-    el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : 'Legislação Municipal'),
-    el('p.suave', {}, concurso.nome),
-    conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel'),
-    continuar && link(`Continuar ${lista.titulo} · ${lista.pos + 1} de ${lista.fila.length}`, '#/questao', true),
-    revisoes.length > 0 && botao(`Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, () => comecar('Revisão', revisoes), !continuar),
-    progresso.simulado
-      ? link('Continuar simulado', '#/simulado', !continuar && !revisoes.length)
-      : botao(`Fazer simulado de ${Math.min(concurso.questoesSimulado, questoes.length)} questões`, novoSimulado, !continuar && !revisoes.length),
-    linkErradas(),
-    !revisoes.length && proxima && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`),
-    el('h2', {}, 'Estudar por lei'),
-    el('ul.lista', {}, leis.map((l) => {
-      const [g] = n.desempenho(progresso, naLei(l.id), 'lei');
-      return el('li', {}, el('a', { href: `#/lei/${l.id}` }, l.curto, el('span.numero', {},
-        !g ? 'sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas · ${percentual(g)}` : `${g.total} questões`)));
-    })),
-    lembrar && el('p', {}, 'Faz uma semana ou mais sem cópia do progresso. ', el('a', { href: '#/progresso/copia' }, 'Salvar uma cópia')),
-    !naConta && el('p', {}, el('a', { href: '#/conta' }, 'Entrar na conta'), ' para guardar o progresso e usar em outro aparelho.'),
-    !instalado && !naConta && el('p.suave', {}, 'Para não perder o progresso, instale o app: no menu do navegador, escolha “Adicionar à tela de início”. Faça isso antes de começar a estudar.'),
-  );
+  const emDia = proxima && !n.revisoesDoDia(progresso, questoes, hoje()).length;
+  mostrar(el('div.inicio', {},
+    el('div', {},
+      el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : concurso.nome),
+      el('section.hoje', {}, el('h2', {}, agora.titulo), el('p', {}, agora.texto), botao(agora.acao, agora.ir, true)),
+      outras.map((o) => botao(o.curta, o.ir)),
+      linkErradas(),
+      emDia && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`)),
+    el('section', {},
+      el('h2', {}, 'Legislação Municipal'),
+      el('ul.leis', {}, leis.map((l) => {
+        const daLei = naLei(l.id);
+        const [g] = n.desempenho(progresso, daLei, 'lei');
+        return el('li', {}, el('a', { href: `#/lei/${l.id}` },
+          el('span', {}, el('strong', {}, l.curto), el('span.suave', {},
+            !g ? 'Sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas, ${plural(g.certas, 'certa', 'certas')}` : plural(g.total, 'questão nova', 'questões novas'))),
+          daLei.length > 0 && desenharPiso(n.piso(progresso, daLei))));
+      })),
+      el('ul.legenda', {}, LEGENDA.map(([nome, pecas]) => el('li', {}, desenharPiso(pecas, Math.min(2, pecas.length)), nome)))),
+  ));
 }
 
 // filtro: { titulo, lei, assunto, nivel, tipo } com tipo novas, refazer ou todas
@@ -582,7 +629,7 @@ function telaFim(l) {
 function novoSimulado() {
   const ids = n.sortearSimulado(questoes, catalogo.concurso.questoesSimulado, Math.random).map((q) => q.id);
   guardar({ ...progresso, simulado: { ids, letras: {}, pos: 0 } });
-  location.hash = '#/simulado';
+  telaSimulado();
 }
 
 function telaSimulado() {
@@ -590,7 +637,11 @@ function telaSimulado() {
   const fila = s?.ids?.map((id) => questoes.find((q) => q.id === id)).filter(Boolean) ?? [];
   if (!fila.length) {
     if (s) guardar({ ...progresso, simulado: null });
-    location.replace('#/');
+    const { questoesSimulado, notaMaxima } = catalogo.concurso;
+    mostrar(el('h1', {}, 'Simulado'),
+      el('p', {}, `${plural(Math.min(questoesSimulado, questoes.length), 'questão', 'questões')} sorteadas entre todas as leis, valendo ${notaMaxima} pontos. A correção aparece só no fim.`),
+      botao('Começar simulado', novoSimulado, true),
+      progresso.resultado && link('Ver a correção do último', '#/resultado'));
     return;
   }
   const pos = Math.min(s.pos, fila.length - 1);
@@ -754,10 +805,6 @@ function telaProgresso(secao) {
     simulados.length > 0 && [el('h2', {}, 'Simulados'),
       el('ul.lista', {}, simulados.map((x) => el('li.linha', {}, x.dia.split('-').reverse().join('/'), el('span.numero', {}, `${notaDe(x.certas, x.total)} pontos · ${x.certas} de ${x.total} certas`)))),
       progresso.resultado && link('Ver a correção do último', '#/resultado')],
-    el('h2', {}, 'Conta'),
-    conta.sessao(armazenamento)
-      ? [el('p.suave', { id: 'estado-conta', role: 'status' }, estadoConta), link('Minha conta', '#/conta')]
-      : [el('p.suave', {}, 'O progresso está só neste aparelho. Entre na sua conta para não perder.'), link('Entrar na conta', '#/conta')],
     el('h2', { id: 'copia' }, 'Cópia do progresso'),
     el('p.suave', {}, 'Um arquivo com suas respostas, para guardar onde quiser.'),
     botao('Salvar cópia', () => {
@@ -787,10 +834,11 @@ document.addEventListener('keydown', (e) => {
 });
 
 function rota() {
-  if (/^(#\/?)?$/.test(location.hash) && pedirEntrada()) { telaEntrar({ entrada: true }); return; }
+  if (!conta.sessao(armazenamento)) { pedirEntrada(); return; }
+  document.body.classList.remove('sem-menu');
   const [, nome, id] = location.hash.split('/');
   ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, painel: telaPainel, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
-  for (const a of document.querySelectorAll('.topo a')) {
+  for (const a of document.querySelectorAll('.menu a, .correio')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
@@ -806,6 +854,8 @@ try {
   catalogo = await ler('dados/catalogo.json');
   questoes = (await Promise.all(catalogo.leis.map((l) => ler(l.arquivo)))).flat();
   avisar(aviso);
+  document.getElementById('concurso').textContent = catalogo.concurso.nome;
+  pintarBarraDoAparelho();
   const volta = conta.lerVolta(location.href);
   if (volta) history.replaceState(null, '', location.pathname); // o código não fica no endereço nem no histórico
   if (!volta || await voltarDoGoogle(volta)) rota();
