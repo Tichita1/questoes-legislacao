@@ -160,6 +160,24 @@ export function juntar(a, b) {
   return { ...novo, respostas, simulados, ultimaCopia: copias.at(-1) ?? null };
 }
 
+// Concurso em que a pessoa está estudando; null quando há mais de um e ela ainda não escolheu
+export const concursoAtual = (concursos, progresso) =>
+  (concursos.length === 1 ? concursos[0] : concursos.find((c) => c.id === progresso.concurso) ?? null);
+
+// As respostas valem para todos; o que está em andamento fica guardado com o concurso.
+// `padrao` é o dono do progresso antigo, de quando havia um concurso só.
+export function trocarConcurso(p, novo, padrao) {
+  const de = p.concurso ?? padrao;
+  if (de === novo) return { ...p, concurso: novo };
+  const { [novo]: volta, ...outros } = p.guardados ?? {};
+  return {
+    ...p, lista: null, simulado: null, resultado: null, ...volta, concurso: novo,
+    guardados: { ...outros, [de]: { lista: p.lista, simulado: p.simulado, resultado: p.resultado } },
+  };
+}
+
+export const simuladosDe = (p, concurso, padrao) => (p.simulados ?? []).filter((s) => (s.concurso ?? padrao) === concurso);
+
 export const exportar = (progresso) => JSON.stringify(progresso);
 
 export function importar(texto) {

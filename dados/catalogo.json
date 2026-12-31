@@ -1,10 +1,17 @@
 {
-  "concurso": {
-    "nome": "Procurador Municipal de Santa Luzia/MG",
-    "dataProva": "2027-03-14",
-    "questoesSimulado": 10,
-    "notaMaxima": 20
-  },
+  "concursos": [
+    {
+      "id": "santa-luzia-procurador",
+      "nome": "Procurador Municipal de Santa Luzia/MG",
+      "curto": "Procurador, Santa Luzia/MG",
+      "dataProva": "2027-03-14",
+      "questoesSimulado": 10,
+      "notaMaxima": 20,
+      "materias": [
+        { "nome": "Legislação Municipal", "conjuntos": ["estatuto", "procuradoria", "processo", "organica", "tributario"] }
+      ]
+    }
+  ],
   "leis": [
     { "id": "estatuto", "nome": "Estatuto dos Servidores (Lei 1.474/1991)", "curto": "Estatuto", "arquivo": "dados/estatuto.json", "conferidoEm": "2026-12-30" },
     { "id": "procuradoria", "nome": "Procuradoria-Geral do Município (LC 4.397/2022)", "curto": "Procuradoria-Geral", "arquivo": "dados/procuradoria.json", "conferidoEm": "2026-12-30" },

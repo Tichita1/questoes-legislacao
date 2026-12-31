@@ -10,11 +10,16 @@ let armazenamento = null;
 try { armazenamento = window.localStorage; } catch { /* bloqueado: carregar() avisa */ }
 let { progresso, aviso } = n.carregar(armazenamento);
 let catalogo;
-let questoes = [];
+let banco = []; // todas as questões
+let questoes = []; // as do concurso atual
+let concurso = null;
 let nivel = 'Todos';
 let leiDoNivel = null;
 
 const hoje = () => n.diaLocal(new Date());
+const padrao = () => catalogo.concursos[0].id;
+const leisDe = (x) => x.materias.flatMap((m) => m.conjuntos);
+const referencia = (q, artigo = q.artigo) => (artigo ? `${curto(q.lei)}, art. ${artigo}` : curto(q.lei));
 const curto = (id) => catalogo.leis.find((l) => l.id === id)?.curto ?? id;
 const plural = (q, um, varios) => `${q} ${q === 1 ? um : varios}`;
 
@@ -52,8 +57,21 @@ function guardar(novo) {
   if (conta.sessao(armazenamento)) agendarConta(3000);
 }
 
+// Deixa em `questoes` só o que cai no concurso escolhido, na ordem dele
+function aplicarConcurso() {
+  const atual = n.concursoAtual(catalogo.concursos, progresso);
+  if (atual && progresso.concurso && progresso.concurso !== atual.id) progresso = n.trocarConcurso(progresso, atual.id, padrao());
+  if (atual === concurso) return;
+  concurso = atual;
+  questoes = atual ? leisDe(atual).flatMap((id) => banco.filter((q) => q.lei === id)) : [];
+  const nome = document.getElementById('concurso');
+  nome.replaceChildren(!atual ? '' : catalogo.concursos.length === 1 ? atual.nome
+    : el('a', { href: '#/concursos', 'aria-label': `${atual.nome}. Trocar de concurso` }, atual.curto, sinal('trocar')));
+}
+
 function gravarAqui(novo) {
   progresso = novo;
+  aplicarConcurso();
   if (!n.salvar(armazenamento, progresso)) avisar('Não foi possível salvar o progresso neste aparelho. Ele será perdido ao fechar a página.');
 }
 
@@ -64,7 +82,7 @@ function desenho(svg) {
   return molde.content.firstChild;
 }
 
-const TRACOS = { certa: 'm5 12.5 4.5 4.5L19 7.500', errada: 'M6.500 6.500l11 11M17.500 6.500l-11 11' };
+const TRACOS = { certa: 'm5 12.5 4.5 4.5L19 7.500', errada: 'M6.500 6.500l11 11M17.500 6.500l-11 11', trocar: 'm7 10 5 5 5-5' };
 const sinal = (nome) => desenho(`<svg class="sinal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${TRACOS[nome]}"/></svg>`);
 
 // Piso de peças: 'certa', 'rever' ou 'nova'. O número escrito ao lado diz o mesmo, por isso fica fora da leitura de tela.
@@ -83,7 +101,7 @@ const botao = (texto, onclick, principal = false) => el(principal ? 'button.bota
 const link = (texto, href, principal = false) => el(principal ? 'a.botao.principal' : 'a.botao', { href }, texto);
 
 function trechoDaLei(q) {
-  return [q, ...(q.apoio ?? [])].map((f) => el('blockquote', {}, el('cite', {}, `${curto(q.lei)}, art. ${f.artigo}`), f.trecho));
+  return [q, ...(q.apoio ?? [])].filter((f) => f.trecho).map((f) => el('blockquote', {}, el('cite', {}, referencia(q, f.artigo)), f.trecho));
 }
 
 // Formulário de comentário; com `q`, vai ligado à questão
@@ -108,7 +126,7 @@ function comentar(q, aoGuardar) {
       aoGuardar?.();
     },
   },
-  el('label', { for: campo }, q ? `O que você quer dizer sobre esta questão (${curto(q.lei)}, art. ${q.artigo})?` : 'Seu comentário'),
+  el('label', { for: campo }, q ? `O que você quer dizer sobre esta questão (${referencia(q)})?` : 'Seu comentário'),
   texto, enviar, estado);
 }
 
@@ -119,9 +137,9 @@ function telaComentarios() {
   const listar = () => {
     const meus = c.ler(armazenamento).reverse();
     lista.replaceChildren(...(meus.length ? [el('h2', {}, 'Seus comentários'), el('ul.lista', {}, meus.map((m) => {
-      const q = questoes.find((x) => x.id === m.questao);
+      const q = banco.find((x) => x.id === m.questao);
       return el('li.comentario', {},
-        el('p.suave', {}, [m.dia?.split('-').reverse().join('/'), q && `${curto(q.lei)}, art. ${q.artigo}`, m.enviado ? 'Enviado' : 'Aguardando internet'].filter(Boolean).join(' · ')),
+        el('p.suave', {}, [m.dia?.split('-').reverse().join('/'), q && referencia(q), m.enviado ? 'Enviado' : 'Aguardando internet'].filter(Boolean).join(' · ')),
         el('p', {}, m.texto));
     }))] : []));
   };
@@ -150,9 +168,9 @@ function telaMensagens() {
     el('h1', {}, 'Mensagens'),
     lista.length ? el('ul.lista', {}, lista.map((r) => {
       const m = meus.find((x) => x.id === r.comentario);
-      const q = questoes.find((x) => x.id === m?.questao);
+      const q = banco.find((x) => x.id === m?.questao);
       return el('li.comentario', {},
-        el('p.suave', {}, [r.dia?.split('-').reverse().join('/'), q && `${curto(q.lei)}, art. ${q.artigo}`, !r.lida && 'Nova'].filter(Boolean).join(' · ')),
+        el('p.suave', {}, [r.dia?.split('-').reverse().join('/'), q && referencia(q), !r.lida && 'Nova'].filter(Boolean).join(' · ')),
         m && el('blockquote', {}, el('cite', {}, 'Você escreveu'), m.texto),
         el('p', {}, r.texto));
     })) : el('p', {}, 'Nenhuma mensagem por enquanto. As respostas aos seus comentários aparecem aqui.'),
@@ -170,6 +188,9 @@ const ERROS_CONTA = {
 };
 let relogioConta;
 let ocupada = null;
+// Antes de pedir a escolha do concurso, espera a conta dizer se ela já foi feita em outro aparelho.
+// null: ainda não perguntou; true: esperando; false: já respondeu
+let esperandoConta = null;
 let estadoConta = '';
 
 function agendarConta(ms) {
@@ -196,7 +217,7 @@ async function sincronizarConta() {
       if (mudou) {
         const novo = n.juntar(progresso, junto);
         // No meio de uma questão, não troca a lista que está na tela
-        if (respondendo) Object.assign(novo, { lista: progresso.lista, simulado: progresso.simulado, alterado: progresso.alterado });
+        if (respondendo) Object.assign(novo, { lista: progresso.lista, simulado: progresso.simulado, resultado: progresso.resultado, concurso: progresso.concurso, guardados: progresso.guardados, alterado: progresso.alterado });
         gravarAqui(novo);
         if (progresso !== antes && /^(#\/?|#\/progresso|#\/erradas)?$/.test(location.hash)) rota();
       }
@@ -211,6 +232,7 @@ async function sincronizarConta() {
   })();
   await ocupada;
   ocupada = null;
+  if (esperandoConta === true) { esperandoConta = false; if (conta.sessao(armazenamento)) rota(); }
 }
 
 const AVISO_VISIVEL = 'Quem mantém o app consegue ver o e-mail da conta e o progresso guardado nela, mas não a senha.';
@@ -227,15 +249,15 @@ const dataHora = (iso) => new Date(iso).toLocaleString('pt-BR', { day: '2-digit'
 function pessoaNoPainel(pessoa) {
   let p = null;
   try { p = pessoa.dados && n.importar(JSON.stringify(pessoa.dados)); } catch { /* mostrado abaixo */ }
-  const feitas = p ? questoes.filter((q) => p.respostas[q.id]) : [];
+  const feitas = p ? banco.filter((q) => p.respostas[q.id]) : [];
   const certas = feitas.filter((q) => p.respostas[q.id].certa).length;
   const resumo = !pessoa.dados ? 'nada guardado ainda' : !p ? 'progresso ilegível'
-    : feitas.length ? `${feitas.length} de ${questoes.length} feitas · ${Math.round((certas / feitas.length) * 100)}% de acerto` : 'nenhuma questão respondida';
+    : feitas.length ? `${feitas.length} de ${banco.length} feitas · ${Math.round((certas / feitas.length) * 100)}% de acerto` : 'nenhuma questão respondida';
   const linha = (g, nome) => el('li.linha', {}, nome, el('span.numero', {}, acertos(g)));
   const montar = () => {
     if (!feitas.length) return [];
-    const leis = n.desempenho(p, questoes, 'lei').filter((g) => g.respondidas);
-    const erradas = n.erradas(p, questoes);
+    const leis = n.desempenho(p, banco, 'lei').filter((g) => g.respondidas);
+    const erradas = n.erradas(p, banco);
     const simulados = (p.simulados ?? []).slice(-10).reverse();
     return [
       el('h3', {}, 'Por lei'), el('ul.lista', {}, leis.map((g) => linha(g, curto(g.chave)))),
@@ -270,7 +292,7 @@ async function telaPainel() {
     dados.pessoas.map(pessoaNoPainel),
     el('h2', {}, `Comentários (${dados.comentarios.length})`),
     dados.comentarios.length ? dados.comentarios.map((x) => {
-      const q = questoes.find((y) => y.id === x.questao);
+      const q = banco.find((y) => y.id === x.questao);
       return el('section.item', {}, el('p.suave', {}, `${dataHora(x.quando)}${x.questao ? ` · ${x.questao}` : ' · Sobre o app'}`), el('p.texto-livre', {}, x.texto),
         q && el('details', {}, el('summary', {}, 'Ver a questão'), alternativas(q, null, true)));
     }) : el('p', {}, 'Nenhum comentário ainda.'),
@@ -374,6 +396,7 @@ async function assumirConta(s) {
   conta.marcarDono(armazenamento, s.id);
   avisar(null);
   estadoConta = 'Guardando…';
+  esperandoConta = null;
   return true;
 }
 
@@ -515,7 +538,6 @@ function sugestoes() {
 }
 
 function inicio() {
-  const { concurso, leis } = catalogo;
   const dias = n.diasAte(hoje(), concurso.dataProva);
   const [agora, ...outras] = sugestoes();
   const proxima = n.proximaRevisao(progresso, questoes, hoje());
@@ -528,15 +550,10 @@ function inicio() {
       linkErradas(),
       emDia && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`)),
     el('section', {},
-      el('h2', {}, 'Legislação Municipal'),
-      el('ul.leis', {}, leis.map((l) => {
-        const daLei = naLei(l.id);
-        const [g] = n.desempenho(progresso, daLei, 'lei');
-        return el('li', {}, el('a', { href: `#/lei/${l.id}` },
-          el('span', {}, el('strong', {}, l.curto), el('span.suave', {},
-            !g ? 'Sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas, ${plural(g.certas, 'certa', 'certas')}` : plural(g.total, 'questão nova', 'questões novas'))),
-          daLei.length > 0 && desenharPiso(n.piso(progresso, daLei))));
-      })),
+      concurso.materias.map((m) => [el('h2', {}, m.nome), el('ul.leis', {}, m.conjuntos.map((id) => {
+        const [g] = n.desempenho(progresso, naLei(id), 'lei');
+        return leiComPiso(id, !g ? 'Sem questões' : g.respondidas ? `${g.respondidas} de ${g.total} feitas, ${plural(g.certas, 'certa', 'certas')}` : plural(g.total, 'questão nova', 'questões novas'));
+      }))]),
       legenda()),
   ));
 }
@@ -550,7 +567,7 @@ function escolher({ lei, assunto, nivel: x, tipo }) {
 const treinar = (filtro) => comecar(filtro.titulo, n.bloco(escolher(filtro), progresso, BLOCO, Math.random), filtro);
 
 function telaLei(id) {
-  const lei = catalogo.leis.find((l) => l.id === id);
+  const lei = leisDe(concurso).includes(id) && catalogo.leis.find((l) => l.id === id);
   if (!lei) return inicio();
   if (leiDoNivel !== id) { nivel = 'Todos'; leiDoNivel = id; }
   const todas = naLei(id);
@@ -578,7 +595,7 @@ function telaLei(id) {
         },
       }, x, el('span.numero', {}, String(n.doNivel(todas, x).length))))),
       botoes,
-      el('p.suave', {}, `Texto da lei conferido em ${lei.conferidoEm.split('-').reverse().join('/')}.`)),
+      lei.conferidoEm && el('p.suave', {}, `Texto da lei conferido em ${lei.conferidoEm.split('-').reverse().join('/')}.`)),
     el('section', {},
       el('h2', {}, 'Por assunto'),
       el('p.suave', {}, 'Toque em um assunto para treinar só ele.'),
@@ -671,20 +688,21 @@ function telaFim(l) {
 const dataCurta = (dia) => dia.split('-').reverse().join('/');
 
 function linhaSimulado(x) {
+  const { notaMaxima } = catalogo.concursos.find((y) => y.id === (x.concurso ?? padrao())) ?? concurso;
   return el('li', {}, el('div', {},
-    el('span', {}, el('strong', {}, `${notaDe(x.certas, x.total)} de ${catalogo.concurso.notaMaxima} pontos`), el('span.suave', {}, `${dataCurta(x.dia)}, ${x.certas} de ${x.total} certas`)),
+    el('span', {}, el('strong', {}, `${notaDe(x.certas, x.total, notaMaxima)} de ${notaMaxima} pontos`), el('span.suave', {}, `${dataCurta(x.dia)}, ${x.certas} de ${x.total} certas`)),
     desenharPiso(Array.from({ length: x.total }, (_, i) => (i < x.certas ? 'certa' : 'rever')), 10)));
 }
 
 function historico() {
-  const feitos = (progresso.simulados ?? []).slice(-5).reverse();
+  const feitos = n.simuladosDe(progresso, concurso.id, padrao()).slice(-5).reverse();
   return feitos.length > 0 && [el('h2', {}, feitos.length === 1 ? 'Seu simulado' : 'Seus últimos simulados'),
     el('ul.assuntos', {}, feitos.map(linhaSimulado)),
     progresso.resultado && link('Ver a correção do último', '#/resultado')];
 }
 
 function novoSimulado() {
-  const ids = n.sortearSimulado(questoes, catalogo.concurso.questoesSimulado, Math.random).map((q) => q.id);
+  const ids = n.sortearSimulado(questoes, concurso.questoesSimulado, Math.random).map((q) => q.id);
   guardar({ ...progresso, simulado: { ids, letras: {}, pos: 0 } });
   telaSimulado();
 }
@@ -694,9 +712,9 @@ function telaSimulado() {
   const fila = s?.ids?.map((id) => questoes.find((q) => q.id === id)).filter(Boolean) ?? [];
   if (!fila.length) {
     if (s) guardar({ ...progresso, simulado: null });
-    const { questoesSimulado, notaMaxima } = catalogo.concurso;
+    const { questoesSimulado, notaMaxima } = concurso;
     mostrar(el('h1', {}, 'Simulado'),
-      el('p', {}, `${plural(Math.min(questoesSimulado, questoes.length), 'questão', 'questões')} sorteadas entre todas as leis, valendo ${notaMaxima} pontos. A correção aparece só no fim.`),
+      el('p', {}, `${plural(Math.min(questoesSimulado, questoes.length), 'questão', 'questões')} sorteadas entre tudo o que cai neste concurso, valendo ${notaMaxima} pontos. A correção aparece só no fim.`),
       botao('Começar simulado', novoSimulado, true),
       historico());
     return;
@@ -760,12 +778,12 @@ function corrigir(fila) {
   const certas = fila.filter((q) => letras[q.id] === q.correta).length;
   guardar({
     ...novo, simulado: null, resultado: { ids: fila.map((q) => q.id), letras, dia },
-    simulados: [...(novo.simulados ?? []), { dia, hora: Date.now(), certas, total: fila.length }],
+    simulados: [...(novo.simulados ?? []), { dia, hora: Date.now(), certas, total: fila.length, concurso: concurso.id }],
   });
   location.hash = '#/resultado';
 }
 
-const notaDe = (certas, total) => n.notaSimulado(certas, total, catalogo.concurso.notaMaxima).toLocaleString('pt-BR');
+const notaDe = (certas, total, maxima = concurso.notaMaxima) => n.notaSimulado(certas, total, maxima).toLocaleString('pt-BR');
 
 function telaResultado() {
   const r = progresso.resultado;
@@ -784,7 +802,7 @@ function telaResultado() {
   const pecas = desenharPiso(fila.map((q) => (certas.includes(q) ? 'certa' : 'rever')), Math.min(10, fila.length));
   pecas.classList.add('assenta');
   mostrar(
-    el('h1', {}, `${notaDe(certas.length, fila.length)} de ${catalogo.concurso.notaMaxima} pontos no simulado`),
+    el('h1', {}, `${notaDe(certas.length, fila.length)} de ${concurso.notaMaxima} pontos no simulado`),
     pecas,
     el('p', {}, `${certas.length} de ${fila.length} questões certas. ${erradas.length ? 'As que faltaram voltam na revisão a partir do dia seguinte.' : 'Nada para revisar.'}`),
     link('Voltar ao início', '#/', true),
@@ -836,7 +854,7 @@ const acertos = (g) => `${g.certas} de ${plural(g.respondidas, 'certa', 'certas'
 
 function leiComPiso(id, texto) {
   const daLei = naLei(id);
-  return el('li', {}, el('a', { href: `#/lei/${id}` }, el('span', {}, el('strong', {}, curto(id)), el('span.suave', {}, texto)), desenharPiso(n.piso(progresso, daLei))));
+  return el('li', {}, el('a', { href: `#/lei/${id}` }, el('span', {}, el('strong', {}, curto(id)), el('span.suave', {}, texto)), daLei.length > 0 && desenharPiso(n.piso(progresso, daLei))));
 }
 
 function telaProgresso(secao) {
@@ -893,8 +911,10 @@ function telaProgresso(secao) {
       }),
       botao('Restaurar cópia', () => arquivo.click()), arquivo, estado),
     leis.length > 0 && el('section', {},
-      el('h2', {}, 'Por lei'),
-      el('ul.leis', {}, catalogo.leis.map((l) => leis.find((g) => g.chave === l.id)).filter(Boolean).map((g) => leiComPiso(g.chave, `${g.respondidas} de ${g.total} feitas, ${g.percentual}% certas`))),
+      concurso.materias.map((m) => {
+        const estudadas = m.conjuntos.map((id) => leis.find((g) => g.chave === id)).filter(Boolean);
+        return estudadas.length > 0 && [el('h2', {}, m.nome), el('ul.leis', {}, estudadas.map((g) => leiComPiso(g.chave, `${g.respondidas} de ${g.total} feitas, ${g.percentual}% certas`)))];
+      }),
       el('h2', {}, 'Assuntos mais fracos'), el('p.suave', {}, 'Toque em um assunto para treinar.'),
       el('ul.assuntos', {}, assuntos.slice(0, 5).map(treino)),
       assuntos.length > 5 && el('details', {}, el('summary', {}, `Ver os outros ${assuntos.length - 5}`), el('ul.assuntos', {}, assuntos.slice(5).map(treino)))),
@@ -913,11 +933,39 @@ document.addEventListener('keydown', (e) => {
   if (alvo.type === 'radio') alvo.focus();
 });
 
+function telaConcursos() {
+  const atual = concurso;
+  document.body.classList.toggle('sem-menu', !atual); // na primeira vez, escolher é o único passo
+  mostrar(
+    el('h1', {}, atual ? 'Trocar de concurso' : 'Para qual concurso você vai estudar?'),
+    el('p', {}, 'As respostas valem para todos os concursos em que a mesma lei ou matéria cai. Você pode trocar quando quiser.'),
+    el('ul.assuntos.concursos', {}, catalogo.concursos.map((x) => {
+      const dele = banco.filter((q) => leisDe(x).includes(q.lei));
+      const feitas = dele.filter((q) => progresso.respostas[q.id]).length;
+      const dias = n.diasAte(hoje(), x.dataProva);
+      return el('li', {}, el('button', {
+        type: 'button', 'aria-current': x === atual && 'true',
+        onclick: () => { guardar(n.trocarConcurso(progresso, x.id, padrao())); if (/^(#\/?)?$/.test(location.hash)) rota(); else location.hash = '#/'; },
+      }, el('span', {}, el('strong', {}, x.nome), el('span.suave', {}, x.materias.map((m) => m.nome).join(', ')),
+        el('span.suave', {}, [dias > 0 ? `Prova em ${plural(dias, 'dia', 'dias')}` : dias === 0 ? 'A prova é hoje' : 'Prova já realizada', `${feitas} de ${plural(dele.length, 'questão feita', 'questões feitas')}`].join('. '))),
+      x === atual && el('span.atual-agora', {}, sinal('certa'), 'Atual')));
+    })),
+    !atual && el('button.discreto', { type: 'button', onclick: async () => { await conta.sair(armazenamento, COMENTARIOS); esperandoConta = null; pedirEntrada(); } }, 'Sair da conta'),
+  );
+}
+
 function rota() {
   if (!conta.sessao(armazenamento)) { pedirEntrada(); return; }
+  if (!concurso) {
+    if (esperandoConta === false) { telaConcursos(); return; }
+    esperandoConta = true;
+    mostrar(el('p', { role: 'status' }, 'Buscando seu progresso…'));
+    if (!ocupada) sincronizarConta();
+    return;
+  }
   document.body.classList.remove('sem-menu');
   const [, nome, id] = location.hash.split('/');
-  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, painel: telaPainel, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens }[nome] ?? inicio)();
+  ({ lei: () => telaLei(id), questao: telaQuestao, simulado: telaSimulado, resultado: telaResultado, erradas: telaErradas, conta: telaConta, painel: telaPainel, progresso: () => telaProgresso(id), comentarios: telaComentarios, mensagens: telaMensagens, concursos: telaConcursos }[nome] ?? inicio)();
   for (const a of document.querySelectorAll('.menu a, .correio')) {
     if (a.hash === `#/${nome ?? ''}`) a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
@@ -932,9 +980,9 @@ const ler = async (caminho) => {
 
 try {
   catalogo = await ler('dados/catalogo.json');
-  questoes = (await Promise.all(catalogo.leis.map((l) => ler(l.arquivo)))).flat();
+  banco = (await Promise.all(catalogo.leis.map((l) => ler(l.arquivo)))).flat();
   avisar(aviso);
-  document.getElementById('concurso').textContent = catalogo.concurso.nome;
+  aplicarConcurso();
   pintarBarraDoAparelho();
   const volta = conta.lerVolta(location.href);
   if (volta) history.replaceState(null, '', location.pathname); // o código não fica no endereço nem no histórico
