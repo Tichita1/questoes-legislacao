@@ -1,5 +1,5 @@
 // Conta pelo Google ou por e-mail e senha: guarda o progresso no Supabase e junta com o deste aparelho.
-import { importar, juntar, iguais } from './nucleo.js';
+import { importar, juntar, iguais, novoProgresso } from './nucleo.js';
 
 const SESSAO = 'questoes-conta';
 const DONO = 'questoes-conta-dono';
@@ -8,8 +8,24 @@ const GOOGLE = 'questoes-conta-google';
 
 const lerJson = (arm, chave) => { try { return JSON.parse(arm.getItem(chave)); } catch { return null; } };
 export const sessao = (arm) => lerJson(arm, SESSAO);
-export const outroDono = (arm, id) => { const d = lerJson(arm, DONO); return Boolean(d) && d !== id; };
+export const dono = (arm) => lerJson(arm, DONO); // conta a que pertence o progresso deste aparelho
+export const outroDono = (arm, id) => Boolean(dono(arm)) && dono(arm) !== id;
 export const marcarDono = (arm, id) => arm.setItem(DONO, JSON.stringify(id));
+const separado = (id) => `questoes-progresso-${id}`;
+export const separar = (arm, id, progresso) => arm.setItem(separado(id), JSON.stringify(progresso));
+
+// Outra conta entrou neste aparelho: separa o progresso da anterior, que pode ter respostas ainda não
+// enviadas, e devolve o que a nova tinha deixado aqui.
+export function trocarDono(arm, id, progresso) {
+  let meu = progresso;
+  if (outroDono(arm, id)) {
+    separar(arm, dono(arm), progresso);
+    try { meu = importar(arm.getItem(separado(id))); } catch { meu = novoProgresso(); }
+    arm.removeItem(separado(id));
+  }
+  marcarDono(arm, id);
+  return meu;
+}
 
 export class ErroConta extends Error {
   constructor(tipo) { super(tipo); this.tipo = tipo; }
@@ -28,7 +44,8 @@ async function pedir(buscar, config, caminho, { token, ...opcoes } = {}) {
 }
 
 function gravar(arm, corpo) {
-  const s = { acesso: corpo.access_token, renovacao: corpo.refresh_token, vence: Date.now() + corpo.expires_in * 1000, id: corpo.user.id, email: corpo.user.email };
+  const s = { acesso: corpo.access_token, renovacao: corpo.refresh_token, vence: Date.now() + corpo.expires_in * 1000, id: corpo.user.id, email: corpo.user.email,
+    senha: corpo.user.app_metadata?.providers?.includes('email') ?? true };
   arm.setItem(SESSAO, JSON.stringify(s));
   return s;
 }
@@ -78,15 +95,25 @@ export async function concluirGoogle(arm, config, codigo, buscar = fetch) {
   throw r.status === 429 || r.status >= 500 ? falha(r) : new ErroConta('vencido');
 }
 
+// O código de renovação só vale uma vez: pedidos simultâneos esperam a mesma renovação
+const renovando = new WeakMap();
+
 async function valida(arm, config, buscar, forcar = false) {
   const s = sessao(arm);
   if (!s) throw new ErroConta('sair');
   if (!forcar && s.vence - Date.now() > 60_000) return s;
+  if (!renovando.has(arm)) renovando.set(arm, renovar(arm, config, buscar, s).finally(() => renovando.delete(arm)));
+  return renovando.get(arm);
+}
+
+async function renovar(arm, config, buscar, s) {
   const r = await pedir(buscar, config, '/auth/v1/token?grant_type=refresh_token', { method: 'POST', body: JSON.stringify({ refresh_token: s.renovacao }) });
   if (r.ok) return gravar(arm, r.corpo);
   const agora = sessao(arm);
   if (agora && agora.renovacao !== s.renovacao) return agora; // outra aba já renovou
-  if (r.status === 429 || r.status >= 500) throw falha(r);
+  // Só o próprio serviço de contas encerra a sessão. Bloqueio de rede (página no lugar da resposta) é passageiro.
+  const recusou = r.corpo && ([400, 401].includes(r.status) || (r.status === 403 && r.corpo.error_code));
+  if (!recusou) throw new ErroConta(r.status === 429 ? 'espera' : 'servidor');
   arm.removeItem(SESSAO);
   throw new ErroConta('sair');
 }
@@ -131,9 +158,14 @@ export async function painel(arm, config, buscar = fetch) {
 export async function sincronizar(arm, config, progressoAtual, buscar = fetch) {
   const TABELA = '/rest/v1/progresso';
   const devolver = { Prefer: 'return=representation' };
+  const id = sessao(arm)?.id;
+  // Outra aba pode trocar a conta no meio do caminho: nunca mistura o progresso de duas pessoas
+  const mesmaPessoa = () => { if (sessao(arm) && (sessao(arm).id !== id || outroDono(arm, id))) throw new ErroConta('dono'); };
+  mesmaPessoa();
   for (let i = 0; i < 4; i++) {
     const lido = await comToken(arm, config, buscar, () => `${TABELA}?select=dados,versao`);
     if (!lido.ok) throw falha(lido);
+    mesmaPessoa();
     const [linha] = lido.corpo;
     const remoto = linha && importar(JSON.stringify(linha.dados));
     const junto = remoto ? juntar(progressoAtual(), remoto) : progressoAtual();

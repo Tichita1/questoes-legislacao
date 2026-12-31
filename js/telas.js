@@ -57,6 +57,10 @@ function guardar(novo) {
   if (conta.sessao(armazenamento)) agendarConta(3000);
 }
 
+// Conta a que pertence o `progresso` desta aba. Se outra aba trocou de conta, esta precisa recomeçar.
+let donoAqui = conta.dono(armazenamento);
+const trocouEmOutraAba = () => conta.dono(armazenamento) !== donoAqui;
+
 // Deixa em `questoes` só o que cai no concurso escolhido, na ordem dele
 function aplicarConcurso() {
   const atual = n.concursoAtual(catalogo.concursos, progresso);
@@ -65,11 +69,12 @@ function aplicarConcurso() {
   concurso = atual;
   questoes = atual ? leisDe(atual).flatMap((id) => banco.filter((q) => q.lei === id)) : [];
   const nome = document.getElementById('concurso');
-  nome.replaceChildren(!atual ? '' : catalogo.concursos.length === 1 ? atual.nome
+  nome.replaceChildren(!atual ? '' : catalogo.concursos.length === 1 ? atual.curto
     : el('a', { href: '#/concursos', 'aria-label': `${atual.nome}. Trocar de concurso` }, atual.curto, sinal('trocar')));
 }
 
 function gravarAqui(novo) {
+  if (trocouEmOutraAba()) { if (donoAqui) conta.separar(armazenamento, donoAqui, novo); location.reload(); return; }
   progresso = novo;
   aplicarConcurso();
   if (!n.salvar(armazenamento, progresso)) avisar('Não foi possível salvar o progresso neste aparelho. Ele será perdido ao fechar a página.');
@@ -109,7 +114,7 @@ function comentar(q, aoGuardar) {
   const campo = `comentario-${q?.id ?? 'geral'}`;
   const estado = el('p', { role: 'status' });
   const texto = el('textarea', { id: campo, rows: 4, maxlength: c.LIMITE, required: true });
-  const enviar = el('button.botao', { type: 'submit' }, 'Enviar comentário');
+  const enviar = el(q ? 'button.botao' : 'button.botao.principal', { type: 'submit' }, 'Enviar comentário');
   return el('form', {
     onsubmit: async (e) => {
       e.preventDefault();
@@ -205,6 +210,7 @@ function dizerConta(texto) {
 }
 
 async function sincronizarConta() {
+  if (trocouEmOutraAba()) { location.reload(); return; }
   if (!conta.sessao(armazenamento)) return;
   if (ocupada) { await ocupada; agendarConta(500); return; }
   clearTimeout(relogioConta);
@@ -223,10 +229,12 @@ async function sincronizarConta() {
       }
       dizerConta(`Progresso guardado na conta às ${new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' })}.`);
     } catch (e) {
+      if (e.tipo === 'dono') return; // a troca de conta está sendo decidida em outra aba
       dizerConta(ERROS_CONTA[e.tipo] ?? ERROS_CONTA.servidor);
       if (e.tipo === 'sair') {
-        // No meio de uma questão só avisa: a entrada aparece quando a pessoa sair dela
-        if (tela.querySelector('.barra')) avisar(ERROS_CONTA.sair); else { avisar(null); pedirEntrada(ERROS_CONTA.sair); }
+        // No meio de uma questão ou de um comentário só avisa: a entrada aparece quando a pessoa sair dali
+        const escrevendo = [...tela.querySelectorAll('textarea')].some((t) => t.value.trim());
+        if (escrevendo || tela.querySelector('.barra')) avisar(ERROS_CONTA.sair); else { avisar(null); pedirEntrada(ERROS_CONTA.sair); }
       } else if (!e.tipo) console.error(e);
     }
   })();
@@ -349,7 +357,8 @@ function telaConta() {
     conta.ehAdmin(armazenamento) && link('Abrir painel', '#/painel'),
     link('Enviar comentário', '#/comentarios'),
     botao('Guardar o progresso agora', () => { dizerConta('Guardando…'); sincronizarConta(); }),
-    el('details', {}, el('summary', {}, 'Trocar senha'), el('form', {
+    // Quem entrou pelo Google não tem senha no app
+    s.senha !== false && el('details', {}, el('summary', {}, 'Trocar senha'), el('form', {
       onsubmit: async (e) => {
         e.preventDefault();
         trocar.disabled = true;
@@ -387,13 +396,14 @@ const G = '<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><p
 // Depois de entrar, por qualquer caminho. Devolve false se a pessoa não quis trocar o progresso do aparelho.
 async function assumirConta(s) {
   if (conta.outroDono(armazenamento, s.id)) {
-    if (!window.confirm('O progresso deste aparelho é de outra conta e será trocado pelo desta. Continuar?')) {
+    if (!window.confirm('O progresso deste aparelho é de outra conta. Ele fica guardado aqui e volta quando ela entrar de novo. Continuar com a conta de agora?')) {
       await conta.sair(armazenamento, COMENTARIOS);
       return false;
     }
-    gravarAqui(n.novoProgresso());
   }
-  conta.marcarDono(armazenamento, s.id);
+  const meu = conta.trocarDono(armazenamento, s.id, progresso);
+  donoAqui = s.id;
+  if (meu !== progresso) gravarAqui(meu);
   avisar(null);
   estadoConta = 'Guardando…';
   esperandoConta = null;
@@ -409,6 +419,7 @@ async function voltarDoGoogle(volta) {
     telaEntrar();
   } catch (x) {
     if (!x.tipo) console.error(x);
+    if (conta.sessao(armazenamento)) return true; // endereço antigo aberto por quem já está na conta
     telaEntrar({ recado: ERROS_ENTRAR[x.tipo] ?? NAO_ENTROU });
   }
   return false;
@@ -419,6 +430,14 @@ const NAO_ENTROU = 'Não foi possível entrar agora. Tente de novo mais tarde.';
 // Um piso quase pronto: mostra, antes de entrar, o que as respostas constroem
 const pisoDaEntrada = () => el('div.entrada-piso', {}, desenharPiso(
   Array.from({ length: 480 }, (_, i) => (i > 452 && i % 3 !== 1 ? 'nova' : [73, 128, 246, 331, 415].includes(i) ? 'rever' : 'certa')), 20, 'xMidYMid slice'));
+
+// O app pode ter sido fechado entre entrar e decidir a troca de conta: pergunta de novo antes de abrir
+async function conferirDono() {
+  const s = conta.sessao(armazenamento);
+  if (!s || !conta.outroDono(armazenamento, s.id) || await assumirConta(s)) return true;
+  telaEntrar();
+  return false;
+}
 
 function telaEntrar({ comSenha = false, recado = '' } = {}) {
   document.body.classList.add('sem-menu');
@@ -533,7 +552,7 @@ function sugestoes() {
     revisoes.length > 0 && { titulo: `${plural(revisoes.length, 'questão', 'questões')} para revisar hoje`, texto: 'Questões que você errou e que voltam no dia certo para fixar.', acao: 'Começar revisão', curta: `Revisar ${plural(revisoes.length, 'questão', 'questões')} de hoje`, ir: () => comecar('Revisão', revisoes) },
     simulado && { titulo: 'Você tem um simulado aberto', texto: 'As respostas marcadas estão guardadas.', acao: 'Continuar simulado', curta: 'Continuar simulado', ir: () => { location.hash = '#/simulado'; } },
     novas > 0 && { titulo: `${curto(lei)}: ${plural(bloco, 'questão nova', 'questões novas')}`, texto: novas > bloco ? `Ainda há ${novas} novas nesta lei.` : 'São as últimas novas desta lei.', acao: 'Começar', curta: `${curto(lei)}: ${plural(bloco, 'nova', 'novas')}`, ir: () => treinar({ titulo: curto(lei), lei, nivel: 'Todos', tipo: 'novas' }) },
-    !simulado && { titulo: 'Você já respondeu a todas as questões', texto: 'Um simulado mostra como está o conjunto.', acao: 'Fazer simulado', curta: 'Fazer simulado', ir: () => { location.hash = '#/simulado'; } },
+    !simulado && { titulo: 'Você já respondeu a todas as questões', texto: 'Um simulado mostra como está o conjunto.', acao: 'Fazer simulado', curta: 'Fazer simulado', noMenu: true, ir: () => { location.hash = '#/simulado'; } },
   ].filter(Boolean);
 }
 
@@ -546,7 +565,8 @@ function inicio() {
     el('div', {},
       el('h1', {}, dias > 0 ? `${dias === 1 ? 'Falta' : 'Faltam'} ${plural(dias, 'dia', 'dias')} para a prova` : dias === 0 ? 'A prova é hoje' : concurso.nome),
       el('section.hoje', {}, el('h2', {}, agora.titulo), el('p', {}, agora.texto), botao(agora.acao, agora.ir, true)),
-      outras.map((o) => botao(o.curta, o.ir)),
+      // No celular o simulado já está no menu de baixo; sem o botão, o piso aparece mais cedo
+      outras.map((o) => { const b = botao(o.curta, o.ir); if (o.noMenu) b.classList.add('so-pc'); return b; }),
       linkErradas(),
       emDia && el('p.suave', {}, `Revisão em dia. ${plural(proxima.quantas, 'questão volta', 'questões voltam')} ${quando(proxima.dia)}.`)),
     el('section', {},
@@ -624,7 +644,7 @@ function telaQuestao() {
   if (!emAndamento(l)) { telaFim(l); return; }
   const mudar = (campos) => { guardar({ ...progresso, lista: { ...progresso.lista, ...campos } }); telaQuestao(); };
   const q = l.fila[l.pos];
-  const colunas = Math.min(l.fila.length, 20);
+  const colunas = Math.min(l.fila.length, 15);
   const andamento = desenharPiso(pecasDoBloco(l), colunas, '', l.pos);
   andamento.style.width = `${colunas * 1.25}rem`;
   const cabeca = el('div.cabeca', {}, posicao(`${l.titulo === 'Revisão' ? 'Revisão · ' : ''}${curto(q.lei)} · Questão ${l.pos + 1} de ${l.fila.length}`),
@@ -879,7 +899,7 @@ function telaProgresso(secao) {
       try {
         const novo = n.importar(await f.text());
         if (!window.confirm(conta.sessao(armazenamento) ? 'A cópia vai ser juntada ao progresso da sua conta. Continuar?' : 'A cópia vai substituir o progresso deste aparelho. Continuar?')) return;
-        guardar(novo);
+        guardar(conta.sessao(armazenamento) ? n.juntar(progresso, novo) : novo);
         telaProgresso();
         avisar(null);
       } catch (e) {
@@ -887,15 +907,24 @@ function telaProgresso(secao) {
       }
     },
   });
-  mostrar(el('div.duas', {},
+  mostrar(el('div.duas.progresso', {},
     el('div', {},
       el('h1', {}, 'Progresso'),
       feitas
         ? [el('p', {}, `${feitas} de ${plural(questoes.length, 'questão feita', 'questões feitas')}, ${plural(certas, 'certa', 'certas')}.`),
-          linkErradas(),
-          el('h2', {}, 'Por nível'),
-          el('ul.lista', {}, n.NIVEIS.map((x) => respondidos('nivel').find((g) => g.chave === x)).filter(Boolean).map((g) => el('li.linha', {}, g.chave, el('span.numero', {}, acertos(g)))))]
-        : [el('p', {}, 'Nenhuma questão respondida ainda. Seus acertos por lei e assunto aparecem aqui.'), link('Ir para o início', '#/', true)],
+          linkErradas()]
+        : [el('p', {}, 'Nenhuma questão respondida ainda. Seus acertos por lei e assunto aparecem aqui.'), link('Ir para o início', '#/', true)]),
+    leis.length > 0 && el('section', {},
+      concurso.materias.map((m) => {
+        const estudadas = m.conjuntos.map((id) => leis.find((g) => g.chave === id)).filter(Boolean);
+        return estudadas.length > 0 && [el('h2', {}, m.nome), el('ul.leis', {}, estudadas.map((g) => leiComPiso(g.chave, `${g.respondidas} de ${g.total} feitas, ${g.percentual}% certas`)))];
+      }),
+      el('h2', {}, 'Assuntos mais fracos'), el('p.suave', {}, 'Toque em um assunto para treinar.'),
+      el('ul.assuntos', {}, assuntos.slice(0, 5).map(treino)),
+      assuntos.length > 5 && el('details', {}, el('summary', {}, `Ver os outros ${assuntos.length - 5}`), el('ul.assuntos', {}, assuntos.slice(5).map(treino)))),
+    el('div', {},
+      feitas > 0 && [el('h2', {}, 'Por nível'),
+        el('ul.lista', {}, n.NIVEIS.map((x) => respondidos('nivel').find((g) => g.chave === x)).filter(Boolean).map((g) => el('li.linha', {}, g.chave, el('span.numero', {}, acertos(g)))))],
       historico(),
       el('h2', { id: 'copia' }, 'Cópia do progresso'),
       el('p.suave', {}, 'Um arquivo com suas respostas, para guardar onde quiser.'),
@@ -910,14 +939,6 @@ function telaProgresso(secao) {
         estado.textContent = 'Cópia gerada. Guarde o arquivo em local seguro.';
       }),
       botao('Restaurar cópia', () => arquivo.click()), arquivo, estado),
-    leis.length > 0 && el('section', {},
-      concurso.materias.map((m) => {
-        const estudadas = m.conjuntos.map((id) => leis.find((g) => g.chave === id)).filter(Boolean);
-        return estudadas.length > 0 && [el('h2', {}, m.nome), el('ul.leis', {}, estudadas.map((g) => leiComPiso(g.chave, `${g.respondidas} de ${g.total} feitas, ${g.percentual}% certas`)))];
-      }),
-      el('h2', {}, 'Assuntos mais fracos'), el('p.suave', {}, 'Toque em um assunto para treinar.'),
-      el('ul.assuntos', {}, assuntos.slice(0, 5).map(treino)),
-      assuntos.length > 5 && el('details', {}, el('summary', {}, `Ver os outros ${assuntos.length - 5}`), el('ul.assuntos', {}, assuntos.slice(5).map(treino)))),
   ));
   if (secao === 'copia') document.getElementById('copia').scrollIntoView();
 }
@@ -986,7 +1007,7 @@ try {
   pintarBarraDoAparelho();
   const volta = conta.lerVolta(location.href);
   if (volta) history.replaceState(null, '', location.pathname); // o código não fica no endereço nem no histórico
-  if (!volta || await voltarDoGoogle(volta)) rota();
+  if ((!volta || await voltarDoGoogle(volta)) && await conferirDono()) rota();
   window.addEventListener('hashchange', rota);
   // Voltou da tela do Google pelo botão "voltar" do navegador: solta o botão que ficou esperando
   window.addEventListener('pageshow', (e) => { if (e.persisted && tela.querySelector('.google:disabled')) rota(); });
